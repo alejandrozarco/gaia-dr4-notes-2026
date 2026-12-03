@@ -20,6 +20,7 @@ Rows as retrieved on 2026-12-03 (UTC). "Derived" marks tables computed here.
 | `16_exoplanetlab_refit_masses.txt`, `17_exoplanetlab_point_estimates.txt` | numbers from the ExoPlanetLab joint fit (derived; the fit itself is not included) |
 | `18_tess_fold.txt` | TESS 2-min light curves folded on the DR4 ephemeris: depth at the predicted times (derived) |
 | `19_key_numbers.csv` | the catalogue values next to those of the refit (derived) |
+| `20_gaia_dr4_gbms_row.csv` | `gaiadr4.gbms` row of the star (DPAC's bottom-of-the-main-sequence catalogue), read 2026-12-03 16:17 UTC |
 | `gaia_epoch_data/EPOCH_ASTROMETRY_DR4_<id>.xml`, `EPOCH_PARAMETERS_RVS_SINGLE_DR4_<id>.xml` | Gaia DR4 epoch astrometry and epoch RVS parameters (ESA Gaia Archive DataLink), as downloaded |
 
 Credit: Gaia DR4 and DR3, ESA/Gaia/DPAC (Gaia Collaboration 2026, doi:10.57780/esa-da4c46f); 2MASS (Skrutskie et al. 2006);

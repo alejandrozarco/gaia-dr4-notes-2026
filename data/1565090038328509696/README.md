@@ -26,6 +26,8 @@ Rows as retrieved on 2026-12-03 (UTC); derived tables were computed from these r
 | `20_uhs_comoving_search_objects_examined.csv` | objects examined in that search, around Alcor and Mizar, with the reason each was set aside (derived). Three cells were reworded when this copy was made: the label of the control row, the verdict of row `m801`, and the reason of row `c27`, which now refers to file 21 |
 | `21_uhs_ghost_position_test.csv` | position of the compact feature 27" from Alcor, and of the corresponding feature near Mizar, relative to the line from the star to the image reference pixel, per image (derived) |
 | `gaia_epoch_astrometry/EPOCH_ASTROMETRY_DR4_<id>.xml` | Gaia DR4 epoch astrometry of the three sources (ESA Gaia Archive DataLink, `RETRIEVAL_TYPE=EPOCH_ASTROMETRY`, `DATA_STRUCTURE=DATAMODEL_GAIA`), as downloaded |
+| `22_gaia_dr4_gbms_row.csv` | `gaiadr4.gbms` row of the source (DPAC's bottom-of-the-main-sequence catalogue), read 2026-12-03 16:17 UTC |
+| `23_gaia_dr4_gbms_multiples_group.csv` | `gaiadr4.gbms_multiples` rows of group 3794230 (the source with Alcor and the two components of Mizar), read 2026-12-03 16:17 UTC |
 | `gaia_epoch_astrometry/gaia_source_ref.csv` | `gaiadr4.gaia_source` rows of the three sources and Alcor, used as the reference for the refits |
 
 Credit: Gaia DR4 and DR3, ESA/Gaia/DPAC (Gaia Collaboration 2026, doi:10.57780/esa-da4c46f; Gaia Collaboration 2023);

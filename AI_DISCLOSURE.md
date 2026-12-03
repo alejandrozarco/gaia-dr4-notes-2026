@@ -24,6 +24,11 @@ worked from the data only; no such pass was made on note 3. Checks made by AI mo
   epoch (data file 21).
 - The wording of the title and text was toned down ("possible" instead of "probable").
 
+**Correction after release (note 1, 2026-12-03).** Versions 0.1 and 0.2 said that no earlier record of the source as a
+companion of Alcor had been found. DPAC's own DR4 tables `gbms` and `gbms_multiples` (public since 2026-12-02) list the source
+as a candidate Ursa Major member and as a candidate co-moving companion of Alcor. These tables had not been checked; the note
+now says so and gives the credit to DPAC.
+
 **Corrections made during the work (notes 2-4).**
 - Note 2: the astrometric companion mass was first given without DR4's tentative parallax bias (1.72 Msun); with it the value
   is 1.49 Msun. One outlying radial-velocity transit that the catalogue flags did not mark was removed, which removed an
