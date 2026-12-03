@@ -7,7 +7,8 @@ Status: comparisons of public catalogue and survey data, not peer reviewed. Date
 > professional astronomer. See [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md). The notes are meant for independent follow-up and are not
 > discoveries; nothing here is confirmed and no priority is claimed. Credit for confirming, refining or refuting what a note
 > describes belongs to whoever does that work. To refer to this record, please cite the archived repository: Zenodo,
-> [doi:10.5281/zenodo.24787987](https://doi.org/10.5281/zenodo.24787987) (all versions; v0.1: [10.5281/zenodo.24787988](https://doi.org/10.5281/zenodo.24787988)).
+> [doi:10.5281/zenodo.24787987](https://doi.org/10.5281/zenodo.24787987) (all versions; v0.1: [10.5281/zenodo.24787988](https://doi.org/10.5281/zenodo.24787988); v0.2:
+> [10.5281/zenodo.24789046](https://doi.org/10.5281/zenodo.24789046)).
 > Questions, checks and corrections: [GitHub issues](https://github.com/alejandrozarco/gaia-dr4-notes-2026/issues).
 
 This repository holds short notes on objects in the public Gaia DR4 tables (released 2026-12-02; ESA/Gaia/DPAC) that may
