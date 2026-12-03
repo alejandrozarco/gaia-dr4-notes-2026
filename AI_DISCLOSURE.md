@@ -29,6 +29,20 @@ companion of Alcor had been found. DPAC's own DR4 tables `gbms` and `gbms_multip
 as a candidate Ursa Major member and as a candidate co-moving companion of Alcor. These tables had not been checked; the note
 now says so and gives the credit to DPAC.
 
+**Corrections after release (notes 1-4, 2026-12-03, v0.3.1).** Up to v0.3 the "Searched" paragraphs rested on partial
+searches. Each note has since been searched again under every known name of its object, in the sources listed in the note,
+and the result of every source was recorded before the text was changed. What changed:
+- Note 3: the note said that Kirkpatrick et al. 2024 list the star "as single, with a possible-binary flag". They flag it as
+  a possible binary from its RUWE and also include it in their table of new 20-pc multiple systems. Two further catalogues
+  that had marked the star as a possible binary were not credited: Whiting et al. 2023 and Abreu et al. 2025. All three are
+  now under "Earlier records".
+- Note 4: DPAC's `gaiadr3.binary_masses` and `gaiadr4.nss_masses` rows, which give a lower limit on the companion mass, and
+  the fact that the DR3 orbit is DPAC's, were not mentioned. They are now under "Earlier records".
+- Note 2: a further DPAC row for the star (`gaiadr4.rvs_two_body_orbit`) was not mentioned; it is now given.
+- Note 1: the statement that only parts of DPAC's paper had been read was replaced by the result of a text search of the
+  whole paper. No further earlier record was found.
+- All notes: the "Searched" paragraphs now list the names used, the sources, the time of the search and its limits.
+
 **Corrections made during the work (notes 2-4).**
 - Note 2: the astrometric companion mass was first given without DR4's tentative parallax bias (1.72 Msun); with it the value
   is 1.49 Msun. One outlying radial-velocity transit that the catalogue flags did not mark was removed, which removed an

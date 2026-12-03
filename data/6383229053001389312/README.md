@@ -21,7 +21,10 @@ Rows as retrieved on 2026-12-03 (UTC). "Derived" marks tables computed here.
 | `18_tess_fold.txt` | TESS 2-min light curves folded on the DR4 ephemeris: depth at the predicted times (derived) |
 | `19_key_numbers.csv` | the catalogue values next to those of the refit (derived) |
 | `20_gaia_dr4_gbms_row.csv` | `gaiadr4.gbms` row of the star (DPAC's bottom-of-the-main-sequence catalogue), read 2026-12-03 16:17 UTC |
+| `21_gaia_dr4_vari_classifier_result.csv` | `gaiadr4.vari_classifier_result` row, read 2026-12-03 18:27 UTC |
+| `22_earlier_catalogue_rows.tsv` | rows of the star in earlier catalogues, from VizieR (Harvard mirror), read 2026-12-03 18:27 UTC: Kirkpatrick et al. 2024 (J/ApJS/271/55, tables 4 and 9), Whiting et al. 2023 (J/AJ/165/193), Abreu et al. 2025 (J/A+A/704/A150), Kervella et al. 2022 (J/A+A/657/A7, table A3) |
 | `gaia_epoch_data/EPOCH_ASTROMETRY_DR4_<id>.xml`, `EPOCH_PARAMETERS_RVS_SINGLE_DR4_<id>.xml` | Gaia DR4 epoch astrometry and epoch RVS parameters (ESA Gaia Archive DataLink), as downloaded |
 
 Credit: Gaia DR4 and DR3, ESA/Gaia/DPAC (Gaia Collaboration 2026, doi:10.57780/esa-da4c46f); 2MASS (Skrutskie et al. 2006);
-TESS (NASA; SPOC light curves from MAST, not included). These rows remain under their providers' terms.
+TESS (NASA; SPOC light curves from MAST, not included); VizieR (CDS, Strasbourg) and the catalogues named above. These rows
+remain under their providers' terms.
