@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.1"
+version: "v0.3.2"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
@@ -22,8 +22,9 @@ abstract: >-
   data and TESS data; earlier catalogues had marked the star as a possible binary. Note 4: the Gaia DR4 orbit of
   WDJ020915.51+380425.92, a white dwarf + massive companion candidate of Nelemans et al. (2026); DPAC's DR3 and DR4 tables
   already give the orbit and a lower limit on the companion mass, and with the spectroscopic white-dwarf mass the DR4 orbit
-  gives a companion of about 1.35 solar masses. Not peer reviewed; nothing here is
-  confirmed and no priority is claimed.
+  gives a companion of about 1.35 solar masses. Note 5: Gaia DR4 2377953104931858944 (G 275-26), a mid-M dwarf at 30.7 pc
+  for which DR4 gives a 20.15-d orbit and a companion of about 47 Jupiter masses; checks on the epoch data; DPAC's
+  scan-angle flag is set for the star. Not peer reviewed; nothing here is confirmed and no priority is claimed.
 keywords:
   - Gaia DR4
   - brown dwarfs
@@ -39,4 +40,6 @@ keywords:
   - Gaia DR4 6383229053001389312
   - LEHPM 4415
   - WDJ020915.51+380425.92
+  - Gaia DR4 2377953104931858944
+  - G 275-26
 license: CC-BY-4.0

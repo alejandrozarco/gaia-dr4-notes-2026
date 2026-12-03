@@ -25,13 +25,14 @@ were found.
 | 2 | Gaia DR4 2834109972144324864 (TIC 242446757) | [a subgiant in a 1091-d orbit with a possible dark companion of about 1.5-1.6 Msun](docs/2_Gaia_DR4_2834109972144324864.md) | no spectra outside Gaia; a luminous inner pair is not ruled out; selected after seeing the data | none found in the sources searched (listed in the note); the orbit and DPAC's mass are in the DR4 tables |
 | 3 | Gaia DR4 6383229053001389312 (LEHPM 4415) | [a mid-M dwarf at 19.4 pc with a possible brown-dwarf companion of about 62 MJ in a 12.47-d orbit](docs/3_Gaia_DR4_6383229053001389312.md) | no radial velocities outside Gaia; the refit's ranges may be too narrow | the orbit and the mass are DPAC's own (DR4 tables); the star is in the dr4cast lists (Zenodo 10.5281/zenodo.22968734); Kirkpatrick et al. 2024, Whiting et al. 2023 and Abreu et al. 2025 had marked it as a possible binary |
 | 4 | Gaia DR4 332248057157474176 (WDJ020915.51+380425.92) | [the Gaia DR4 orbit of a known white dwarf + massive companion candidate](docs/4_Gaia_DR4_332248057157474176.md) | nature of the companion; an inner pair is not ruled out | Nelemans et al. 2026 (arXiv:2611.36976): the candidate and its interpretation are theirs; DPAC's DR3 and DR4 tables give the orbit and a lower limit on the companion mass |
+| 5 | Gaia DR4 2377953104931858944 (G 275-26) | [a mid-M dwarf at 30.7 pc with a possible brown-dwarf companion of about 47-51 MJ in a 20.15-d orbit](docs/5_Gaia_DR4_2377953104931858944.md) | no radial velocities outside Gaia; DPAC's scan-angle flag is set for the star; the two halves of the astrometry differ in one orbit constant | the orbit and the mass are DPAC's own (DR4 tables); the star is in the dr4cast planet list (Zenodo 10.5281/zenodo.22968734); Gaia DR3 already showed excess astrometric noise and velocity scatter |
 
 ## Layout
 
 - `docs/` : one page per note (the text of the record).
 - `data/<Gaia DR4 source id>/` : the catalogue rows used and the derived tables, with a `README.md` describing each file.
 - `scripts/<Gaia DR4 source id>/` : the scripts that produced the tables, with a `README.md`.
-- `scripts/common/` : `mass_from_catalogue_row.py`, the companion mass from a DR4 orbit row (notes 2-4).
+- `scripts/common/` : `mass_from_catalogue_row.py`, the companion mass from a DR4 orbit row (notes 2-5).
 - `figures/` : figures referred to by the notes.
 - `MANIFEST.sha256` : SHA-256 checksums of all files (`shasum -a 256 -c MANIFEST.sha256`).
 

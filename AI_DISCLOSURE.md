@@ -7,7 +7,7 @@ did not check the code or the numbers line by line, and no professional astronom
 **Models.** Claude models (Anthropic), run through Claude Code, for the queries, the analysis, the figures and this
 package. A draft of note 1 was also read by a second AI model (an OpenAI model, run through the Codex CLI); each point it
 raised was re-checked before a change was made. Drafts of notes 2 and 4 were read by a separate run of a Claude model that
-worked from the data only; no such pass was made on note 3. Checks made by AI models are not peer review.
+worked from the data only; no such pass was made on notes 3 and 5. Checks made by AI models are not peer review.
 
 **Corrections made during the work (note 1, Gaia DR4 1565090038328509696).**
 - An early draft gave the mass range from the 400-Myr row of the model tables (0.052-0.059 Msun); it was recomputed at
@@ -55,13 +55,20 @@ and the result of every source was recorded before the text was changed. What ch
   limit" as a heading; the mass now comes from the catalogue row, and that heading was dropped. The masses were first given
   without the parallax bias; both versions are now given.
 
+**Note 5 (Gaia DR4 2377953104931858944, added 2026-12-03).** The search for earlier records was completed and recorded
+before the note was written. The numbers of the note were produced twice: by one run of a Claude model that selected the
+star from the DR4 tables, and again from the archive rows and the epoch data when the note was written; the scripts
+in the repository are those of the second pass. Corrections during the work: none recorded. A joint fit with ExoPlanetLab
+was started and not finished; it is not used. The refit of the epoch astrometry is a simple least-squares fit made for
+this note; its test for scan-angle effects covers only a pattern that is fixed in scan angle.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made. For notes 2-4 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+tests were made. For notes 2-5 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
 here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
 in this repository; for note 3 the sampler reported poor mixing.
 

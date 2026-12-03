@@ -1,0 +1,15 @@
+reference catalogue row: AstroSpectroSB1
+== 2377953104931858944: 40 epochs
+   rv_validity_flag: {True: 40}
+   outlier_status: {0: 39, 2: 1}
+   rv_assumed_sb2: {False: 40}
+   emission_lines: {False: 40}
+   n used 39; span -982 to 899 d (1881 d); median err 1.78 km/s
+   catalogue orbit: P 20.1543 e 0.069 omega 125.9 Tp 1.49 K1 6.12+-0.49 gamma 22.90
+   (a) catalogue shape fixed: K1 6.12+-0.38 gamma 22.90; chi2/dof 1.09; rms 1.95 vs median err 1.78; max |res/err| 2.7; n |res/err|>3: 0
+       constant-velocity model: chi2/dof 7.79  (delta chi2 vs (a): 255.6 for 1 extra parameter)
+   (b) free Keplerian near catalogue P: P 20.1613+-0.0101 e 0.064+-0.077 omega 151.5 K1 6.24+-0.42 gamma 22.95; chi2/dof 1.19
+   (c) period scan of the velocities alone (sinusoid), best distinct periods (d, chi2): [(20.161, 40.0), (7.684, 139.1), (5.363, 150.0), (1.97, 153.2), (1.527, 154.1)] | chi2 const 295.9
+       chi2 at catalogue P: 40.2; grid points with lower chi2: 1 of 60000
+   epochs left out (1; t, rv, err, valid, outlier_status, res/err against (a)):
+     -736.02 21.90 3.04 True 2 -0.5
