@@ -1,13 +1,13 @@
-# Gaia DR4 leads for follow-up, 2026
+# Gaia DR4 notes, 2026
 
 Status: comparisons of public catalogue and survey data, not peer reviewed. Date of this record: 2026-12-03 (UTC). Author: A. Zarco.
 
 > [!IMPORTANT]
 > **Produced by AI models** under the direction of the repository owner; not peer reviewed, and not checked by a
-> professional astronomer. See [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md). The notes are leads for independent follow-up, not
-> discoveries; nothing here is confirmed and no priority is claimed. Credit for confirming, refining or refuting a lead
-> belongs to whoever does that work.
-> Questions, checks and corrections: [GitHub issues](https://github.com/alejandrozarco/gaia-dr4-leads-2026/issues).
+> professional astronomer. See [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md). The notes are meant for independent follow-up and are not
+> discoveries; nothing here is confirmed and no priority is claimed. Credit for confirming, refining or refuting what a note
+> describes belongs to whoever does that work.
+> Questions, checks and corrections: [GitHub issues](https://github.com/alejandrozarco/gaia-dr4-notes-2026/issues).
 
 This repository holds short notes on objects in the public Gaia DR4 tables (released 2026-12-02; ESA/Gaia/DPAC) that may
 be worth a closer look by someone with the means to follow them up. Each note states what was compared, what was not

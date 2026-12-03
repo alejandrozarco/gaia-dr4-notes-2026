@@ -31,6 +31,6 @@ Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, bu
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
 tests were made.
 
-**What this means for use.** The notes are leads to be checked independently; nothing here is confirmed. Credit for
+**What this means for use.** The notes are to be checked independently; nothing here is confirmed. Credit for
 confirming, refining or refuting any of them belongs to whoever does that work. Questions, checks and corrections:
-[GitHub issues](https://github.com/alejandrozarco/gaia-dr4-leads-2026/issues).
+[GitHub issues](https://github.com/alejandrozarco/gaia-dr4-notes-2026/issues).
