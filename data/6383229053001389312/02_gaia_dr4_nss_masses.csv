@@ -1,0 +1,2 @@
+solution_id,source_id,m1,m1_lower,m1_upper,m2,m2_lower,m2_upper,fluxratio,fluxratio_lower,fluxratio_upper,combination_method,m1_ref,flag,exoplanet_candidate_hrd_proba,lowmass_candidate_hrd_proba,correlations
+4329405996008407073,6383229053001389312,0.21129832,0.20456786,0.21833749,0.059345618,0.056522965,0.06227643,0.0015846234,-0.008583753,0.012335854,ASTROSPECTROSB1_M1,IsocLum_A0map_MHphot,,,,"(0.39938024, -0.007445285, 0.77383274)"

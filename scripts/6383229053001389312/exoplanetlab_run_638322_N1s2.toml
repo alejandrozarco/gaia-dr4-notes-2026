@@ -1,0 +1,17 @@
+# ExoPlanetLab configuration for 6383229053001389312 (2026-12-03). Post hoc; not pre-registered.
+# seed_rank 2: the default start (rank 1) was a P=78 d periodogram peak, wrong mode vs RV 12.47 d.
+# M1 = Mann+2019 M_Ks relation on 2MASS Ks + DR4 parallax corrected by tentative_parallax_bias (0.2105); sigma inflated to 0.010.
+source_mode = "gaia_dr4"
+dr4_file    = "work/data/6383229053001389312/epoch_astrometry/table.xml"
+source_id   = 6383229053001389312
+rv_mode     = "external"
+rv_file     = "work/rv/6383229053001389312_rv.csv"
+solver      = "emcee"
+astro_noise = "student"
+evidence    = true
+n_fit       = 1
+m_star_msun = 0.211
+m_star_sigma = 0.010
+run_tag     = "run_638322_N1s2"
+seed_rank   = 2
+seed        = 1

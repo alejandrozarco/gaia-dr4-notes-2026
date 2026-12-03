@@ -20,23 +20,29 @@ were found.
 | # | object | note | open points | earlier public records found |
 |---|---|---|---|---|
 | 1 | Gaia DR4 1565090038328509696 | [a possible early-L companion of Alcor (80 UMa) at 33"](docs/1_Gaia_DR4_1565090038328509696.md) | no spectrum; no radial velocity; not shown to be bound | Gaia DR4's own ultracool-dwarf module lists the source as an ultracool-dwarf candidate; no record of it as a companion of Alcor was found in the sources searched (listed in the note) |
+| 2 | Gaia DR4 2834109972144324864 (TIC 242446757) | [a subgiant in a 1091-d orbit with a possible dark companion of about 1.5-1.6 Msun](docs/2_Gaia_DR4_2834109972144324864.md) | no spectra outside Gaia; a luminous inner pair is not ruled out; selected after seeing the data | none found in the sources searched (listed in the note); the orbit and DPAC's mass are in the DR4 tables |
+| 3 | Gaia DR4 6383229053001389312 (LEHPM 4415) | [a mid-M dwarf at 19.4 pc with a possible brown-dwarf companion of about 62 MJ in a 12.47-d orbit](docs/3_Gaia_DR4_6383229053001389312.md) | no radial velocities outside Gaia; the refit's ranges may be too narrow | the orbit and the mass are DPAC's own (DR4 tables); the star is in the dr4cast lists (Zenodo 10.5281/zenodo.22968734); Kirkpatrick et al. 2024 flag it as a possible binary |
+| 4 | Gaia DR4 332248057157474176 (WDJ020915.51+380425.92) | [the Gaia DR4 orbit of a known white dwarf + massive companion candidate](docs/4_Gaia_DR4_332248057157474176.md) | nature of the companion; an inner pair is not ruled out | Nelemans et al. 2026 (arXiv:2611.36976): the candidate and its interpretation are theirs |
 
 ## Layout
 
 - `docs/` : one page per note (the text of the record).
 - `data/<Gaia DR4 source id>/` : the catalogue rows used and the derived tables, with a `README.md` describing each file.
 - `scripts/<Gaia DR4 source id>/` : the scripts that produced the tables, with a `README.md`.
+- `scripts/common/` : `mass_from_catalogue_row.py`, the companion mass from a DR4 orbit row (notes 2-4).
 - `figures/` : figures referred to by the notes.
 - `MANIFEST.sha256` : SHA-256 checksums of all files (`shasum -a 256 -c MANIFEST.sha256`).
 
 ## Data and reproduction
 
 The tables are computed from public products: Gaia DR4 and DR3 (ESA Gaia Archive), the UKIRT Hemisphere Survey (WFCAM
-Science Archive), Pan-STARRS1 DR2 (MAST), 2MASS (IRSA) and VizieR. The scripts are included as they were run, with local
+Science Archive), Pan-STARRS1 DR2 (MAST), 2MASS (IRSA), TESS light curves (MAST) and VizieR. The scripts are included as they were run, with local
 folder names replaced by `work/` and the archive login helper replaced by an anonymous session (the Gaia DR4 tables used
 here are served without a login). The scripts were written step by step during the work and are not a single pipeline;
 `scripts/<id>/README.md` says which of them were re-run from this folder and reproduce the data files, and which need
-downloads that are not included (survey images, model grids). Package versions are in `requirements.txt`.
+downloads that are not included (survey images, model grids, TESS light curves). The joint fits of notes 2 and 3 were
+made with ExoPlanetLab v1.0.0 (github.com/hobbsSe/ExoPlanetLab, GPL-3.0), which is not included; its configuration files
+and the summary numbers are. Package versions are in `requirements.txt`.
 
 ## Licences and credit
 

@@ -1,0 +1,11 @@
+== 6383229053001389312: 43 epochs; columns: ['solution_id', 'source_id', 'transit_id', 'rv_validity_flag', 'rv_invalid_reason', 'vbroad_validity_flag', 'vbroad_invalid_reason', 'grvs_validity_flag', 'grvs_invalid_reason', 'emission_lines', 'rv_assumed_sb2', 'radial_velocity', 'radial_velocity_error', 'radial_velocity_status', 'rad_vel_bary_corr', 'obs_time_bary_corr', 'obs_time_rv', 'raw_radial_velocity_error', 'radial_velocity_mc_error', 'els_probability', 'rv_outlier_probability', 'rv_outlier_condition', 'outlier_status', 'vbroad', 'vbroad_error', 'grvs_flux', 'grvs_flux_error', 'grvs_mag', 'grvs_mag_error', 'grvs_zero_point', 'expected_sig_to_noise', 'rv_systematic_corr']
+   rv_validity_flag: {True: 43}
+   outlier_status: {0: 43}
+   rv_assumed_sb2: {False: 43}
+   emission_lines: {False: 43}
+   n used 43; span -961 to 904 d; median err 2.02 km/s
+   DR4 orbit: P 12.4708 e 0.121 omega 335.0 Tp -3.58 K1 12.52+-0.46 gamma -7.52
+   (a) fixed DR4 shape: K1 12.52+-0.44 gamma -7.52; chi2/dof 1.17; rms 2.13 vs median err 2.02; max |res/err| 2.8
+       constant-velocity model: chi2/dof 20.6
+   (b) free Keplerian: P 12.4738+-0.0017 e 0.082+-0.043 omega 318.4 K1 12.41+-0.47 gamma -7.37; chi2/dof 1.19
+   RV-only sinusoid scan, best periods (d, chi2): [(np.float64(12.471), np.float64(52.8)), (np.float64(12.485), np.float64(88.7)), (np.float64(12.457), np.float64(165.4)), (np.float64(12.5), np.float64(265.3)), (np.float64(12.443), np.float64(379.4))]

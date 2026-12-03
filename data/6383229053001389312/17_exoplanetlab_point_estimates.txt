@@ -1,0 +1,3 @@
+EPL peel (astro only): a0 0.775 mas, i 106.5 deg, dark M2 0.0598 Msun = 62.6 MJ
+EPL joint start (MAP-ish): a0 0.778 mas, i 106.8 deg, dark M2 0.0601 Msun = 62.9 MJ; spectroscopic M2 61.6 MJ
+DR4 OrbitalAlternative: a0 0.776 mas, i 106.9 deg, dark M2 0.0599 Msun = 62.8 MJ

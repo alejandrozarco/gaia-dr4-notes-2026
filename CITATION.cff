@@ -15,7 +15,12 @@ abstract: >-
   (40.66 +- 0.17 mas) and proper motion similar to Alcor's and near-infrared photometry (UKIRT Hemisphere Survey)
   consistent with an early-L dwarf; if it has the age of the Ursa Major group, models give about 0.057 solar masses. It is
   a possible companion of Alcor at about 810 au in projection; it has no spectrum and no radial velocity and is not shown
-  to be bound. Not peer reviewed; nothing here is confirmed and no priority is claimed.
+  to be bound. Note 2: Gaia DR4 2834109972144324864 (TIC 242446757), a subgiant with a DR4 astrometric-spectroscopic orbit of
+  1091 d and a possible dark companion of about 1.5-1.6 solar masses. Note 3: Gaia DR4 6383229053001389312 (LEHPM 4415), a
+  mid-M dwarf at 19.4 pc for which DR4 gives a 12.47-d orbit and a companion of about 62 Jupiter masses; checks on the epoch
+  data and TESS data. Note 4: the Gaia DR4 orbit of WDJ020915.51+380425.92, a white dwarf + massive companion candidate of
+  Nelemans et al. (2026); the DR4 orbit gives a companion of about 1.35 solar masses. Not peer reviewed; nothing here is
+  confirmed and no priority is claimed.
 keywords:
   - Gaia DR4
   - brown dwarfs
@@ -25,4 +30,10 @@ keywords:
   - 80 UMa
   - Ursa Major moving group
   - Gaia DR4 1565090038328509696
+  - astrometric binaries
+  - compact companions
+  - Gaia DR4 2834109972144324864
+  - Gaia DR4 6383229053001389312
+  - LEHPM 4415
+  - WDJ020915.51+380425.92
 license: CC-BY-4.0

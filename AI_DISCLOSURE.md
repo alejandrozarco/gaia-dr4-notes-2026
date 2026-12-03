@@ -6,7 +6,8 @@ did not check the code or the numbers line by line, and no professional astronom
 
 **Models.** Claude models (Anthropic), run through Claude Code, for the queries, the analysis, the figures and this
 package. A draft of note 1 was also read by a second AI model (an OpenAI model, run through the Codex CLI); each point it
-raised was re-checked before a change was made. Checks made by AI models are not peer review.
+raised was re-checked before a change was made. Drafts of notes 2 and 4 were read by a separate run of a Claude model that
+worked from the data only; no such pass was made on note 3. Checks made by AI models are not peer review.
 
 **Corrections made during the work (note 1, Gaia DR4 1565090038328509696).**
 - An early draft gave the mass range from the 400-Myr row of the model tables (0.052-0.059 Msun); it was recomputed at
@@ -23,13 +24,27 @@ raised was re-checked before a change was made. Checks made by AI models are not
   epoch (data file 21).
 - The wording of the title and text was toned down ("possible" instead of "probable").
 
+**Corrections made during the work (notes 2-4).**
+- Note 2: the astrometric companion mass was first given without DR4's tentative parallax bias (1.72 Msun); with it the value
+  is 1.49 Msun. One outlying radial-velocity transit that the catalogue flags did not mark was removed, which removed an
+  apparent excess scatter (chi2 per degree of freedom 1.79 to 0.62). The level at which an inner pair of two dwarfs is
+  disfavoured was first given as 2-3 sigma; it is about 2.4 sigma on the measurement error alone and 1.3 sigma with the
+  spread of the prediction.
+- Note 3: none recorded. The Mann et al. 2019 relation for the star's mass was applied with coefficients recalled by an AI
+  model, not copied from the paper.
+- Note 4: an early draft took the companion mass from a fit made here and gave "combined mass above the Chandrasekhar
+  limit" as a heading; the mass now comes from the catalogue row, and that heading was dropped. The masses were first given
+  without the parallax bias; both versions are now given.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made.
+tests were made. For notes 2-4 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
+in this repository; for note 3 the sampler reported poor mixing.
 
 **What this means for use.** The notes are to be checked independently; nothing here is confirmed. Credit for
 confirming, refining or refuting any of them belongs to whoever does that work. Questions, checks and corrections:

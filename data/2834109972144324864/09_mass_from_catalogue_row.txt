@@ -1,0 +1,10 @@
+# with DR4 tentative_parallax_bias subtracted; M1 uniform over 0.90-1.15 Msun
+2834109972144324864 AstroSpectroSB1: P 1091.3351 d, e 0.549, i 86.6 deg, a0 1.280 mas, parallax 0.703 - (-0.0619) mas
+  astrometric mass function 0.5257 Msun; M2 (dark companion) = 1.494 (1.423-1.566) Msun = 1565.3 MJ; P(M2 > 1.4) = 0.912
+  spectroscopic mass function 0.5871 Msun; M2 (K1, i) = 1.593 (1.43-1.769) Msun = 1668.5 MJ; P(M2 > 1.4) = 0.881
+  a0/a1 = 0.962 +- 0.063
+# without the parallax bias
+2834109972144324864 AstroSpectroSB1: P 1091.3351 d, e 0.549, i 86.6 deg, a0 1.280 mas, parallax 0.703 - (0.0) mas
+  astrometric mass function 0.6772 Msun; M2 (dark companion) = 1.723 (1.639-1.809) Msun = 1804.6 MJ; P(M2 > 1.4) = 1.000
+  spectroscopic mass function 0.5871 Msun; M2 (K1, i) = 1.593 (1.43-1.769) Msun = 1668.5 MJ; P(M2 > 1.4) = 0.881
+  a0/a1 = 1.047 +- 0.069

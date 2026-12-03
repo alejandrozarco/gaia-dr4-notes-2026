@@ -1,0 +1,5 @@
+# inner_pair.py 2026-12-03T10:07:57Z
+## 2834109972144324864 (DPAC M1/M2; refit a0/a1; A_G 0.12)
+primary M_G 2.954 (2.894-3.014)
+(a) single MS companion: flux ratio 1.200 (0.696-1.957), predicted a0/a1 0.108 (-0.058-0.303), measured 0.972 +- 0.062 -> 4.6 sigma
+(b) inner pair 2 x M2/2:  flux ratio 0.119 (0.066-0.210), predicted a0/a1 0.826 (0.724-0.894), measured 0.972 +- 0.062 -> 1.3 sigma

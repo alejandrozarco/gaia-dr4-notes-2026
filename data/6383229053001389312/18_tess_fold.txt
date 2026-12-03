@@ -1,0 +1,21 @@
+ sector     n     rms_ppm  n_flare_events_5sig          span
+      1 18276 2789.211729                    5 1325.3-1353.2
+     13 17223 2909.684499                    4 1657.0-1682.4
+     27 16780 2929.136332                    8 2036.3-2060.6
+     67 12840 3004.461611                    8 3126.6-3150.1
+     94 15001 2875.380328                    3 3857.2-3881.0
+    103 14996 2651.086362                    7 4153.4-4177.4
+    104 15701 2685.295369                    1 4179.5-4204.5
+DR4 ephemeris: P 12.47078 d, Tp(BTJD) 933.293; T_front(BTJD) 936.825; T_back 943.930; phase sep 0.570
+cycles from DR4 Tp to last TESS point: 262; ephemeris sigma there ~ 0.51 d
+front(transit) |dphase|<0.01: n 2171, mean depth 79 ppm +- 61
+front(transit) |dphase|<0.03: n 6472, mean depth 12 ppm +- 36
+back(occultation) |dphase|<0.01: n 2119, mean depth 53 ppm +- 61
+back(occultation) |dphase|<0.03: n 6202, mean depth 61 ppm +- 35
+top box SNRs at DR4 P (snr, depth ppm, dur h, phase, n):
+  4.0 282 4 +0.202 1614
+  3.7 301 3 +0.202 1208
+  3.4 334 2 +0.203 807
+  3.3 329 2 +0.202 808
+  3.3 268 3 +0.199 1190
+noise floor: overall std ppm 2804.7404351368486 n 108343

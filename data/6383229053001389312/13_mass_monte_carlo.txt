@@ -1,0 +1,5 @@
+OrbitalAlternative dark (a0=0.776): M2 0.0599 (0.0575-0.0623) Msun = 62.7 MJ (60.2-65.3); P(>0.075 Msun) 0.0000
+AstroSpectroSB1 dark (a0=0.763): M2 0.0587 (0.0563-0.0611) Msun = 61.5 MJ (59.0-64.0); P(>0.075 Msun) 0.0000
+AstroSpectroSB1 spectroscopic (K1 12.52, i 107.4): f(M) 2.479e-03; M2 0.0592 (0.0562-0.0623) Msun = 62.0 MJ (58.8-65.3); P(>0.075 Msun) 0.0000
+   M2 sin i (minimum, from K1 only): 0.0560 (0.0532-0.0589) Msun = 58.7 MJ (55.7-61.7); P(>0.075 Msun) 0.0000
+a1 (from K1, i) 0.768 mas vs a0 0.763 mas -> a0/a1 0.993

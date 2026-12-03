@@ -1,0 +1,9 @@
+plx_corr 51.470 mas (bias -0.0600); d 19.43 pc; M_Ks 7.667; M_G 11.623; M_W1 7.463
+M1 Mann19 (n=5, no Fe/H): 0.2105 (16-84 0.2059-0.2152)
+DR4 comparisons: nss_masses m1 0.2113 (0.2046-0.2183, IsocLum); FLAME 0.2186 (0.207-0.232); GSP-Phot 0.2315; EEM m1_g_rp 0.182 (M4.6)
+  dark 62 MJ BD: a_rel 0.0680 AU = 14.62 Rsun; predicted a0 0.769 mas (DR4 0.763+-0.020)
+  0.075 Msun (H-burning limit), beta_G~0.01: a_rel 0.0693 AU = 14.90 Rsun; predicted a0 0.901 mas (DR4 0.763+-0.020)
+  0.09 Msun M8-ish star, beta_G~0.025: a_rel 0.0705 AU = 15.16 Rsun; predicted a0 0.996 mas (DR4 0.763+-0.020)
+  0.12 Msun M6 star, beta_G~0.06: a_rel 0.0728 AU = 15.65 Rsun; predicted a0 1.135 mas (DR4 0.763+-0.020)
+transit needs |90-i| < 1.49 deg (generous, at periastron); DR4 i 107.36+-1.37 -> |90-i| 17.4 deg
+geometric transit prob (random orientation) 0.024; central duration ~1.6 h; depth ~13%

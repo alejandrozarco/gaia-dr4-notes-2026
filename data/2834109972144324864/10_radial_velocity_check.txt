@@ -1,0 +1,6 @@
+== 2834109972144324864: 53 epochs; rv_assumed_sb2 {False: 53}; emission {False: 53}
+   DR4 orbit: AstroSpectroSB1 P 1091.34 e 0.549 omega 353.4 Tp -332.65 K1 20.73+-1.24 gamma 0.93
+   (a) fixed DR4 shape: K1 21.62 gamma 0.28; chi2/dof 1.79; rms 7.79 vs median err 5.54
+       constant-velocity model: chi2/dof 8.1
+   (b) free Keplerian: P 1078.8 e 0.552 omega 356.4 K1 21.98 gamma 0.37; chi2/dof 1.93
+2834109972144324864 after removing the 2944.0986 outlier: n 49; K1 20.66 gamma 1.07; chi2/dof 0.62; rms 5.21 vs median err 5.53
