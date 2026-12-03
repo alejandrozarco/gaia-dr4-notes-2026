@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
+title: "Gaia DR4 leads for follow-up, 2026"
+version: "v0.1"
+type: dataset
+authors:
+  - family-names: Zarco
+    given-names: A.
+date-released: "2026-12-03"
+repository-code: "https://github.com/alejandrozarco/gaia-dr4-leads-2026"
+abstract: >-
+  Notes on objects in the public Gaia DR4 tables that may be worth following up, with the catalogue rows used, derived
+  tables and scripts. Note 1: Gaia DR4 1565090038328509696 (G = 19.1), 32.8 arcsec from Alcor (80 UMa), has a DR4 parallax
+  (40.66 +- 0.17 mas) and proper motion similar to Alcor's and near-infrared photometry (UKIRT Hemisphere Survey)
+  consistent with an early-L dwarf; if it has the age of the Ursa Major group, models give about 0.057 solar masses. It is
+  a possible companion of Alcor at about 810 au in projection; it has no spectrum and no radial velocity and is not shown
+  to be bound. Not peer reviewed; nothing here is confirmed and no priority is claimed.
+keywords:
+  - Gaia DR4
+  - brown dwarfs
+  - L dwarfs
+  - wide companions
+  - Alcor
+  - 80 UMa
+  - Ursa Major moving group
+  - Gaia DR4 1565090038328509696
+license: CC-BY-4.0

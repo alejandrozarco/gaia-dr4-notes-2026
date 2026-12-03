@@ -1,0 +1,14 @@
+# multiframeID,extNum,filterID,ra,dec,aperMag3,aperMag3Err,ppErrBits,classStat,xErr,yErr,mjdObs
+#
+# Results of Query: Database UHSDR3 03/12/26 10:19
+# SELECT d.multiframeID,d.extNum,d.filterID,d.ra,d.dec,d.aperMag3,
+# d.aperMag3Err,d.ppErrBits,d.classStat,d.xErr,d.yErr,m.mjdObs FROM 
+# uhsDetection d JOIN Multiframe m ON d.multiframeID=m.multiframeID 
+# WHERE d.ra between 201.3065 and 201.3095 and d.dec between 54.9963 
+# and 54.9976
+# Column Headers at start of file AND below
+#
+# multiframeID,extNum,filterID,ra,dec,aperMag3,aperMag3Err,ppErrBits,classStat,xErr,yErr,mjdObs
+            13251488,   3,   4,    +201.3082626,     +54.9969630,    +13.380110,     +0.002996,         16,     +1.500641,     +0.010317,     +0.010375,  +60079.3638430
+            11107736,   3,   5,    +201.3080331,     +54.9969743,    +12.733039,     +0.003267,         16,     +1.916122,     +0.010730,     +0.010776,  +58650.2918870
+             8360775,   3,   3,    +201.3078054,     +54.9969799,    +14.033065,     +0.003832,         16,     +5.062119,     +0.011025,     +0.010931,  +57040.6743500

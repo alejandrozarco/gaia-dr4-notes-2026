@@ -1,0 +1,8 @@
+# Versions used for the tables and figures (Python 3.12.11)
+numpy==2.4.4
+scipy==1.17.1
+pandas==2.3.3
+astropy==7.2.0
+matplotlib==3.10.9
+requests==2.33.1
+astroquery==0.4.11         # scripts/1565090038328509696/dig/fc.py, v1.py (VizieR)

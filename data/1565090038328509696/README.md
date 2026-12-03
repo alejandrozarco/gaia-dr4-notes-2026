@@ -1,0 +1,33 @@
+# Data files for note 1: Gaia DR4 1565090038328509696
+
+Rows as retrieved on 2026-12-03 (UTC); derived tables were computed from these rows. "Derived" marks tables computed here.
+
+| file | content |
+|---|---|
+| `01_gaia_dr4_gaia_source_target_and_alcor.csv` | Gaia DR4 `gaiadr4.gaia_source` rows of the source and of Alcor (1565090003967879424), including `tentative_parallax_bias` |
+| `02_uhs_dr3_detections.csv` | UKIRT Hemisphere Survey DR3 detections (WFCAM Science Archive): J 2015.05, K 2019.4, H 2023.3 (MKO, aperMag3) |
+| `03_ps1_dr2_detections.csv` | Pan-STARRS1 DR2 single-epoch detections (MAST), 2010-2014 |
+| `04_photometry_compiled.csv` | compiled photometry with notes on contamination, and absolute magnitudes (derived) |
+| `05_proper_motion_without_gaia.csv` | proper motion from ground-based positions only (derived) |
+| `06_relative_motion_vs_alcor.csv` | proper motion of the source minus Alcor's, and the tangential velocity, for four references for Alcor's motion (DR4, EDR3, Hipparcos-Gaia long-term mean, Hipparcos) (derived) |
+| `07_spectral_type_from_published_relations.csv` | spectral type from the Dupuy & Liu 2012 and Kirkpatrick et al. 2021 relations (numeric scale: M6 = 6, L0 = 10) (derived) |
+| `08_mass_interpolation_bhac15_atmo2020.csv` | mass interpolated in the Baraffe et al. 2015 and ATMO 2020 (Phillips et al. 2020) tables at 0.3-0.625 Gyr from log L, Teff and absolute magnitudes (derived) |
+| `09_alcor_glare_mirror_apertures.csv` | residual light of Alcor at the source's separation at other position angles (derived) |
+| `10_2mass_rows_near_1999_position.csv` | 2MASS All-Sky PSC row of Alcor and Point Source Reject Table rows within 1.5" of the source's 1999 position (IRSA), with separations (derived columns) |
+| `11_vizier_all_catalogue_cone_20as_summary.txt` | summary of an all-catalogue VizieR cone of 20" (CfA mirror), with distances to the source's 1990-2023 track and to Alcor (derived) |
+| `12_gaia_dr3_gaia_source_target_and_alcor.csv` | Gaia DR3 `gaiadr3.gaia_source` rows of the source (position only) and of Alcor |
+| `13_gaia_dr4_ap_xp_esp_ucd_row.csv` | Gaia DR4 `gaiadr4.ap_xp` row of the source: ESP-UCD temperature, its uncertainty and flag |
+| `14_gaia_dr3_parallax_35_47_within_8deg.csv` | Gaia DR3 sources within 8 deg of Alcor with parallax 35-47 mas (37 rows); eleven of them, including Alcor and Mizar A and B, have proper motions within 25 mas/yr of Alcor's long-term motion |
+| `15_mass_at_414myr_bhac15_atmo2020.csv` | mass at 300, 391, 414, 437 and 500 Myr for log L/Lsun = -3.83, -3.73 and -3.63 (derived) |
+| `16_epoch_astrometry_subset_fits.csv` | refits of the Gaia DR4 epoch astrometry of the source and of two comparison sources (1563591988094487424 and 1563588822704413056): all transits, and subsets by scan direction, distance from a spike line, time and field of view; jackknife errors (derived) |
+| `17_epoch_astrometry_shift_terms.csv` | refits of the source with added terms for a shift toward Alcor (derived) |
+| `18_epoch_astrometry_transits_alcor_geometry.csv` | per transit: scan angle, offsets of Alcor along and across the scan, distance of the source from the nearer spike line, residual (derived) |
+| `19_uhs_comoving_search_limits.csv` | search for further co-moving sources in the UHS images: 5-sigma limits per annulus and band, and the corresponding masses (ATMO 2020; 0.3, 0.414 and 0.5 Gyr) (derived) |
+| `20_uhs_comoving_search_objects_examined.csv` | objects examined in that search, around Alcor and Mizar, with the reason each was set aside (derived). Three cells were reworded when this copy was made: the label of the control row, the verdict of row `m801`, and the reason of row `c27`, which now refers to file 21 |
+| `21_uhs_ghost_position_test.csv` | position of the compact feature 27" from Alcor, and of the corresponding feature near Mizar, relative to the line from the star to the image reference pixel, per image (derived) |
+| `gaia_epoch_astrometry/EPOCH_ASTROMETRY_DR4_<id>.xml` | Gaia DR4 epoch astrometry of the three sources (ESA Gaia Archive DataLink, `RETRIEVAL_TYPE=EPOCH_ASTROMETRY`, `DATA_STRUCTURE=DATAMODEL_GAIA`), as downloaded |
+| `gaia_epoch_astrometry/gaia_source_ref.csv` | `gaiadr4.gaia_source` rows of the three sources and Alcor, used as the reference for the refits |
+
+Credit: Gaia DR4 and DR3, ESA/Gaia/DPAC (Gaia Collaboration 2026, doi:10.57780/esa-da4c46f; Gaia Collaboration 2023);
+UKIRT Hemisphere Survey (Dye et al. 2018 and later releases; WFCAM Science Archive); Pan-STARRS1 (Chambers et al. 2016;
+MAST); 2MASS (Skrutskie et al. 2006; IRSA); VizieR (CDS). These rows remain under their providers' terms.

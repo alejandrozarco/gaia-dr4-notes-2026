@@ -1,0 +1,22 @@
+source,band,mag,err,epoch,note,absmag
+Gaia DR4,G,19.105,0.002,2014.6-2020.0,PSF/LSF; unreliable_g_photometry=False; reference band,17.15377219564428
+Gaia DR4,BP,20.394,0.23,,flux_over_error 4.7; strongly contaminated (expected BP~23 for L1),18.442772195644277
+Gaia DR4,RP,17.36,0.03,,"window photometry; ~0.15-0.2 mag too bright vs G (halo/spike), 2 contaminated XP transits",15.408772195644278
+Gaia DR3,G,19.137,0.008,2014.6-2017.4,,17.18577219564428
+Gaia DR3,RP,17.528,0.071,,,15.576772195644278
+Gaia DR3,BP,19.721,0.28,,contaminated,17.76977219564428
+PS1 DR2 mean,i,17.581,0.067,2010-2014,nDet 23 (i/z/y only); halo/N-spike region; i may be biased bright,15.629772195644279
+PS1 DR2 mean,z,16.399,0.041,2010-2014,,14.44777219564428
+PS1 DR2 mean,y,15.381,0.02,2010-2014,,13.42977219564428
+Legacy DR9-north (MzLS),z_AB,16.739,0.005,2016-2018,"rchisq 956, maskbits 2830 (bright-star/halo); differs from PS1 z by 0.34",14.78777219564428
+Legacy DR9-north (BASS),g_AB,19.998,0.05,,"junk: rchisq 4327, on Alcor spike",18.04677219564428
+Legacy DR9-north (BASS),r_AB,19.065,0.05,,junk: rchisq 3129,17.11377219564428
+UHS DR3 (MKO),J,14.033,0.004,2015.05,"aperMag3, ppErrBits 16 (deblended), jClass=1",12.08177219564428
+UHS DR3 (MKO),H,13.38,0.003,2023.37,"detection-level aperMag3, ppErrBits 16",11.428772195644282
+UHS DR3 (MKO),K,12.733,0.003,2019.45,"aperMag3, ppErrBits 16",10.78177219564428
+unWISE (Schlafly+19),W1,12.536411359260395,0.005,2010-2016,fracflux 0.13: 87% of PSF flux from neighbours (Alcor) -> unreliable,10.585183554904674
+unWISE (Schlafly+19),W2,12.081706663129559,0.007,,fracflux 0.17 -> unreliable,10.130478858773838
+2MASS,JHK,,,1999,no PSC source within 15 arcsec (Alcor halo; J~14 should have been detectable),
+CatWISE2020,W1W2,,,,no source within 60 arcsec (absent),
+AllWISE,W1W2,,,,"nearest 4.0 arcsec, ccf ddHd halo/spike artefact, not this object",
+SDSS DR17,ugriz,,,2002.35,"mode 4, garbage psf mags (i=24.3, z=18.4), raErr 1.6 arcsec",

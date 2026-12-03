@@ -1,0 +1,10 @@
+method,pmra,e_pmra,pmdec,e_pmdec,note
+"PS1 DR2 detections only, 18 epochs 2010.1-2014.4, plx fixed 40.72",127.04265744017712,18.33464608457083,-17.18342345894131,9.90302562857663,"per-epoch scatter RA 118 mas, Dec 64 mas"
+PS1 mean epoch 2012.13 (plx-corrected) -> Gaia DR4 2017.5 position,122.47361257303665,9.956712565257009,9.753286260433002,3.429273312641893,"uses only Gaia position, not Gaia pm"
+PS1 residuals from Gaia DR4 5-par track (mean),,,,,"mean dRA* -43+-27 mas, mean dDec -115+-14 mas (Alcor lies ~S; halo bias expected toward -Dec)"
+"SDSS DR17 2002.35 (mode 4, raErr 1.6as) -> Gaia DR4 position",108.04518568616166,104.93461321287369,-0.5830561455227874,104.93461321287369,junk-quality detection in Alcor halo
+Gaia DR3 2-param position 2016.0 -> DR4 2017.5 (Gaia-internal),114.93551750138457,0.7755625437344918,-10.520305130512495,1.0075334300952423,DR3 2-par pos absorbs parallax as noise; not independent of Gaia
+Gaia DR2 2-param position 2015.5 -> DR4 2017.5 (Gaia-internal),104.96099725577874,3.15,-27.9941939965056,4.85,DR2 errors 6-10 mas
+UHS-only J2015.07/K2019.48/H2023.39 (adopt 30 mas/epoch),120.33394370099991,5.096649615896559,-11.959640160229576,5.096649615896559,
+PS1+UHS common zero point (no Gaia data used),122.8895146099499,3.4238701286275264,5.035785869127034,3.8592179828071425,
+PS1+UHS separate zero points (no Gaia data used),120.98668491083171,5.4223387385912405,-12.467901320694565,4.842360246295377,

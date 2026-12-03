@@ -1,0 +1,18 @@
+field,label,xi_arcsec_J2015,eta_arcsec_J2015,sep_host_arcsec,J,H,K,mu_ra_masyr,mu_dec_masyr,mu_err,source_of_motion,verdict,reason
+alcor,ctrl (the source of note 1),0.85,32.85,32.8,14.03,13.38,12.73,109.9,-9.0,2.8 (x~1.9 for chi2),own 4-epoch centroids J15/J17/K19/H23,positive control recovered,Gaia DR4 (114.6 -11.6); catalogue J15-H23 pair gives (111.4 -6.9)+-3.5
+alcor,c27,-23.23,14.61,27.4,15.71,15.83,15.75,102.2,-44.1,3.8,own 4-epoch centroids,artefact (optical ghost of Alcor),lies on the line from Alcor to the image reference pixel at 2.25-2.27 % of the distance in all four images; the same feature lies at 2.23-2.25 % around Mizar (file 21)
+alcor,c21,-10.07,18.67,21.1,15.65,16.05,15.87,111.6,17.7,14 (chi2 60/4),own 4-epoch centroids,artefact (halo ring structure),diffuse S/N~3-4 feature on Alcor halo rings; inconsistent positions; not PSF-like
+alcor,c3,-0.64,2.97,3.0,10.1,10.4,10.0,118,8,3.5,catalogue,artefact (Alcor PSF core),inside saturated core/spike
+alcor,c80,-57.39,-55.99,80,19.3,18.8,,87.4,-23.3,18 (chi2 47/4),own 4-epoch centroids,artefact/noise,"on Alcor diagonal diffraction spike; pixel-sized (FWHM<0.5"") in J15 and K19"
+alcor,k914/k866,-198/-259,242/183,313/317,,16.0/16.7,16.3/15.6,~100,~0,13-15,catalogue K-H pair,artefact,on Alcor diagonal spike in K19/H23; not present in J15/J17
+alcor,k1082,-106.4,57.4,120,,18.6,17.6,101,37,30,own centroids,noise,S/N 1-3 in all epochs
+alcor,k1048/k1074/k984/k992/j265/j281/j294,various,,83-390,18-19.4,17.6-18.7,17-17.6,|mu|<30,,12-18,own 4-epoch centroids,static background,pair motion was K-epoch scatter
+alcor,k998/k947,149.6/296.6,360/259,390/394,19.2/18.6,18.4/18.1,17.5/17.1,~-17 / ~0 (J15->H23),,,catalogue J/H positions,static background,KH pair motion from K scatter; adjacent-detector stamps checked
+alcor,o111/o112/o94 (own peaks),110.5/111.5/94.0,67.5/25.2/80.1,124-130,18.8,18.1-18.5,17.1-17.5,|mu|<35,,10-13,own 4-epoch centroids,static background,
+alcor,CatWISE 205,191.1,-261.9,324,>19.4,>18.8,>17.7,304 (CatWISE),64,74,CatWISE2020,rejected (colour),W1-W2=1.24 W2=16.47 but no UHS detection: a brown dwarf with W1-W2~1.2 has J-W2~2 => J~18.5 would be detected
+alcor,CatWISE 250 + chain,249,-208,324-353,,,,197,46,66,CatWISE2020,artefact (WISE spike),chain of very red W2-only sources along PA~130 deg with ab_flags D (and opposite chain PA~310)
+alcor,CatWISE 427,-189.9,-156.4,246,>19.4,>18.8,>17.7,108,-9,35,CatWISE2020,rejected,cc_flags dh (spike/halo); W1-W2=0.56 with J-W2>3.4 not a brown-dwarf colour
+mizar,m801,136.4,98.4,168 (550 from Alcor),19.02,18.67,,88,24,26 (chi2 22/4),own 4-epoch centroids,not credible,3.4 sigma from zero only; bad chi2; J-H=+0.35 at M_J~17 inconsistent with a T/Y dwarf at Mizar's distance
+mizar,m1001/m820/m879/m861/m455/m610/m789/m1157,various,,41-170,,,,,,,stamps,artefacts,on Mizar diffraction spikes / horizontal cross-talk band / halo edge
+mizar,m743/m897/m825/others,various,,,~19,~18.6,,inconsistent,,25-60,own centroids,noise,no consistent PSF-like source in the stamps
+mizar,Mizar ghost,-25.7,19.6,32.5,,14.34,14.27,169,-83,8 (K-H),catalogue,artefact (optical ghost of Mizar),used as the ghost test for c27
