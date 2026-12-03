@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.1"
+version: "v0.2"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
