@@ -7,7 +7,7 @@ did not check the code or the numbers line by line, and no professional astronom
 **Models.** Claude models (Anthropic), run through Claude Code, for the queries, the analysis, the figures and this
 package. A draft of note 1 was also read by a second AI model (an OpenAI model, run through the Codex CLI); each point it
 raised was re-checked before a change was made. Drafts of notes 2 and 4 were read by a separate run of a Claude model that
-worked from the data only; no such pass was made on notes 3 and 5. Checks made by AI models are not peer review.
+worked from the data only; no such pass was made on notes 3, 5, 6 and 7. Checks made by AI models are not peer review.
 
 **Corrections made during the work (note 1, Gaia DR4 1565090038328509696).**
 - An early draft gave the mass range from the 400-Myr row of the model tables (0.052-0.059 Msun); it was recomputed at
@@ -62,13 +62,27 @@ in the repository are those of the second pass. Corrections during the work: non
 was started and not finished; it is not used. The refit of the epoch astrometry is a simple least-squares fit made for
 this note; its test for scan-angle effects covers only a pattern that is fixed in scan angle.
 
+**Notes 6 and 7 (Gaia DR4 4189125046835748352 and 3431656505612377856, added 2026-12-04).** Both objects were selected from
+DR4 `nss_masses` by runs of a Claude model (the selections are described in the notes), which also refitted the epoch
+astrometry; when the notes were written the refits were run again from the repository folders and reproduced the stored
+output, and the masses were recomputed from the archive rows. The notes were made public at 00:32 UTC with one check of the
+search for earlier records still open (the VizieR cone on a second mirror), with the owner's agreement; that check ended at
+03:01 and 06:45 UTC, found no catalogue that reports a companion, and the search paragraphs were updated at 07:19 UTC.
+Corrections during the work: one phrase in note 6 was toned down ("probably faint" to "would be expected to be faint").
+
+**Correction after release (notes 6 and 7, 2026-12-04).** The search for earlier records used Zenodo's search, which does
+not read the tables inside records. Downloading the files of 23 Zenodo records of DR4 projects later the same day showed
+that F. D. Juenemann had listed the star of note 6 as a compact-companion candidate on 2026-12-02 and 2026-12-03, and that
+W. Myung's data files of 2026-12-03 listed the source of note 7 as a candidate; note 7 had said that Myung's records concern
+other white dwarfs. Both records are now credited under "Earlier records", and the sentence in note 7 is corrected.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made. For notes 2-5 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+tests were made. For notes 2-7 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
 here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
 in this repository; for note 3 the sampler reported poor mixing.
 
