@@ -1,0 +1,6 @@
+3431656505612377856 Orbital: P 951.4073 d, e 0.118, i 74.6 deg, a0 18.520 mas, parallax 10.290 - (-0.0476) mas
+  astrometric mass function 0.8475 Msun; M2 (dark companion) = 1.648 (1.449-1.878) Msun = 1726.1 MJ; P(M2 > 1.4) = 0.898
+3431656505612377856 Orbital: P 951.4073 d, e 0.118, i 74.6 deg, a0 18.520 mas, parallax 10.290 - (0.0) mas
+  astrometric mass function 0.8593 Msun; M2 (dark companion) = 1.662 (1.462-1.895) Msun = 1741.5 MJ; P(M2 > 1.4) = 0.909
+3431656505612377856 Orbital: P 951.4073 d, e 0.118, i 74.6 deg, a0 18.520 mas, parallax 10.290 - (-0.0476) mas
+  astrometric mass function 0.8475 Msun; M2 (dark companion) = 1.601 (1.42-1.817) Msun = 1677.2 MJ; P(M2 > 1.4) = 0.868

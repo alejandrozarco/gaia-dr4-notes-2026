@@ -1,0 +1,18 @@
+transits 63, used CCD observations 478 in 55 transits; span 2014.91-2019.92 = 1830 d; median centroid error 0.25 mas; AGIS single-star excess noise 0.54 mas
+5-parameter single star: chi2 2608 for 473 dof; plx 0.511, pm (-6.36, -23.80)
+circular-orbit period scan, best periods (d) and chi2: [(883.559, 598)] ; best more than 10 % away: [(972.027, 818)]
+one orbit: chi2 466 for 466 dof with jitter 0.13 mas (chi2 without jitter 585);
+  P 888.4243 +- 6.2106 d, e 0.170 +- 0.054, T0 392.67 d, a0 0.867 +- 0.026 mas, i 19.37 +- 5.79 deg, plx 0.428 +- 0.028, pm (-6.268, -23.665)
+  Thiele-Innes A, B, F, G (mas): -0.465 +- 0.023, 0.710 +- 0.035, -0.725 +- 0.028, -0.418 +- 0.038
+  residuals per transit: rms 0.09 mas, median error 0.10 mas, largest |res|/err 3.3; rms per CCD 0.29 mas
+acceleration added: (-0.02 +- 0.03, -0.01 +- 0.02) mas/yr^2, delta chi2 0.9 for 2 parameters
+second circular signal on top of the orbit: largest delta chi2 (4 parameters): [(6.8, 9.6), (6.0, 9.5), (9.4, 9.1), (9.4, 9.0), (10.7, 8.9)] ; median delta chi2 2.0, 99.9th percentile 8.6
+scan-angle harmonics, same weights (jitter 0.13 mas): single star chi2 2058; single star + harmonics n=2..5 (8 parameters) chi2 1712; orbit (7 parameters) chi2 466
+  orbit + harmonics n=2: delta chi2 3.2 for 2 parameters; amplitudes (mas) n=2: 0.144
+  orbit + harmonics n=3: delta chi2 1.6 for 2 parameters; amplitudes (mas) n=3: 0.054
+  orbit + harmonics n=5: delta chi2 1.9 for 2 parameters; amplitudes (mas) n=5: 0.029
+  orbit + harmonics n=2,3,4,5: delta chi2 8.0 for 8 parameters; amplitudes (mas) n=2: 0.312, n=3: 0.264, n=4: 0.076, n=5: 0.135
+  orbit + harmonics n=2..5: a0 0.876 mas, i 23.5 deg
+  first half (239 obs): Thiele-Innes -0.454 +- 0.059, 0.694 +- 0.093, -0.750 +- 0.056, -0.478 +- 0.111; a0 0.889 +- 0.065 mas, i 21.4 +- 8.8 deg
+  second half (239 obs): Thiele-Innes -0.463 +- 0.033, 0.724 +- 0.048, -0.686 +- 0.041, -0.422 +- 0.053; a0 0.860 +- 0.037 mas, i 20.7 +- 6.8 deg
+  difference between the halves in A, B, F, G, in units of its error: 0.1, -0.3, -0.9, -0.5; chi2 of the four differences together 1.4 (4 dof)

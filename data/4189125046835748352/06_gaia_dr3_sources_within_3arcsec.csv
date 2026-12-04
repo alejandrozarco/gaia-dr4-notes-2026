@@ -1,0 +1,2 @@
+source_id,ra,dec,parallax,parallax_error,pmra,pmdec,ruwe,phot_g_mean_mag,bp_rp,non_single_star,astrometric_excess_noise,astrometric_excess_noise_sig,ipd_frac_multi_peak,sep
+4189125046835748352,299.93726880469507,-12.196270898667786,0.5634289605300178,0.06148467,-6.281653221935786,-24.05698115046984,1.9461361,15.327704,0.8688412,0,0.39726776,32.18111,4,0.036804259372613224
