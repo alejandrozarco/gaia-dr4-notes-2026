@@ -1,0 +1,44 @@
+TOI-124 (TIC 29831208). Input: data/4656539225192186112/05_tess_per_sector_fits.json (per-sector template fits, PDC, 2-min, 31 sectors)
+and data/4656539225192186112/06_tess_per_sector_depths.csv (per-sector box depths, PDC). Template: k=0.1589, a/R=3.067 (fixed shape from the stacked fit), P=1.8428078 d.
+Sectors: 31, 2018.60-2025.94; depth rows matched: 31
+
+(i) TRENDS (weighted least squares, errors scaled by sqrt(chi2/dof) when >1; t0=2022.0)
+  T14 linear: -4.59 +- 0.15 min/yr, T14(2022.0)=102.3 min, chi2 32.6/29
+     -> T14 = 0 (linear extrapolation): 2044.3 (68%: 2043.5-2045.1; 95%: 2042.9-2045.9)
+  T14^2 linear (constant db/dt near the grazing limit): slope -948 +- 29 min^2/yr, chi2 31.9/29
+     -> T14 = 0: 2033.2 (68%: 2032.8-2033.6; 95%: 2032.5-2034.0)
+  impact parameter b (template shape): 0.0049 +- 0.0002 /yr, b(2022.0)=1.1053, chi2 32.0/29
+     -> b = 1+k = 1.1589 (last contact): 2032.8 (68%: 2032.5-2033.2; 95%: 2032.2-2033.6)
+  depth linear: -0.204 +- 0.008 ppt/yr, depth(2022.0)=1.40 ppt, chi2 47.5/29
+     -> depth = 0 (linear): 2028.9 (68%: 2028.6-2029.2; 95%: 2028.3-2029.5)
+  depth^(2/3) linear (overlap area of a grazing eclipse ~ (1+k-b)^1.5): chi2 44.4/29
+     -> depth = 0: 2031.9 (68%: 2031.5-2032.4; 95%: 2031.1-2032.9)
+  mean depth near 2018.7: 2.05 ppt (8 sectors)
+  mean depth near 2019.3: 1.99 ppt (10 sectors)
+  mean depth near 2023.4: 1.06 ppt (9 sectors)
+  mean depth near 2025.5: 0.73 ppt (10 sectors)
+
+(ii) NODAL PRECESSION BY THE THIRD BODY (leading-order secular formula; e.g. Soderhjelm 1975, as used by Rappaport et al. 2013):
+    P_nod = (4/3) (M_tot/m3) (P_out^2/P_in) (1-e_out^2)^(3/2) / cos(i_mut);  max |di/dt| ~ (2 pi / P_nod) sin(i_mut)  (inner orbit normal on a cone of half-angle i_mut)
+    DR4: P_out 864.24 d, e_out 0.221, i_out 84.4 deg; nss_masses m1 0.93 (bright star = third body), m2 1.46 Msun (= the eclipsing pair, total)
+    inner pair: a_in = 0.0334 AU = 7.18 Rsun for P_in 1.8428 d (twice that period: 11.39 Rsun)
+    angular-momentum ratio L_in/L_out ~ 0.077 (neglected; changes P_nod by <~10%)
+    measured: dT14/dt = -4.59 +- 0.15 min/yr at T14 ~ 102 min (2022.0); b slope (template) 0.0049 /yr
+  case: template shape (k 0.159, a/R 3.07), P_in = P
+     inner inclination for T14=102 min: 68.9 deg; dT14/di = 46.8 min/deg; needed |di/dt| = 0.098 deg/yr
+     i_mut: P_nod / max|di/dt| (deg/yr): 10:3582yr/0.017  20:3754yr/0.033  30:4073yr/0.044  40:4604yr/0.050  45:4988yr/0.051  50:5487yr/0.050  60:7054yr/0.044  70:10313yr/0.033  80:20312yr/0.017
+     largest max|di/dt| over i_mut: 0.051 deg/yr (at i_mut 45) -> measured/largest = 1.92
+  case: template shape, P_in = 2P (if alternate eclipses are primary and secondary)
+     inner inclination for T14=102 min: 76.7 deg; dT14/di = 115.3 min/deg; needed |di/dt| = 0.040 deg/yr
+     i_mut: P_nod / max|di/dt| (deg/yr): 10:1791yr/0.035  20:1877yr/0.066  30:2036yr/0.088  40:2302yr/0.101  45:2494yr/0.102  50:2744yr/0.101  60:3527yr/0.088  70:5156yr/0.066  80:10156yr/0.035
+     largest max|di/dt| over i_mut: 0.102 deg/yr (at i_mut 45) -> measured/largest = 0.39
+  case: physical a/R for 2 x ~0.73 Msun, R ~0.7 Rsun stars, k ~1, P_in = P
+     inner inclination for T14=102 min: 81.1 deg; dT14/di = 18.9 min/deg; needed |di/dt| = 0.242 deg/yr
+     i_mut: P_nod / max|di/dt| (deg/yr): 10:3582yr/0.017  20:3754yr/0.033  30:4073yr/0.044  40:4604yr/0.050  45:4988yr/0.051  50:5487yr/0.050  60:7054yr/0.044  70:10313yr/0.033  80:20312yr/0.017
+     largest max|di/dt| over i_mut: 0.051 deg/yr (at i_mut 45) -> measured/largest = 4.75
+  case: physical a/R, k ~1, P_in = 2P
+     inner inclination for T14=102 min: 83.8 deg; dT14/di = 52.4 min/deg; needed |di/dt| = 0.088 deg/yr
+     i_mut: P_nod / max|di/dt| (deg/yr): 10:1791yr/0.035  20:1877yr/0.066  30:2036yr/0.088  40:2302yr/0.101  45:2494yr/0.102  50:2744yr/0.101  60:3527yr/0.088  70:5156yr/0.066  80:10156yr/0.035
+     largest max|di/dt| over i_mut: 0.102 deg/yr (at i_mut 45) -> measured/largest = 0.86
+    minimum mutual inclination from the inclinations alone (template, i_in vs i_out 84.4): |i_out - i_in| (node unknown, so only a lower bound)
+done
