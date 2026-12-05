@@ -86,6 +86,12 @@ that F. D. Juenemann had listed the star of note 6 as a compact-companion candid
 W. Myung's data files of 2026-12-03 listed the source of note 7 as a candidate; note 7 had said that Myung's records concern
 other white dwarfs. Both records are now credited under "Earlier records", and the sentence in note 7 is corrected.
 
+**Update after release (note 7, 2026-12-05).** W. Myung's research note on the source (Zenodo, 2026-12-04 17:36 UTC), posted
+after note 7, reports that the companion mass depends on the 2016 observations. A Claude model repeated that test with the note's
+own refit (scripts fold_test.py and random_drop.py, written for this update); the full-data result reproduces the published
+numbers, and the results were checked against the printed output before the paragraph "Dependence on the 2016 data" was added.
+Corrections during the work: none recorded.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
