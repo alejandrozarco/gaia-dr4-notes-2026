@@ -7,7 +7,7 @@ did not check the code or the numbers line by line, and no professional astronom
 **Models.** Claude models (Anthropic), run through Claude Code, for the queries, the analysis, the figures and this
 package. A draft of note 1 was also read by a second AI model (an OpenAI model, run through the Codex CLI); each point it
 raised was re-checked before a change was made. Drafts of notes 2 and 4 were read by a separate run of a Claude model that
-worked from the data only; no such pass was made on notes 3, 5, 6 and 7. Checks made by AI models are not peer review.
+worked from the data only; no such pass was made on notes 3, 5, 6, 7 and 8. Checks made by AI models are not peer review.
 
 **Corrections made during the work (note 1, Gaia DR4 1565090038328509696).**
 - An early draft gave the mass range from the 400-Myr row of the model tables (0.052-0.059 Msun); it was recomputed at
@@ -70,6 +70,16 @@ search for earlier records still open (the VizieR cone on a second mirror), with
 03:01 and 06:45 UTC, found no catalogue that reports a companion, and the search paragraphs were updated at 07:19 UTC.
 Corrections during the work: one phrase in note 6 was toned down ("probably faint" to "would be expected to be faint").
 
+**Note 8 (Gaia DR4 4656539225192186112, TOI-124, added 2026-12-05).** The system was found by runs of a Claude model that
+measured transit and eclipse durations in TESS light curves of objects of interest whose host has a Gaia DR4 orbit or
+acceleration; further runs measured all 31 two-minute sectors, fitted the eclipse times with the DR4 orbit, estimated the
+trends and the precession rate, and searched for earlier records (finished 2026-12-05, 00:12 UTC). When the note was written,
+the figure and trend scripts were run again from the repository folder and gave the same numbers, and the DPAC rows and the
+arXiv reference were checked against the archive and arXiv. Corrections during the work: an earlier reading of the SIMBAD object
+type as "pre-main-sequence" was corrected to "chemically peculiar" (not used in the note); a caveat from an earlier run, that a
+1.46-Msun pair giving 8 % of the light is hard to match, was replaced by a rough estimate that two dwarfs of about 0.7 Msun
+would give about that ratio.
+
 **Correction after release (notes 6 and 7, 2026-12-04).** The search for earlier records used Zenodo's search, which does
 not read the tables inside records. Downloading the files of 23 Zenodo records of DR4 projects later the same day showed
 that F. D. Juenemann had listed the star of note 6 as a compact-companion candidate on 2026-12-02 and 2026-12-03, and that
@@ -82,7 +92,7 @@ Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and lumin
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made. For notes 2-7 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+tests were made. For notes 2-8 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
 here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
 in this repository; for note 3 the sampler reported poor mixing.
 
