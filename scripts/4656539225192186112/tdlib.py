@@ -5,6 +5,7 @@ three changes: (1) batman is not installed, so the transit model is an own quadr
 (numerical integration of the occulted intensity over annuli, tabulated in z and interpolated), supersampled over
 the exposure; (2) per-sector mid-time offsets come from a time-shift scan of the template (old 'sec' variant);
 (3) generic for any host (other planets of the system masked from their ephemerides).
+Note 8 update (2026-12-08): table NSUB of subsample numbers for the 200-s, 600-s and 1800-s full-frame cadences.
 """
 import numpy as np
 from scipy.optimize import minimize, minimize_scalar
@@ -49,10 +50,15 @@ def zfun(dt, P, aR, b):
     z = aR * np.sqrt(np.sin(ph) ** 2 + (cosi * np.cos(ph)) ** 2)
     return np.where(np.cos(ph) > 0, z, 99.)
 
+# Fixed numbers of subsamples for the full-frame cadences (added 2026-12-08 for the 200-s, 600-s and 1800-s light curves of
+# measure_ffi.py). 120 s is not in the table, so the 2-min fits (measure.py, data file 05) keep the 20-s rule (6 subsamples).
+NSUB = {200: 4, 600: 10, 1800: 30}
+
 class SS:
-    """supersampling offsets for an exposure"""
+    """supersampling offsets for an exposure (NSUB for the full-frame cadences, else one subsample per 20 s)"""
     def __init__(self, exptime_s):
-        n = max(1, int(round(exptime_s / 20.))) if exptime_s > 30 else 1
+        key = int(round(exptime_s))
+        n = NSUB[key] if key in NSUB else (max(1, int(round(exptime_s / 20.))) if exptime_s > 30 else 1)
         self.n = n; self.off = ((np.arange(n) + 0.5) / n - 0.5) * exptime_s / 86400.
 
 def lc(dt, P, aR, b, tpl, ss):

@@ -1,0 +1,45 @@
+TOI-124 (TIC 29831208): trends and timing with the 2020-2021 QLP sectors, the cadence check, and velocity checks (derived, 2026-12-08 UTC).
+
+(i) TRENDS, 31 two-minute sectors (data files 05-06) + 12 QLP 600-s sectors (data file 09; no depth correction; errors of the
+    600-s points multiplied by 1.288, the factor from the comparison of QLP 30-min and 2-min values of sectors 1, 3-13)
+  T14:   linear chi2 41.8/41, slope -4.594 min/yr, T14(2022.0) 102.37 min;  single step (best epoch 2021.44): chi2 189.2/40
+  depth: linear chi2 55.9/41, slope -0.203 ppt/yr, depth(2022.0) 1.40 ppt;  single step (best epoch 2021.15): chi2 168.1/40
+  2020-2021 weighted means: T14 107.83 +- 0.85 min (epoch 2020.94), depth 1.55 +- 0.05 ppt (epoch 2021.01);
+  2018-2019 means 115.80 min / 2.01 ppt; 2023 means 96.23 min / 1.06 ppt.
+  The 12 new points against the line fitted to the 2-min data alone: T14 chi2 9.3 (p 0.68), depth chi2 8.6 (p 0.74).
+  Injection test on the 600-s light curves (24 injections): T14 116 and 96 min recovered with medians 116.3 and 97.2 min.
+  Cadence check (data file 10; same method, no correction), full-frame light curves against the 2-min values of the same sectors:
+    30-min (sectors 1, 3-13): T14 median difference QLP -3.4 min, TESS-SPOC SAP -2.75 min, TESS-SPOC PDCSAP -1.76 min;
+      depth ratio QLP 0.950 +- 0.025, TESS-SPOC SAP 0.943 +- 0.022, PDCSAP 0.968 +- 0.022 (header crowding alone predicts 0.986).
+    200-s (sectors 61-69, TESS-SPOC): T14 difference +0.0 min (SAP), +0.9 min (PDCSAP); depth ratio 1.000 +- 0.048 (SAP).
+    The full-frame and 2-min light curves share the same photons, so these comparisons are not independent.
+
+(ii) TIMING (light-travel delay of the bright star from the DR4 SB1 orbit, scale s; data file 07 for the 2-min fit)
+  12 new mid-times against the prediction of the 2-min fit: chi2 11.6/12 with the orbit term, 23.9/12 with a linear ephemeris only.
+  All 43 sectors: s = -0.634 +- 0.066, chi2 41.9/40 with the orbit term, 139.3/41 without (2-min only: s = -0.609 +- 0.069;
+  -m1/m2 from nss_masses = -0.636).
+
+(iii) VELOCITIES OUTSIDE GAIA against gaiadr4.rvs_two_body_orbit (P 865.605 d, e 0.21627, omega 243.193 deg, K1 18.864 km/s,
+  systemic 144.178 km/s, t_periastron 397.3637 d after J2017.5 = JD 2457936.875; errors drawn from the row's uncertainties)
+  APOGEE DR17 (SDSS SkyServer, table apogeeVisit; 2M04261982-6748234, lco25m, MJD 58506): vhelio 160.14 km/s (S/N 119).
+    Visit JD 2458506.537 (2019-01-23, asVisit DATE-OBS 2019-01-23T00:19:46). Predicted 160.04 km/s (16-84 %: 158.77-161.27; 20000
+    draws, gamma-K1 correlation 0.527 kept, other errors independent), orbital phase 0.20. (Corrected 2026-12-08: an earlier
+    draft used 2019-01-25 and gave 160.1, 159.0-161.1.)
+  CORALIE (ExoFOP spectroscopy note, observed 2018-09-13 to 2018-12-07, 8 RVs on DACE): "Drift 60 km/s/yr over 85 days.
+    Start of turn over/quadratic drift detected."
+    Predicted from the orbit: 142.2 -> 156.4 km/s over those dates, mean slope 61.0 km/s/yr; local slope 76.6 (MJD 58374),
+    68.8 (58402), 55.5 (58430), 40.1 (58459) km/s/yr.
+  CORALIE velocities (DACE public archive, University of Geneva, export "Timeseries", read 2026-12-08; CORALIE14, DRS 3.3.12;
+    data file 12): 8 points, BJD 2458375.87-2458460.55.
+    First six (to 2018-11-02): weighted offset -0.280 km/s from the orbit, chi2 10.2 for 5 dof about it, rms 0.107 km/s;
+    spread of the mean prediction over those dates from the orbit errors (16-84 %): -1.47 to +1.46 km/s (gamma-K1 correlation
+    0.527 kept, other errors independent, 20000 draws); rise from the first to the sixth point 9.011 km/s observed, 9.214 predicted
+    (16-84 %: 8.74-9.64).
+    Last two (2018-12-07, 2018-12-08): O-C -2.24 and -3.68 km/s, 1.34 km/s apart within 0.93 d; CCF contrast 29.7 and 23.4 %
+    (first six 42.1-49.0 %), FWHM 6.0 and 3.6 km/s (first six 7.4-8.1), bisector span -71.3 and -5.2 km/s. Left out; cause not
+    looked into.
+
+(iv) TESS POINTINGS: the published Year 8-9 pointing tables (tess.mit.edu, sectors 99-121, to 2027-09-19) put no camera on the star
+  (nearest camera centre about 32 deg away). Sectors 122 onward were not published when checked (2026-12-08).
+(v) WASP: the public SuperWASP archives (NASA Exoplanet Archive DR1 2004-2008; wasp.cerit-sc.cz) hold one point (2006-07-08) for
+  1SWASP J042619.69-674823.9; VeSPA (superwasp.org/vespa) has no entry. The 2008-12 data shown on ExoFOP are not public.
