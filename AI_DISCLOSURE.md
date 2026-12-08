@@ -111,6 +111,14 @@ Corrections during the work: none recorded.
 from copies of the records' files downloaded on 2026-12-04. Found while checking every Zenodo record the notes cite (the
 other twelve resolve).
 
+**Update after release (notes 6 and 8, 2026-12-08).** Note 8: a Claude model measured the eclipses of the twelve 2020-2021
+TESS sectors from QLP full-frame light curves in pre-registered rounds, refit the trends and the timing, and compared the APOGEE
+visit and the eight CORALIE velocities on DACE with DPAC's spectroscopic orbit (scripts in `scripts/4656539225192186112/`). The
+first round's control failed; a check on 30-min and 200-s light curves then showed a cadence effect, and the depth scale of the
+second round was dropped before anything was public. Note 6: DPAC's mass warning (flag M) and FLAME's evolutionary stage are now
+stated; the flag's definition is from the DR4 documentation. This was prompted by a later Zenodo preprint (2026-12-08) that
+reads the same flag. Corrections during the work: the round-2 depth scale, as above (never public).
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
