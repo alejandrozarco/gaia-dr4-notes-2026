@@ -1,0 +1,28 @@
+Gaia DR4 tables checked for source_id 5870509841674585472.
+
+A. Every DR4 table with a source-identifier column (116 look-ups, anonymous ESA TAP, 2026-12-04 01:30-01:36 UTC; tool
+dpac_records.py of the earlier-record gate; simulation tables skipped; 0 failed look-ups). Tables with a row:
+  all_source_astrometry, all_source_flags, all_source_photometry, all_source_rvs, ap_chem, ap_class, ap_class_ir,
+  ap_emission, ap_rvs, ap_xp, ap_xp_supp, dr3_neighbourhood, gaia_source, nss_masses, nss_two_body_orbit,
+  rvs_transit_description (84 rows), rvs_two_body_orbit, spurious_signal, xp_summary.
+  Not general tables (tables that hold rows for selected sources only): nss_masses, nss_two_body_orbit, rvs_two_body_orbit.
+  Every other table, including all vari_* tables, had no row.
+  Four relation columns could not be searched in reverse (array or unindexed columns); the source's own values were read:
+  all_source_astrometry.source_ids_sharing_transits (null), all_source_astrometry.astrometric_duplicate_source_id (null),
+  gaia_source.winning_source_id_astro and winning_source_id_phot (the source itself).
+
+B. Re-queried for this note (anonymous ESA TAP async, 2026-12-06 UTC), by source_id unless stated:
+  rows found and copied: nss_two_body_orbit (file 01), rvs_two_body_orbit (02), nss_masses (03), gaia_source (04), ap_xp (05),
+    ap_rvs (06), ap_class (07), spurious_signal (08), all_source_rvs (22); ap_emission (1 row, not used).
+  no row: gbms; gbms_multiples (queried on source_id1 and source_id2; the table has no source_id column);
+    nss_orbital_alternative_validation_criteria_k1_a0; bh_two_body_orbit; nss_acceleration_astro; nss_multiple_orbits;
+    vari_compact_companion; gaia_exoplanet_candidates.
+  not re-queried (the vari_summary query did not return within about 8 minutes and was stopped; part A covers these
+    tables): vari_summary, vari_classifier_result, vari_long_period_variable.
+  The values in files 01-03 equal the rows saved by the gate on 2026-12-04.
+
+C. ESA's known-issue list of spurious rvs_two_body_orbit solutions (gaia-dr4-known-issue-NSSSpuriousSrcRVStwobodyorbit.csv,
+  111,363 lines after the header; file date inside the archive 2026-11-12, extracted locally on 2026-12-04): the source is not on it.
+
+D. Gaia DR3 (gate, 2026-12-04): no row in nss_two_body_orbit, nss_acceleration_astro, nss_non_linear_spectro, nss_vim_fl or
+  binary_masses; gaia_source row in file 09.

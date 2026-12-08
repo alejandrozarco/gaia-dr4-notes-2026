@@ -1,0 +1,21 @@
+source 4283666073144236032: n epochs 693, span 1738 d, AL resid rms 14.754 mas, median sigma 0.109 mas, AGIS excess noise 12.884; extra jitter needed for chi2~1 without a model: 14.753 mas
+model comparison (Gaussian, per-epoch sigma, no jitter; k = free parameters beyond the single-star fit):
+  M0 single star                         chi2 11749901.1  chi2/dof 17078.34  BIC 11749901.1
+  Morb catalogue P 557.388 e 0.01        chi2    1026.8  chi2/dof   1.50  BIC    1059.5
+  MH23 scan harmonics n=2,3              chi2 9941739.6  chi2/dof 14534.71  BIC 9941765.7
+  MH2-5 scan harmonics n=2..5            chi2 6778449.8  chi2/dof 9968.31  BIC 6778502.1
+  Morb + MH23                            chi2    1016.5  chi2/dof   1.50  BIC    1075.4
+  orbit at catalogue P: A -6.601 B -4.167 F 25.893 G 21.222 mas -> a0 34.364 mas, cos i -0.03 (catalogue a0 34.362+-0.019)
+with half the jitter (10.432 mas) added in quadrature:
+  M0     chi2    1416.8 BIC    1416.8
+  Morb   chi2       0.2 BIC      32.9
+  MH23   chi2    1222.2 BIC    1248.3
+  MH2-5  chi2     908.2 BIC     960.5
+orbit-period scan (circular, 4 starting phases), best distinct periods (P, chi2): [(np.float64(557.541), np.float64(1609.1)), (np.float64(574.721), np.float64(406030.7)), (np.float64(540.288), np.float64(452240.6)), (np.float64(592.431), np.float64(1399989.9)), (np.float64(523.569), np.float64(1718207.0)), (np.float64(610.686), np.float64(2661623.0))]
+  chi2 near catalogue P: 1609.1; median over scan 10022770.9; best harmonic model chi2 6778449.8
+weighted mean AL residual (mas) in 30-deg scan-angle bins (centre:mean(n)):
+  before orbit: 15:+17.203(27) 45:+3.899(106) 135:-5.710(61) 165:-11.131(61) 195:+13.821(45) 225:+1.949(98) 315:+1.045(125) 345:-8.361(170)
+  after orbit : 15:+0.022(27) 45:-0.006(106) 135:-0.021(61) 165:-0.015(61) 195:-0.008(45) 225:-0.045(98) 315:-0.003(125) 345:-0.007(170)
+max |corr| between cos/sin(psi, 2psi) and cos/sin(orbital phase): 0.28
+  first half: n 346 A -6.610 B -4.179 F 25.890 G 21.228; delta chi2 6521066.0
+  second half: n 347 A -6.586 B -4.142 F 25.903 G 21.223; delta chi2 5227813.9

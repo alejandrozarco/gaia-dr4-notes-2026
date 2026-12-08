@@ -1,0 +1,23 @@
+H2  HD 173195 (4283666073144236032; dark companion 0.636 Msun, P 557 d, i 91.6): white dwarf (H) vs two M dwarfs (A). Rule: rule.txt H2 + rule_addendum_3.
+
+PREDICTION (out/pred_H1c_H2.txt, written 2026-12-06T20:20:54Z before any SED/UV data):
+  pair 0.318+0.318: beta G 0.082 Ks 0.233 W1 0.250 W2 0.288; d(G-Ks) +0.195 d(G-W1) +0.220 d(G-W2) +0.276; implied a0/a1 = 1 - beta_G/B = 0.827 (B = 0.476)
+  pair 0.5+0.136: beta G 0.175 Ks 0.311 W1 0.329 W2 0.346; d(G-Ks) +0.196 d(G-W1) +0.224 d(G-W2) +0.253; implied a0/a1 = 1 - beta_G/B = 0.633 (B = 0.476)
+  (dig2 measured a0/a1 = 0.996 +- 0.005, i.e. beta_G < ~0.007 at 3 sigma: both pairs are already far outside that; the SED is an independent check.)
+H2 UV: WD 0.636 Msun, R ~0.0125 Rsun (Nauenberg-type mass-radius, from memory) at 20.0 pc; GALEX NUV/FUV fluxes computed in H2.txt for Teff 5000-20000 K (blackbody, an approximation that overestimates FUV for cool DA).
+
+DATA: 2MASS 18435716+0439152 (Ks 6.002 +- 0.018, AAA) and AllWISE J184357.20+043914.0 (W1 5.90 +- 0.12, W2 5.91 +- 0.04, W1/W2 partly
+saturated, cc_flags hh00) from VizieR (Harvard) by position: the Gaia cross-match tables have no 2MASS/AllWISE neighbour for this star.
+Controls (rule_addendum_3): 1583 DR4 stars with parallax > 10 mas, BP-RP 1.33-1.53, M_G 6.58-7.38, G 6.5-11, 2MASS AAA.
+Stat 1 (IR SED): (G-Ks) vs BP-RP quadratic, robust sigma 0.031; target G-Ks 2.466, expected 2.451: residual +0.015, z +0.42.
+  Predicted excess for either pair +0.195; sigma_total 0.036 -> observed is 5.0 sigma below the prediction (threshold: below
+  prediction - 3 sigma) -> BOTH PAIRS DISFAVOURED (0.318+0.318 and 0.5+0.136). W1/W2 not used (saturated; no bright-control set).
+Stat 2 (RVS epoch spectra): NOT TESTED -- DataLink 503 all session (hole). (dig2's single-star RVS epoch velocities exist; spectra
+  themselves were not available.)
+Stat 3 (GALEX): NOT TESTED -- no GALEX source within 10' (GUVcat AIS, AIS GR5, MIS GR5; b +3.8): no coverage.
+  For reference (blackbody, R 0.0125 Rsun, 20.0 pc; not computed against data): a cool WD would need Teff >~ 10,000 K to rival a K5
+  dwarf in NUV [from memory, order of magnitude] -- no data to test it.
+Independent constraint (dig2, not redone): a0/a1 = 0.996 +- 0.005 vs 0.83 and 0.63 implied by the two pairs.
+OUTCOME (rule H2 overall): Stat 1 disfavours both pairs, but the "supported" condition also needs a UV excess or an RVS null, and
+  both are untested -> INCONCLUSIVE by the rule. [inference] Two independent routes (SED here, a0/a1 in dig2) disfavour the two-M-dwarf
+  alternative; a white dwarf remains the remaining reading among those tested, still inferred from missing light.

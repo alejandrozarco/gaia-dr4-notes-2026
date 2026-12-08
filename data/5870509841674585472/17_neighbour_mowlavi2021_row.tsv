@@ -1,0 +1,82 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-06T20:07:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-06T20:07:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F648%2FA44%2Ftabled1&-c=207.96963+-59.45639&-c.rs=8&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=207.969630-59.456390,rs=8.	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_36480044
+#Name: J/A+A/648/A44
+#Title: Large-amplitude variables in Gaia DR2 (Mowlavi+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/648/a44	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/648/a44	    IVOID of underlying data collection
+#INFO	creator=Mowlavi N.	    First author or institution
+#INFO	cites=bibcode:2021A&A...648A..44M	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/648/A44	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36480044	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-09-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	G:	galactic
+#Table	J_A_A_648_A44_tabled1:
+#Name: J/A+A/648/A44/tabled1
+#Title: Catalog of large amplitude variables from Gaia DR2
+#Column	_r	(F5.3)	Distance from center (310.5518843627+02.5182047472)[Galactic]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	GaiaDR2	(I19)	GaiaDR2 source ID (source_id)	[ucd=meta.id;meta.main]
+#Column	datasetB	(I1)	[0/1] In in dataset B? (dataset_B) (1)	[ucd=meta.code]
+#Column	datasetC	(I1)	[0/1] In in dataset C? (dataset_C) (1)	[ucd=meta.code]
+#Column	GLON	(F14.10)	GaiaDR2 Galactic longitude (l_deg)	[ucd=pos.galactic.lon]
+#Column	GLAT	(F14.10)	GaiaDR2 Galactic latitude (b_deg)	[ucd=pos.galactic.lat]
+#Column	Plx	(F10.4)	? GaiaDR2 absolute stellar parallax (parallax_mas)	[ucd=pos.parallax]
+#Column	e_Plx	(F7.4)	? GaiaDR2 Standard error of parallax (parallax_error_mas)	[ucd=stat.error;pos.parallax]
+#Column	o_Gmag	(I4)	? GaiaDR2 number of observations contributing to G photometry (phot_g_n_obs)	[ucd=meta.number]
+#Column	FG	(E11.4)	GaiaDR2 G-band mean flux (phot_g_mean_flux)	[ucd=phot.flux.density;em.opt]
+#Column	e_FG	(E11.4)	GaiaDR2 Error on G-band mean flux (phot_g_mean_flux_error)	[ucd=stat.error]
+#Column	Gmag	(F9.6)	GaiaDR2 G-band mean magnitude (Vega) (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	o_BPmag	(I3)	? GaiaDR2 Number of observations contributing to BP photometry (phot_bp_n_obs)	[ucd=meta.number]
+#Column	FBP	(E11.4)	? GaiaDR2 mean flux in the integrated BP band (phot_bp_mean_flux)	[ucd=phot.flux.density;em.opt.B]
+#Column	e_FBP	(E11.4)	? GaiaDR2 error on the integrated BP mean flux (phot_bp_mean_flux_error)	[ucd=stat.error]
+#Column	BPmag	(F9.6)	? GaiaDR2 integrated BP mean magnitude (Vega) (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	o_RPmag	(I3)	? GaiaDR2 number of observations contributing to RP photometry (phot_rp_n_obs)	[ucd=meta.number]
+#Column	FRP	(E11.4)	? GaiaDR2 mean flux in the integrated RP band (phot_rp_mean_flux)	[ucd=phot.flux.density;em.opt.R]
+#Column	e_FRP	(E11.4)	? GaiaDR2 error on the integrated RP mean flux (phot_rp_mean_flux_error)	[ucd=stat.error]
+#Column	RPmag	(F9.6)	? GaiaDR2 integrated RP mean magnitude (Vega) (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	E(BR/RP)	(F6.3)	? GaiaDR2 BP/RP excess factor (phot_bp_rp_excess_factor)	[ucd=arith.factor]
+#Column	NE(BR/RP)	(F6.3)	? Normalized GaiaDR2 BP/RP excess factor (phot_bp_rp_excess_factor_normalized)	[ucd=arith.factor]
+#Column	f_NE(BR/RP)	(I1)	[0/1] Is BP/RP flux excess reliable ? (isGoodBpRpExcessFactorNormalized)	[ucd=meta.code]
+#Column	LPV	(I1)	[0/1] Is LPV candidate in GaiaDR2? (DR2_LPV)	[ucd=meta.code]
+#Column	RRL-SOS	(I1)	[0/1] Is RR Lyrae candidate in GaiaDR2 (sos table)? (DR2_RRL_SOS)	[ucd=meta.code]
+#Column	RRL-Cl	(I1)	[0/1] Is RR Lyrae candidate in GaiaDR2 (classif table)? (DR2_RRL_Classif)	[ucd=meta.code]
+#Column	Cep-SOS	(I1)	[0/1] Is Cepheid candidate in GaiaDR2 (sos table)? (DR2_Cep_SOS)	[ucd=meta.code]
+#Column	Cep-Cl	(I1)	[0/1] Is Cepheid candidate in GaiaDR2 (classif table)? (DR2_Cep_Classif)	[ucd=meta.code]
+#Column	dSctSXPhe	(I1)	[0/1] Is delta Scuti & SXPHE candidate in GaiaDR2? (DR2_dSct_SXPhe)	[ucd=meta.code]
+#Column	RotMod	(I1)	[0/1] Is rotation modulation candidate in GaiaDR2? (DR2_RotMod)	[ucd=meta.code]
+#Column	STS	(I1)	[0/1] Is short time-scale candidate in GaiaDR2? (DR2_STS)	[ucd=meta.code]
+#Column	AmpG	(F9.6)	Amplitude proxy in G (amplProxyG)	[ucd=src.var.amplitude]
+#Column	AmpBP	(F10.6)	? Amplitude proxy in BP (amplProxyBP)	[ucd=src.var.amplitude]
+#Column	AmpRP	(F10.6)	? Amplitude proxy in RP (amplProxyRP)	[ucd=src.var.amplitude]
+#Column	AmpBP+RP	(F10.6)	? Amplitude proxy in BP+RP, Eq. (C10) (amplProxyBPplusRPwithoutCov)	[ucd=src.var.amplitude]
+#Column	Group1	(I1)	[0/1] Is in Group 1 (for Dataset C only)? (Group_1) (2)	[ucd=meta.code]
+#Column	Group2	(I1)	[0/1] Is in Group 2 (for Dataset C only)? (Group_2) (2)	[ucd=meta.code]
+#Column	Group3	(I1)	[0/1] Is in Group 3 (for Dataset C only)? (Group_3) (2)	[ucd=meta.code]
+#Column	Group4	(I1)	[0/1] Is in Group 4 (for Dataset C only)? (Group_4) (2)	[ucd=meta.code]
+#Column	Group4a	(I1)	[0/1] Is in Group 4a (for Dataset C only)? (Group_4a) (2)	[ucd=meta.code]
+#Column	_RA.icrs	(F14.10)	Right ascension (ICRS) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F14.10)	Declination (ICRS) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+_r	recno	GaiaDR2	datasetB	datasetC	GLON	GLAT	Plx	e_Plx	o_Gmag	FG	e_FG	Gmag	o_BPmag	FBP	e_FBP	BPmag	o_RPmag	FRP	e_FRP	RPmag	E(BR/RP)	NE(BR/RP)	f_NE(BR/RP)	LPV	RRL-SOS	RRL-Cl	Cep-SOS	Cep-Cl	dSctSXPhe	RotMod	STS	AmpG	AmpBP	AmpRP	AmpBP+RP	Group1	Group2	Group3	Group4	Group4a	_RA.icrs	_DE.icrs
+arcsec	 	 	 	 	deg	deg	mas	mas	 	e-/s	e-/s	mag	 	e-/s	e-/s	mag	 	e-/s	e-/s	mag	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	deg	deg
+-----	--------	-------------------	-	-	--------------	--------------	----------	-------	----	-----------	-----------	---------	---	-----------	-----------	---------	---	-----------	-----------	---------	------	------	-	-	-	-	-	-	-	-	-	---------	----------	----------	----------	-	-	-	-	-	--------------	--------------
+5.140	10713520	5870509841674586496	0	0	310.5506896743	+02.5189882648	   -0.2790	 0.1977	 322	 6.2477e+03	 3.1086e+01	16.199066	 36	 1.2176e+03	 1.2420e+01	17.637585	 35	 1.0064e+04	 2.3930e+01	14.755042	 1.806	 1.214	0	0	0	0	0	0	0	0	0	 0.089284	  0.061200	  0.014068	  0.014182	0	0	0	0	0	207.9669876277	-59.4559050370
+

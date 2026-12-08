@@ -1,0 +1,2 @@
+solution_id,source_id,num_selected_rv,mean_obs_time_rv,time_duration_rv,min_rv,max_rv,mean_rv,median_rv,range_rv,trimmed_range_rv,std_dev_rv,skewness_rv,kurtosis_rv,mad_rv,abbe_rv,iqr_rv,stetson_rv,std_dev_over_rms_err_rv,outlier_median_rv
+375733909536726933,4283666073144236032,20,2897.1259151663803,1894.3761,-19.164652,6.9188585,-5.4638114,-4.0858912,26.083511,25.771975,9.79324,-0.35749006,-1.4282392,12.791262,0.6065738,20.72108,38.867844,42.899677,76.8851

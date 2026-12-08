@@ -1,0 +1,21 @@
+Companion mass from the Gaia DR4 catalogue rows (derived here, 2026-12-06 UTC). Script: gaia-dr4-notes-2026 scripts/common/mass_from_catalogue_row.py (as in notes 2-7), run on
+the nss_two_body_orbit row (file 01) with semi_amplitude_primary and its error taken from the rvs_two_body_orbit (line-integral) row (file 02).
+Monte Carlo over the catalogue errors, correlations ignored; median (16th-84th percentiles). 'dark companion' = from a0, parallax and P only.
+'M2 (K1, i)' = from the line-integral K1 with P and e of the astrometric orbit and its inclination. a0/a1 = photocentre orbit over the primary's orbit implied by K1.
+Parallax bias: gaiadr4.gaia_source.tentative_parallax_bias = -0.0632 mas (file 04).
+
+# M1 uniform over DPAC nss_masses m1 range 0.848-1.014 Msun, parallax bias -0.0632 subtracted
+5870509841674585472 Orbital: P 136.5560 d, e 0.412, i 30.1 deg, a0 0.745 mas, parallax 1.825 - (-0.06324) mas
+  astrometric mass function 0.4386 Msun; M2 (dark companion) = 1.295 (1.25-1.341) Msun = 1357.0 MJ; P(M2 > 1.4) = 0.009
+  spectroscopic mass function 0.06405 Msun; M2 (K1, i) = 1.404 (1.057-1.841) Msun = 1470.5 MJ; P(M2 > 1.4) = 0.504
+  a0/a1 = 0.953 +- 0.175
+# same, without parallax bias
+5870509841674585472 Orbital: P 136.5560 d, e 0.412, i 30.1 deg, a0 0.745 mas, parallax 1.825 - (0.0) mas
+  astrometric mass function 0.4858 Msun; M2 (dark companion) = 1.37 (1.322-1.419) Msun = 1435.3 MJ; P(M2 > 1.4) = 0.273
+  spectroscopic mass function 0.06405 Msun; M2 (K1, i) = 1.404 (1.057-1.841) Msun = 1470.5 MJ; P(M2 > 1.4) = 0.504
+  a0/a1 = 0.986 +- 0.181
+# M1 normal 0.931 +- 0.083 Msun, bias subtracted; limit 1.06
+5870509841674585472 Orbital: P 136.5560 d, e 0.412, i 30.1 deg, a0 0.745 mas, parallax 1.825 - (-0.06324) mas
+  astrometric mass function 0.4386 Msun; M2 (dark companion) = 1.295 (1.233-1.357) Msun = 1356.9 MJ; P(M2 > 1.06) = 1.000
+  spectroscopic mass function 0.06403 Msun; M2 (K1, i) = 1.4 (1.055-1.844) Msun = 1466.1 MJ; P(M2 > 1.06) = 0.836
+  a0/a1 = 0.954 +- 0.175

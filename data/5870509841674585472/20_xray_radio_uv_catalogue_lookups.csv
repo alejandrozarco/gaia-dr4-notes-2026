@@ -1,0 +1,27 @@
+group,catalogue,table,epoch,radius_arcsec,status,n_rows,note
+IR,"2MASS PSC 8""",II/246/out,2000.0,8,ok,3, mirror vizier.cfa.harvard.edu
+IR,"AllWISE 10""",II/328/allwise,2010.5,10,ok,1, mirror vizier.cfa.harvard.edu
+IR,"CatWISE2020 10""",II/365/catwise,2015.4,10,ok,3, mirror vizier.cfa.harvard.edu
+B1 pulsar,ATNF psrcat (VizieR B/psr),B/psr/psr,2017.5,300,ok-0,0, mirror vizier.cfa.harvard.edu
+B1 pulsar,ATNF psrcat (HEASARC atnfpulsar),heasarc:atnfpulsar,2017.5,300,ok,0,
+B2 radio,SUMSS 843 MHz,VIII/81B/sumss212,1997.0,45,ok-0,0, mirror vizier.cfa.harvard.edu
+B2 radio,SUMSS 30 arcmin (coverage check),VIII/81B/sumss212,1997.0,1800,ok-0,0, mirror vizier.cfa.harvard.edu
+B2 radio,RACS-low DR1 (Hale+2021),J/other/PASA/38.58/gausscut,2019.5,20,ok-0,0, mirror vizier.cfa.harvard.edu
+B2 radio,RACS-low 30 arcmin (coverage check),J/other/PASA/38.58/gausscut,2019.5,1800,ok-0,0, mirror vizier.cfa.harvard.edu
+B3 X-ray,ROSAT 2RXS,heasarc:rass2rxs,1990.8,60,ok,0,
+B3 X-ray,ROSAT 2RXS within 2 deg (exposure context),heasarc:rass2rxs,1990.8,7200,ok,19,
+B3 X-ray,ROSAT RASS FSC,heasarc:rassfsc,1990.8,60,ok,0,
+B3 X-ray,ROSAT pointed obs within 1 deg,heasarc:rosmaster,1992.0,3600,ok,1,
+B3 X-ray,5XMM-DR15 sources,heasarc:xmmssc,2010.0,15,ok,0,
+B3 X-ray,XMM obs within 20 arcmin,heasarc:xmmmaster,2010.0,1200,ok,1,
+B3 X-ray,XMM slew clean,heasarc:xmmslewcln,2010.0,30,ok,0,
+B3 X-ray,Chandra CSC 2.2,heasarc:csc,2010.0,15,ok,0,
+B3 X-ray,Chandra obs within 15 arcmin,heasarc:chanmaster,2010.0,900,ok,0,
+B3 X-ray,Swift 2SXPS,heasarc:swift2sxps,2012.0,15,ok,0,
+B3 X-ray,Swift obs within 12 arcmin,heasarc:swiftmastr,2012.0,720,ok,0,
+B3 X-ray,eRASS1 main (Merloni+2024),J/A+A/682/A34/erass1-m,2020.2,30,ok-0,0, mirror vizier.cfa.harvard.edu
+B3 X-ray,eRASS1 main 30 arcmin (coverage check),J/A+A/682/A34/erass1-m,2020.2,1800,ok,23, mirror vizier.cfa.harvard.edu
+B4 UV,GALEX GUVcat_AIS,II/335/galex_ais,2007.0,10,ok-0,0, mirror vizier.cfa.harvard.edu
+B4 UV,GALEX GUVcat_AIS 10 arcmin (coverage check),II/335/galex_ais,2007.0,600,ok-0,0, mirror vizier.cfa.harvard.edu
+B4 UV,GALEX AIS GR5,II/312/ais,2007.0,10,ok-0,0, mirror vizier.cfa.harvard.edu
+B4 gamma,Fermi 4FGL-DR4,heasarc:fermilpsc,2010.0,1800,ok,1,
