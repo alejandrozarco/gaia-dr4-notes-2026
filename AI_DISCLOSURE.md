@@ -80,9 +80,23 @@ type as "pre-main-sequence" was corrected to "chemically peculiar" (not used in 
 1.46-Msun pair giving 8 % of the light is hard to match, was replaced by a rough estimate that two dwarfs of about 0.7 Msun
 would give about that ratio.
 
+**Notes 9 and 10 (Gaia DR4 4283666073144236032 = HD 173195 and Gaia DR4 5870509841674585472, added 2026-12-07).** HD 173195
+was picked out on 2026-12-03 by runs of a Claude model that looked through the DR4 tables for nearby stars; the source of
+note 10 was selected on 2026-12-04 by runs that compared DPAC's line-integral and astrometric orbits of dwarf stars (the
+selections are described in the notes). Further runs between 2026-12-03 and 2026-12-07 checked the epoch astrometry, the
+epoch radial velocities and the epoch photometry (the last two read from ESA's bulk DR4 files), the neighbours and DPAC's
+scan-angle diagnostics, and searched for earlier records. Every number in the two notes was traced to a stored file before
+release. Corrections during the work: in the first search for note 10 one SIMBAD look-up used a rounded source identifier
+(read through a floating-point number); it was repeated with the exact identifier. In note 10 the light-share limit was
+revised from about 0.3 to about 0.2 when the per-transit velocities replaced a summary statistic, and "is explained by the
+orbit" was weakened to "can be explained by the orbit". For note 9, the 13.3-d photometric period is reported as not
+distinguished from field stars after a comparison with 25 field stars. The search for earlier records repeated before release
+(2026-12-07 and 2026-12-08) found that a public GitHub repository had listed the star of note 10 as a candidate on 2026-12-07;
+note 10 credits it under "Earlier records".
+
 **Correction after release (notes 6 and 7, 2026-12-04).** The search for earlier records used Zenodo's search, which does
 not read the tables inside records. Downloading the files of 23 Zenodo records of DR4 projects later the same day showed
-that F. D. Juenemann had listed the star of note 6 as a compact-companion candidate on 2026-12-02 and 2026-12-03, and that
+that an independent researcher had listed the star of note 6 as a compact-companion candidate on 2026-12-02 and 2026-12-03, and that
 W. Myung's data files of 2026-12-03 listed the source of note 7 as a candidate; note 7 had said that Myung's records concern
 other white dwarfs. Both records are now credited under "Earlier records", and the sentence in note 7 is corrected.
 
@@ -92,13 +106,18 @@ own refit (scripts fold_test.py and random_drop.py, written for this update); th
 numbers, and the results were checked against the printed output before the paragraph "Dependence on the 2016 data" was added.
 Corrections during the work: none recorded.
 
+**Update after release (note 6, 2026-12-06).** The two Zenodo records credited in note 6 were removed from Zenodo on
+2026-12-05. Note 6 now says so, keeps the credit and no longer names the records' author; the values it quotes were read
+from copies of the records' files downloaded on 2026-12-04. Found while checking every Zenodo record the notes cite (the
+other twelve resolve).
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made. For notes 2-8 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+tests were made. For notes 2-10 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
 here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
 in this repository; for note 3 the sampler reported poor mixing.
 

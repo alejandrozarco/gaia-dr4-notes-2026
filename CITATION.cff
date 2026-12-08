@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.5"
+version: "v0.3.6"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
   - family-names: Zarco
     given-names: A.
-date-released: "2026-12-05"
+date-released: "2026-12-08"
 repository-code: "https://github.com/alejandrozarco/gaia-dr4-notes-2026"
 abstract: >-
   Notes on objects in the public Gaia DR4 tables that may be worth following up, with the catalogue rows used, derived
@@ -26,11 +26,17 @@ abstract: >-
   for which DR4 gives a 20.15-d orbit and a companion of about 47 Jupiter masses; checks on the epoch data; DPAC's
   scan-angle flag is set for the star. Note 6: Gaia DR4 4189125046835748352 (TIC 387594744), a metal-poor dwarf in an
   887-d astrometric orbit with a possible dark companion of about 2 solar masses; astrometry only, and the mass
-  depends steeply on a small parallax; F. D. Juenemann had listed the star as a compact-companion candidate on Zenodo
-  before the note. Note 7: Gaia DR4 3431656505612377856 (WDJ060035.26+291456.90), a faint white-dwarf candidate in a
+  depends steeply on a small parallax; an independent researcher had listed the star as a compact-companion candidate on
+  Zenodo before the note (records since removed). Note 7: Gaia DR4 3431656505612377856 (WDJ060035.26+291456.90), a faint white-dwarf candidate in a
   951-d astrometric orbit with a possible dark companion of about 1.6 solar masses, a weaker case than the others; W.
   Myung's Zenodo data files had listed the source as a candidate before the note; without the 2016 observations the
-  companion mass is about 1.2 solar masses (v0.3.5, after a test reported by W. Myung). Not peer reviewed; nothing here is
+  companion mass is about 1.2 solar masses (v0.3.5, after a test reported by W. Myung). Note 8: Gaia DR4 4656539225192186112 (TOI-124), a 1.84-d
+  eclipsing pair that is possibly the companion on the Gaia DR4 864-d orbit. Note 9: Gaia DR4 4283666073144236032
+  (HD 173195), a K dwarf at 19.9 pc in a 557-d orbit seen edge-on with a possible dark companion of about 0.63 solar
+  masses, consistent with a white dwarf; the orbit, the mass and the white-dwarf-candidate flag are DPAC's. Note 10: Gaia
+  DR4 5870509841674585472 (TIC 208094101), a G dwarf in a 136.6-d astrometric orbit with a possible dark companion of about
+  1.2-1.4 solar masses; the orbits and DPAC's mass of 1.40 solar masses are DPAC's, and a public GitHub repository
+  (danielJAmoils/gaia-dark-companions) had listed the star as a candidate before the note. Not peer reviewed; nothing here is
   confirmed and no priority is claimed.
 keywords:
   - Gaia DR4
@@ -53,4 +59,11 @@ keywords:
   - TIC 387594744
   - Gaia DR4 3431656505612377856
   - WDJ060035.26+291456.90
+  - Gaia DR4 4656539225192186112
+  - TOI-124
+  - Gaia DR4 4283666073144236032
+  - HD 173195
+  - white dwarf companions
+  - Gaia DR4 5870509841674585472
+  - TIC 208094101
 license: CC-BY-4.0
