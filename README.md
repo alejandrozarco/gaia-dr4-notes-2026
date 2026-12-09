@@ -14,7 +14,8 @@ Status: comparisons of public catalogue and survey data, not peer reviewed. Date
 > [10.5281/zenodo.24862692](https://doi.org/10.5281/zenodo.24862692); v0.3.5, which updates note 7:
 > [10.5281/zenodo.24872233](https://doi.org/10.5281/zenodo.24872233); v0.3.6, which adds notes 9 and 10:
 > [10.5281/zenodo.24979033](https://doi.org/10.5281/zenodo.24979033); v0.3.7, which updates notes 6 and 8:
-> [10.5281/zenodo.24986686](https://doi.org/10.5281/zenodo.24986686)).
+> [10.5281/zenodo.24986686](https://doi.org/10.5281/zenodo.24986686); v0.3.8, which updates note 1:
+> [10.5281/zenodo.24989908](https://doi.org/10.5281/zenodo.24989908)).
 > Questions, checks and corrections: [GitHub issues](https://github.com/alejandrozarco/gaia-dr4-notes-2026/issues).
 
 This repository holds short notes on objects in the public Gaia DR4 tables (released 2026-12-02; ESA/Gaia/DPAC) that may
