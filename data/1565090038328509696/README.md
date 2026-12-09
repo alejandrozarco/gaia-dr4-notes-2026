@@ -29,7 +29,14 @@ Rows as retrieved on 2026-12-03 (UTC); derived tables were computed from these r
 | `22_gaia_dr4_gbms_row.csv` | `gaiadr4.gbms` row of the source (DPAC's bottom-of-the-main-sequence catalogue), read 2026-12-03 16:17 UTC |
 | `23_gaia_dr4_gbms_multiples_group.csv` | `gaiadr4.gbms_multiples` rows of group 3794230 (the source with Alcor and the two components of Mizar), read 2026-12-03 16:17 UTC |
 | `gaia_epoch_astrometry/gaia_source_ref.csv` | `gaiadr4.gaia_source` rows of the three sources and Alcor, used as the reference for the refits |
+| `24_image_epochs_1953_2023.csv` | every image measured for the update of 2026-12-09 (DSS, 2MASS, SDSS, Pan-STARRS1 warps and stacks, UHS, unWISE): survey, band, MJD, detected or not, S/N of both Alcor-subtraction methods, reference stars, offsets from the DR4 track, magnitude or 5-sigma limit (derived; images from IRSA, SDSS, MAST, WSA, NERSC, STScI) |
+| `25_image_positions_per_night.csv` | positions per night (bands combined) used in the proper-motion fits, with errors (derived) |
+| `26_proper_motion_fits_without_gaia.csv` | proper-motion fits from these positions, without Gaia positions of the source (fixed and free parallax; subsets; rows marked POST HOC were added after the first results), with chi2 against the source's DR4 motion, a fixed source and Alcor's motions (derived) |
+| `27_colours_vs_field_early_L.csv` | colours from these images against field L0-L3 dwarfs of Best et al. 2018 (derived) |
+| `28_photometry_per_band_variability.csv` | mean magnitude per band and the variability test between epochs (derived) |
+| `image_measurements/` | inputs of the image update: one row per image and survey from the measurement runs (`meas_*.csv`, derived), and the Gaia DR4 (9') and 2MASS PSC (10') reference rows used for the astrometric and photometric solutions (`*_copy.csv`) |
 
 Credit: Gaia DR4 and DR3, ESA/Gaia/DPAC (Gaia Collaboration 2026, doi:10.57780/esa-da4c46f; Gaia Collaboration 2023);
 UKIRT Hemisphere Survey (Dye et al. 2018 and later releases; WFCAM Science Archive); Pan-STARRS1 (Chambers et al. 2016;
-MAST); 2MASS (Skrutskie et al. 2006; IRSA); VizieR (CDS). These rows remain under their providers' terms.
+MAST); 2MASS (Skrutskie et al. 2006; IRSA); SDSS (SDSS DR17); unWISE (Lang 2014; Schlafly et al. 2019; NERSC); Digitized Sky
+Survey (STScI); VizieR (CDS). These rows remain under their providers' terms.

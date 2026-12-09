@@ -26,3 +26,30 @@ Not re-run from this folder: the scripts that query archives or need survey imag
 | `epoch/` | Gaia DR4 epoch astrometry: table and column listing (`s1_schema.py`, `s2_cols.py`), choice of comparison sources (`s3_flags.py`), download (`s4_dl.py`), reference rows (`s5_ref.py`), refits (`s6_fit.py`, `s7_extra.py`) |
 | `faint/` | search for further co-moving sources in the UHS images around Alcor and Mizar: image and catalogue downloads (`get_img.py`, `wsa.py`, `q_det.py`, `q_det_mizar.py`, `cat_q.py`, `cat_q2.py`, `ls_viewer_cat.py`, `gq.py`), motion search (`motion.py`, `motion3.py`, `owndet.py`, `imastrom.py`), limits (`limits.py`, `masslim.py`, `pairlim.py`), catalogue screens (`catcheck.py`), image stamps (`stamps.py`, `edge_stamps.py`, `wide_view.py`), and the test of the feature 27" from Alcor (`ghost_epoch_test.py`, `ghost_check_v2.py`). The `*_targets.txt` files list the positions passed to `imastrom.py` and `owndet.py` |
 | `figures/` | `make_figs.py <work folder>` draws the two figures in `figures/` from the working files |
+
+## Update of 2026-12-08: older images (folder `images/`)
+
+The scripts of the image update (data files 24-28 and the last figure), copied as they were run, with two changes: the path
+to data file 06 in `fit_pm.py` now points to a copy in the work folder's `data/`, and three comments that named internal work
+folders were shortened. They expect a work folder with the scripts in `code/`, the per-image measurements in `out/`, the
+reference tables in `data/` and the downloaded images in `raw/`.
+
+Re-run on 2026-12-08 from a fresh work folder holding these scripts, the files of
+`data/1565090038328509696/image_measurements/` (as `out/meas_*.csv` and `data/*_copy.csv`) and data file 06, with output
+identical to data files 24-28:
+`python code/fit_pm.py` (data files 24, 25 and 26), then `python code/sed_var_plots.py` (data files 27 and 28; it also needs
+the Best et al. 2018 L0-L3 selection, `data/best2018_L0L3_north_sel_copy.ecsv`, from VizieR J/ApJS/234/1, not included).
+
+Not re-run from this folder: the steps that query archives or measure images (the images are not redistributed here).
+
+| script | content |
+|---|---|
+| `dl.py` | download helper (logs URL, size, SHA-256 and time) |
+| `q_*.py` | archive queries: 2MASS image lists (IRSA), Pan-STARRS1 file lists and catalogue, SDSS fields and stars, UHS (WSA), MAST footprints |
+| `dl_*.py` | image downloads: 2MASS, SDSS frames, Pan-STARRS1 warps and stacks, UHS, unWISE, ZTF |
+| `meas.py`, `run_img.py`, `common_drv.py` | measurement code: Gaia DR4 positions propagated to each epoch, astrometric solution on reference stars, the two models of Alcor's light (180-deg rotation; radial model), fit of the source, mirror apertures |
+| `drv_2mass15.py`, `drv_2mass.py`, `drv_sdss.py`, `drv_ps1.py`, `drv_uhs.py`, `drv_wise.py`, `drv_misc.py` | per-survey measurement runs, writing `out/meas_*.csv` (DSS and ZTF in `drv_misc.py`) |
+| `fit_pm.py` | detection rule, positions per night, proper-motion and parallax fits (data files 24-26) |
+| `sed_var_plots.py` | colours against field L0-L3 dwarfs, variability, colour and position plots (data files 27, 28) |
+| `figs_seq.py` | the image sequence figure (needs the images) |
+| `hdrs.py` | prints FITS headers |
