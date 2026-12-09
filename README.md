@@ -37,12 +37,13 @@ were found.
 | 8 | Gaia DR4 4656539225192186112 (TOI-124, TIC 29831208) | [a 1.84-d eclipsing pair that is possibly the companion on the Gaia DR4 864-d orbit, with eclipses that are getting shorter and shallower](docs/8_Gaia_DR4_4656539225192186112.md) | inner period 1.84 or 3.69 d; cause of the change not settled; neighbours not excluded by depth alone | TFOP/ExoFOP notes (SB1, "probable triple", 2018-2021); Mueller-Horn et al. 2026 (DR3 candidate row); same kind of result for another star in Duan, Xiao & Feng 2026 (arXiv:2611.41608) |
 | 9 | Gaia DR4 4283666073144236032 (HD 173195, TIC 170168990) | [a K dwarf at 19.9 pc in a 557-d orbit seen edge-on, with a possible dark companion of about 0.63 Msun, consistent with a white dwarf](docs/9_Gaia_DR4_4283666073144236032.md) | the companion is not seen; no radial velocities outside Gaia; the mass depends on the adopted mass of the star | the result is DPAC's: DR4 orbit, companion mass and white-dwarf-candidate flag (flag defined in Gaia Collaboration, Segransan et al. 2026, arXiv:2612.06171) and line-integral velocity amplitude (Gaia Collaboration, Bashi et al. 2026, arXiv:2612.02782); neither paper names the star |
 | 10 | Gaia DR4 5870509841674585472 (TIC 208094101) | [a G dwarf in a 136.6-d astrometric orbit with a possible dark companion of about 1.2-1.4 Msun](docs/10_Gaia_DR4_5870509841674585472.md) | a massive white dwarf is as possible as a neutron star; the light share has a 2-sigma limit of about 0.2; crowded field near the Galactic plane | the result is DPAC's: DR4 astrometric orbit, line-integral orbit (method of Bashi, Mazeh et al., arXiv:2612.02782) and companion mass of 1.40 Msun; the star's DPAC row is also in a raw stage-1 table of the GitHub project thedavidwilson/gaia-dr4-dark-remnants (2026-12-05); the GitHub repository danielJAmoils/gaia-dark-companions listed the star as a neutron-star-range dark-companion candidate on 2026-12-07, before the note |
+| 11 | Gaia DR4 5481734177988936576 (TOI-4505, TIC 150299840) | [a lengthening transit of the planet candidate TOI-4505.01 and the 636-d companion in DPAC's orbit tables](docs/11_Gaia_DR4_5481734177988936576.md) | the timing test is not decisive (it depends on how the star's pulsations are removed); the ground-based durations scatter; the planet is a candidate without a mass; the cause of the duration change is not shown | the orbits and the companion mass are DPAC's (DR4 tables); Dong et al. 2021 named the transit-timing variations; a Zenodo exomoon-search table (2026-12-06) lists a duration statistic for the planet without comment; the GitHub repository derek/transit-trials re-tested the planet and recorded the DR4 orbit for it (2026-12-02); no earlier record of a duration change or of a link to the companion was found in the sources searched (listed in the note) |
 
 ## Layout
 
 - `docs/` : one page per note (the text of the record).
 - `data/<Gaia DR4 source id>/` : the catalogue rows used and the derived tables, with a `README.md` describing each file.
-- `scripts/<Gaia DR4 source id>/` : the scripts that produced the tables, with a `README.md` (notes 1-8; notes 9 and 10 have
+- `scripts/<Gaia DR4 source id>/` : the scripts that produced the tables, with a `README.md` (notes 1-8 and 11; notes 9 and 10 have
   no script folder: the `README.md` of their data folders says how each derived file was made).
 - `scripts/common/` : `mass_from_catalogue_row.py`, the companion mass from a DR4 orbit row (notes 2-7, 9 and 10).
 - `figures/` : figures referred to by the notes.
@@ -51,7 +52,8 @@ were found.
 ## Data and reproduction
 
 The tables are computed from public products: Gaia DR4 and DR3 (ESA Gaia Archive), the UKIRT Hemisphere Survey (WFCAM
-Science Archive), Pan-STARRS1 DR2 (MAST), 2MASS (IRSA), TESS light curves (MAST) and VizieR. The scripts are included as they were run, with local
+Science Archive), Pan-STARRS1 DR2 (MAST), 2MASS (IRSA), TESS light curves (MAST), ground-based
+light curves on ExoFOP and VizieR. The scripts are included as they were run, with local
 folder names replaced by `work/` and the archive login helper replaced by an anonymous session (the Gaia DR4 tables used
 here are served without a login). The scripts were written step by step during the work and are not a single pipeline;
 `scripts/<id>/README.md` says which of them were re-run from this folder and reproduce the data files, and which need

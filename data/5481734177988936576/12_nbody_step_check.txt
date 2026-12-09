@@ -1,0 +1,3 @@
+N-body step validation (draw 0, 360 configs, epochs -38..100): RK4 step P/600 vs P/1200
+max |TTV difference| after removing a line: 0.0010 min (median 0.0010); max |b difference| 3.65e-09
+raw max |dt| (incl. linear part): 0.004 min

@@ -1,0 +1,15 @@
+INJECTION COPIES (pre-whitened light curves, constant b 0.6754, zero TTV by construction)
+s1_inj_0.20.json: N 46 | timing rms 120/200-s   6.0 min (chi2/dof   3.2), 1800-s   5.5 min (chi2/dof   4.1) | sector b: mean 0.6743 rms 0.0092 chi2/dof(const truth) 0.93 | spurious db/dt -0.0005 +- 0.0006 /yr
+s1_inj_0.30.json: N 43 | timing rms 120/200-s   6.6 min (chi2/dof   2.9), 1800-s   4.6 min (chi2/dof   3.0) | sector b: mean 0.6709 rms 0.0164 chi2/dof(const truth) 2.36 | spurious db/dt -0.0004 +- 0.0009 /yr
+s1_inj_0.40.json: N 49 | timing rms 120/200-s   4.4 min (chi2/dof   2.4), 1800-s   5.2 min (chi2/dof   3.3) | sector b: mean 0.6758 rms 0.0094 chi2/dof(const truth) 1.14 | spurious db/dt -0.0001 +- 0.0006 /yr
+s1_inj_0.50.json: N 46 | timing rms 120/200-s   6.1 min (chi2/dof   4.3), 1800-s   5.3 min (chi2/dof   3.1) | sector b: mean 0.6730 rms 0.0102 chi2/dof(const truth) 1.86 | spurious db/dt -0.0001 +- 0.0008 /yr
+s1_inj_0.60.json: N 41 | timing rms 120/200-s   6.1 min (chi2/dof   3.5), 1800-s   5.7 min (chi2/dof   2.5) | sector b: mean 0.6774 rms 0.0113 chi2/dof(const truth) 1.27 | spurious db/dt +0.0003 +- 0.0007 /yr
+s1_inj_0.70.json: N 48 | timing rms 120/200-s   4.9 min (chi2/dof   2.6), 1800-s   3.5 min (chi2/dof   1.9) | sector b: mean 0.6753 rms 0.0101 chi2/dof(const truth) 1.33 | spurious db/dt +0.0009 +- 0.0006 /yr
+s1_inj_0.80.json: N 40 | timing rms 120/200-s   4.8 min (chi2/dof   2.9), 1800-s   4.2 min (chi2/dof   2.1) | sector b: mean 0.6769 rms 0.0115 chi2/dof(const truth) 1.53 | spurious db/dt -0.0012 +- 0.0007 /yr
+pooled short: n 222 rms 5.6 min, median adopted error 2.59 min, chi2/dof 3.0 -> floor 4.12 min
+pooled long: n 91 rms 5.1 min, median adopted error 2.73 min, chi2/dof 2.7 -> floor 3.78 min
+pooled sector b: n 246 rms about truth 0.0116 (mean offset -0.0006), median error 0.0086, chi2/dof 1.48 -> b floor 0.0058
+spurious db/dt over 7 copies: mean -0.0002, rms 0.0006, max |.| 0.0012 /yr
+observed db/dt T_P with b floor: -0.0194 +- 0.0014 /yr (chi2 90.3/34); |slope|/rms(injected) 32.5, /err 13.8 -> distinct from injected noise: True
+observed db/dt T_O with b floor: -0.0216 +- 0.0014 /yr (chi2 40.1/34); |slope|/rms(injected) 36.1, /err 15.2 -> distinct from injected noise: True
+observed db/dt T_P120 with b floor: -0.0201 +- 0.0017 /yr (chi2 64.2/24); |slope|/rms(injected) 33.7, /err 12.1 -> distinct from injected noise: True

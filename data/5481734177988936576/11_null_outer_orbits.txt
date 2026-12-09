@@ -1,0 +1,17 @@
+EXTRA (prereg_addendum_2), not part of the verdict
+T_P (floored errors): no-signal chi2 245.1
+  nb_d0.npz          P  636.45 tp   76.45 i 125.67 -> chi2_min over 360 orientations   109.4
+  null_tpq.npz       P  636.45 tp  235.56 i 125.67 -> chi2_min over 360 orientations   230.6
+  null_tph.npz       P  636.45 tp  394.68 i 125.67 -> chi2_min over 360 orientations   285.1
+  null_tp3q.npz      P  636.45 tp  553.79 i 125.67 -> chi2_min over 360 orientations   230.0
+  null_P450.npz      P  450.00 tp   76.45 i 125.67 -> chi2_min over 360 orientations   229.2
+  null_P900.npz      P  900.00 tp   76.45 i 125.67 -> chi2_min over 360 orientations   178.6
+  null_i54.npz       P  636.45 tp   76.45 i  54.33 -> chi2_min over 360 orientations   109.5
+T_O (floored errors): no-signal chi2 221.9
+  nb_d0.npz          P  636.45 tp   76.45 i 125.67 -> chi2_min over 360 orientations   124.4
+  null_tpq.npz       P  636.45 tp  235.56 i 125.67 -> chi2_min over 360 orientations   177.9
+  null_tph.npz       P  636.45 tp  394.68 i 125.67 -> chi2_min over 360 orientations   245.3
+  null_tp3q.npz      P  636.45 tp  553.79 i 125.67 -> chi2_min over 360 orientations   176.1
+  null_P450.npz      P  450.00 tp   76.45 i 125.67 -> chi2_min over 360 orientations   200.1
+  null_P900.npz      P  900.00 tp   76.45 i 125.67 -> chi2_min over 360 orientations   184.8
+  null_i54.npz       P  636.45 tp   76.45 i  54.33 -> chi2_min over 360 orientations   124.4

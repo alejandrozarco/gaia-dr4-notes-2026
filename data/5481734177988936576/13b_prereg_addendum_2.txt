@@ -1,0 +1,7 @@
+prereg_addendum_2.txt -- r9/toi4505dyn. Written 2026-12-08T22:11:20Z (date -u), when the null-orbit runs were being launched and before any of their
+results were seen. EXTRA context only; not part of either verdict rule.
+Null outer orbits (same code, s2_nbody_null.py = s2_nbody.py + an element override; nominal everything else, 360 inner orientations):
+ T_peri shifted by +P/4, +P/2, +3P/4 (tp 235.56, 394.68, 553.79 d); P = 450 d; P = 900 d; i = 54.33 deg (180 - 125.67, other sense).
+Statistic: chi2_min over the 360 orientations (T_P, floored errors, same linear ephemeris), compared with the nominal DR4 orbit. Reading:
+ if several wrong orbits fit as well as the DR4 orbit, the (b) fit says little about the DR4 orbit specifically (the orientation nuisance
+ is flexible enough); if the DR4 orbit is clearly best, the timing carries phase/period information that matches DR4.

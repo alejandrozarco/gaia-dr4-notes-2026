@@ -1,0 +1,88 @@
+errors: adopted (prereg)
+set T_P: N 45 (ground 0)
+set T_P+G: N 56 (ground 11)
+set T_O: N 45 (ground 0)
+set T_P120: N 34 (ground 0)
+N-body draws loaded: 101 (nominal 0 present: True)
+
+===== T_P: N 45; error scale s^2 = 7.65 (from model b, chi2_nu of the lowest raw BIC)
+model    k  chi2_raw   BIC_raw  chi2_sc   BIC_sc  notes
+d        2     851.4     859.0    111.4    119.0  
+a        2     823.5     831.2    107.7    115.3  LTTE half-ptp 1.59 min (a0/plx scale: chi2 821.4)
+b        4     313.5     328.7     41.0     56.2  best phi 296 deg branch +1 i_m 141.2 deg
+c        5     500.9     520.0     65.5     84.6  P 680.2 d (Delta chi2_sc<=4: 634-720 d)
+c2       7     344.1     370.8     45.0     71.7  P 628.4 d (Delta chi2_sc<=4: 608-645 d)
+c636     6     351.3     374.1     45.9     68.8  amps 10.7, 8.5 min
+extra (not in prereg): best nominal N-body TTV with free amplitude factor alpha: alpha 1.35 (chi2 274.8); best over all configs with free alpha: alpha -1.02 chi2 182.2 (phi 196, br -1, i_m 77)
+(b) chi2_min over 101 orbit draws: median 320.7, 5-95% 253.7-399.1, min 228.1
+free-period check (c): global min P 680.2 d, interval 634-720 d; contains 636.45: True, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 0.3, of 318.2: 3.9
+free-period check (c2): global min P 628.4 d, interval 608-645 d; contains 636.45: True, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 0.0, of 318.2: 22.2
+db/dt observed (T_P B-fit line) -0.0196 +- 0.0014 /yr; predicted range over configs -0.0725 .. +0.0731 /yr; at best TTV config +0.0180 +- 0.0050 (draw spread)
+  configs with Delta chi2_sc(TTV) <= 9: 19 / 360 ; with |db/dt| match (3 sigma): 70 ; both: 6
+  TTV-allowed: branch +1: phi 286,288,290,292,294,296,298,300,302,304,306 | i_m 138-142 deg; branch -1: phi 290,292,294,296,298,300,302,304 | i_m 144-147 deg
+  db/dt-allowed: branch +1: phi 12,14,16,18,20,22,24,26,28,128,130,132,134,136,138,140,142,196,198,200,202,204,206,208,210,212,308,310,312,314,316,318,320,322,324 | i_m 33-142 deg; branch -1: phi 40,42,44,46,48,50,52,54,56,104,106,108,110,112,114,116,118,120,216,218,220,222,224,226,228,230,284,286,288,290,292,294,296,298,300 | i_m 38-147 deg
+  BOTH: branch -1: phi 290,292,294,296,298,300 | i_m 144-147 deg
+  draws with a non-empty joint region (own chi2 min, obs error only): 86/101
+  rule pieces: C1 BIC(d)-BIC(b) = +62.7 (>=10: True); C2 BIC(b)-min(BIC c,c2) = -15.4 (<=10: True); C3 joint region non-empty: True; inconsistent triggers: BIC(b)>=BIC(d) False, empty region False, BIC(b)-min(c) > 30 False
+
+===== T_P+G: N 56; error scale s^2 = 7.76 (from model b, chi2_nu of the lowest raw BIC)
+model    k  chi2_raw   BIC_raw  chi2_sc   BIC_sc  notes
+d        2     982.4     990.4    126.6    134.6  
+a        2     961.5     969.5    123.9    131.9  LTTE half-ptp 1.59 min (a0/plx scale: chi2 960.0)
+b        4     403.6     419.7     52.0     68.1  best phi 296 deg branch +1 i_m 141.2 deg
+c        5     639.4     659.5     82.4    102.5  P 667.3 d (Delta chi2_sc<=4: 621-713 d)
+c2       7     438.5     466.6     56.5     84.7  P 625.8 d (Delta chi2_sc<=4: 603-642 d)
+c636     6     450.6     474.7     58.1     82.2  amps 10.6, 8.5 min
+extra (not in prereg): best nominal N-body TTV with free amplitude factor alpha: alpha 1.34 (chi2 364.2); best over all configs with free alpha: alpha -0.99 chi2 253.5 (phi 198, br -1, i_m 79)
+(b) chi2_min over 101 orbit draws: median 408.9, 5-95% 334.8-496.1, min 305.9
+free-period check (c): global min P 667.3 d, interval 621-713 d; contains 636.45: True, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 0.0, of 318.2: 2.4
+free-period check (c2): global min P 625.8 d, interval 603-642 d; contains 636.45: True, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 0.0, of 318.2: 27.6
+db/dt observed (T_P+G B-fit line) -0.0196 +- 0.0014 /yr; predicted range over configs -0.0725 .. +0.0731 /yr; at best TTV config +0.0180 +- 0.0050 (draw spread)
+  configs with Delta chi2_sc(TTV) <= 9: 19 / 360 ; with |db/dt| match (3 sigma): 70 ; both: 7
+  TTV-allowed: branch +1: phi 288,290,292,294,296,298,300,302,304,306,308 | i_m 139-142 deg; branch -1: phi 290,292,294,296,298,300,302,304 | i_m 144-147 deg
+  db/dt-allowed: branch +1: phi 12,14,16,18,20,22,24,26,28,128,130,132,134,136,138,140,142,196,198,200,202,204,206,208,210,212,308,310,312,314,316,318,320,322,324 | i_m 33-142 deg; branch -1: phi 40,42,44,46,48,50,52,54,56,104,106,108,110,112,114,116,118,120,216,218,220,222,224,226,228,230,284,286,288,290,292,294,296,298,300 | i_m 38-147 deg
+  BOTH: branch +1: phi 308 | i_m 142-142 deg; branch -1: phi 290,292,294,296,298,300 | i_m 144-147 deg
+  draws with a non-empty joint region (own chi2 min, obs error only): 86/101
+  rule pieces: C1 BIC(d)-BIC(b) = +66.5 (>=10: True); C2 BIC(b)-min(BIC c,c2) = -16.6 (<=10: True); C3 joint region non-empty: True; inconsistent triggers: BIC(b)>=BIC(d) False, empty region False, BIC(b)-min(c) > 30 False
+
+===== T_O: N 45; error scale s^2 = 2.99 (from model c2, chi2_nu of the lowest raw BIC)
+model    k  chi2_raw   BIC_raw  chi2_sc   BIC_sc  notes
+d        2     374.5     382.1    125.2    132.8  
+a        2     358.5     366.1    119.8    127.5  LTTE half-ptp 1.59 min (a0/plx scale: chi2 357.1)
+b        4     195.9     211.1     65.5     80.7  best phi 290 deg branch +1 i_m 139.7 deg
+c        5     198.9     217.9     66.5     85.5  P 307.7 d (Delta chi2_sc<=4: 304-312 d)
+c2       7     113.7     140.3     38.0     64.6  P 617.3 d (Delta chi2_sc<=4: 608-628 d)
+c636     6     148.5     171.3     49.6     72.5  amps 10.9, 11.9 min
+extra (not in prereg): best nominal N-body TTV with free amplitude factor alpha: alpha 1.39 (chi2 180.4); best over all configs with free alpha: alpha -1.26 chi2 135.1 (phi 8, br +1, i_m 109)
+(b) chi2_min over 101 orbit draws: median 198.5, 5-95% 169.0-231.6, min 156.1
+free-period check (c): global min P 307.7 d, interval 304-312 d; contains 636.45: False, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 20.3, of 318.2: 0.0
+free-period check (c2): global min P 617.3 d, interval 608-628 d; contains 636.45: False, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 0.0, of 318.2: 24.6
+db/dt observed (T_O B-fit line) -0.0217 +- 0.0014 /yr; predicted range over configs -0.0725 .. +0.0731 /yr; at best TTV config +0.0313 +- 0.0066 (draw spread)
+  configs with Delta chi2_sc(TTV) <= 9: 27 / 360 ; with |db/dt| match (3 sigma): 78 ; both: 15
+  TTV-allowed: branch +1: phi 280,282,284,286,288,290,292,294,296,298,300,302 | i_m 136-142 deg; branch -1: phi 108,110,112,114,116,118,284,286,288,290,292,294,296,298,300 | i_m 39-147 deg
+  db/dt-allowed: branch +1: phi 10,12,14,16,18,20,22,24,26,28,128,130,132,134,136,138,140,142,144,194,196,198,200,202,204,206,208,210,212,308,310,312,314,316,318,320,322,324,326 | i_m 33-142 deg; branch -1: phi 40,42,44,46,48,50,52,54,56,58,102,104,106,108,110,112,114,116,118,120,216,218,220,222,224,226,228,230,232,282,284,286,288,290,292,294,296,298,300 | i_m 38-147 deg
+  BOTH: branch -1: phi 108,110,112,114,116,118,284,286,288,290,292,294,296,298,300 | i_m 39-147 deg
+  draws with a non-empty joint region (own chi2 min, obs error only): 80/101
+  rule pieces: C1 BIC(d)-BIC(b) = +52.1 (>=10: True); C2 BIC(b)-min(BIC c,c2) = +16.1 (<=10: False); C3 joint region non-empty: True; inconsistent triggers: BIC(b)>=BIC(d) False, empty region False, BIC(b)-min(c) > 30 False
+
+===== T_P120: N 34; error scale s^2 = 6.32 (from model c636, chi2_nu of the lowest raw BIC)
+model    k  chi2_raw   BIC_raw  chi2_sc   BIC_sc  notes
+d        2     758.9     766.0    120.2    127.2  
+a        2     724.5     731.5    114.7    121.8  LTTE half-ptp 1.58 min (a0/plx scale: chi2 721.6)
+b        4     208.0     222.1     32.9     47.0  best phi 296 deg branch +1 i_m 141.2 deg
+c        5     363.2     380.8     57.5     75.1  P 670.0 d (Delta chi2_sc<=4: 634-704 d)
+c2       7     173.4     198.1     27.5     52.1  P 642.3 d (Delta chi2_sc<=4: 625-657 d)
+c636     6     176.8     198.0     28.0     49.2  amps 13.0, 9.8 min
+extra (not in prereg): best nominal N-body TTV with free amplitude factor alpha: alpha 1.41 (chi2 157.3); best over all configs with free alpha: alpha -1.07 chi2 98.1 (phi 194, br -1, i_m 76)
+(b) chi2_min over 101 orbit draws: median 217.6, 5-95% 148.8-303.5, min 123.7
+free-period check (c): global min P 670.0 d, interval 634-704 d; contains 636.45: True, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 0.0, of 318.2: 12.0
+free-period check (c2): global min P 642.3 d, interval 625-657 d; contains 636.45: True, 318.2: False; Delta chi2_sc of best within +-5% of 636.45: 0.0, of 318.2: 41.0
+db/dt observed (T_P120 B-fit line) -0.0202 +- 0.0016 /yr; predicted range over configs -0.0718 .. +0.0729 /yr; at best TTV config +0.0186 +- 0.0050 (draw spread)
+  configs with Delta chi2_sc(TTV) <= 9: 19 / 360 ; with |db/dt| match (3 sigma): 77 ; both: 6
+  TTV-allowed: branch +1: phi 286,288,290,292,294,296,298,300,302,304,306 | i_m 138-142 deg; branch -1: phi 290,292,294,296,298,300,302,304 | i_m 144-147 deg
+  db/dt-allowed: branch +1: phi 10,12,14,16,18,20,22,24,26,28,128,130,132,134,136,138,140,142,144,196,198,200,202,204,206,208,210,212,308,310,312,314,316,318,320,322,324,326 | i_m 33-142 deg; branch -1: phi 40,42,44,46,48,50,52,54,56,58,102,104,106,108,110,112,114,116,118,120,122,216,218,220,222,224,226,228,230,232,284,286,288,290,292,294,296,298,300 | i_m 38-147 deg
+  BOTH: branch -1: phi 290,292,294,296,298,300 | i_m 144-147 deg
+  draws with a non-empty joint region (own chi2 min, obs error only): 87/101
+  rule pieces: C1 BIC(d)-BIC(b) = +80.2 (>=10: True); C2 BIC(b)-min(BIC c,c2) = -5.1 (<=10: True); C3 joint region non-empty: True; inconsistent triggers: BIC(b)>=BIC(d) False, empty region False, BIC(b)-min(c) > 30 False
+
+VERDICT (prereg rule, primary T_P, checks T_O and T_P+G): not decisive

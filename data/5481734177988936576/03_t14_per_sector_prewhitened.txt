@@ -1,0 +1,30 @@
+== F00283__prewhitened_fixedtpl family sec.freeA; T14 units min; n sectors 36
+ALL: n=36 slope +7.310 +- 0.253 /yr (z +28.88) chi2/dof 7.09; slope*sqrt(chi2/dof)-scaled err 0.674 z_s +10.84
+largest chi2 contributions (sector, resid sigma): 63:+5.1, 36:-4.9, 6:+4.6, 5:+4.5, 38:-4.5, 29:-4.4
+share of chi2 from top 3 sectors: 0.29; chi2/dof without top3: 5.50
+product SPOC 120s: n=25 slope +8.207 +- 0.284 /yr (z +28.85) chi2/dof 6.17; slope*sqrt(chi2/dof)-scaled err 0.706 z_s +11.62
+product TESS-SPOC 200s: n=1 too few
+product TESS-SPOC 1800s: n=10 slope +17.171 +- 9.234 /yr (z +1.86) chi2/dof 6.17; slope*sqrt(chi2/dof)-scaled err 22.943 z_s +0.75
+exptime<=200s (2-min + 200s FFI): n=26 slope +8.206 +- 0.284 /yr (z +28.86) chi2/dof 5.91; slope*sqrt(chi2/dof)-scaled err 0.691 z_s +11.87
+SPOC 120s only: n=25 slope +8.207 +- 0.284 /yr (z +28.85) chi2/dof 6.17; slope*sqrt(chi2/dof)-scaled err 0.706 z_s +11.62
+leave out year 2018: n=31 slope +7.903 +- 0.274 /yr (z +28.89) chi2/dof 5.78; slope*sqrt(chi2/dof)-scaled err 0.657 z_s +12.02
+leave out year 2019: n=31 slope +7.510 +- 0.261 /yr (z +28.77) chi2/dof 7.62; slope*sqrt(chi2/dof)-scaled err 0.721 z_s +10.42
+leave out year 2020: n=31 slope +6.418 +- 0.299 /yr (z +21.47) chi2/dof 6.86; slope*sqrt(chi2/dof)-scaled err 0.783 z_s +8.20
+leave out year 2021: n=31 slope +6.883 +- 0.273 /yr (z +25.21) chi2/dof 6.34; slope*sqrt(chi2/dof)-scaled err 0.687 z_s +10.01
+leave out year 2023: n=29 slope +7.276 +- 0.254 /yr (z +28.69) chi2/dof 7.18; slope*sqrt(chi2/dof)-scaled err 0.679 z_s +10.71
+leave out year 2025: n=27 slope +8.181 +- 0.460 /yr (z +17.80) chi2/dof 8.32; slope*sqrt(chi2/dof)-scaled err 1.326 z_s +6.17
+leave-one-out z range: +27.25 (drop S29) .. +29.25 (drop S6)
+leave out top-3 chi2 sectors: n=33 slope +7.379 +- 0.261 /yr (z +28.31) chi2/dof 5.48; slope*sqrt(chi2/dof)-scaled err 0.610 z_s +12.09
+step model best split before S61 (2023.10): levels 467.5 -> 499.2; chi2 231.0 vs linear 241.2; BIC step 241.7 lin 248.4 dBIC(step-lin) -6.6
+within group 0 (2018.57-2019.51): n=10 slope +17.171 +- 9.234 /yr (z +1.86) chi2/dof 6.17; slope*sqrt(chi2/dof)-scaled err 22.943 z_s +0.75
+   group 0 weighted mean T14 471.9 +- 2.4, mean b 0.698, mean A 1.061, mean crowd 0.9391
+within group 1 (2020.60-2021.45): n=10 slope +15.349 +- 4.017 /yr (z +3.82) chi2/dof 6.14; slope*sqrt(chi2/dof)-scaled err 9.956 z_s +1.54
+   group 1 weighted mean T14 466.8 +- 0.9, mean b 0.698, mean A 0.986, mean crowd 0.9444
+within group 2 (2023.10-2023.69): n=7 slope +3.083 +- 4.829 /yr (z +0.64) chi2/dof 5.03; slope*sqrt(chi2/dof)-scaled err 10.833 z_s +0.28
+   group 2 weighted mean T14 493.0 +- 1.0, mean b 0.638, mean A 1.091, mean crowd 0.9473
+within group 3 (2025.02-2025.93): n=9 slope -6.913 +- 3.249 /yr (z -2.13) chi2/dof 1.38; slope*sqrt(chi2/dof)-scaled err 3.823 z_s -1.81
+   group 3 weighted mean T14 503.9 +- 0.8, mean b 0.609, mean A 1.049, mean crowd 0.9473
+depth A (template-scaled) vs time: n=36 slope +0.009 +- 0.002 /yr (z +4.14) chi2/dof 15.10; slope*sqrt(chi2/dof)-scaled err 0.008 z_s +1.06
+corr(T14,A) -0.06; corr(T14,crowd) +0.22; corr(T14,b) -1.00
+corr(T14 resid, |tc_off|) +0.12; corr(T14 resid, tc_off) +0.58
+tc_off: chi2/dof about const nan; about linear nan (slope +nan+-nan min/yr); rms 20.3 min; median err nan

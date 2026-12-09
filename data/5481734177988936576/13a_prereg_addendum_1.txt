@@ -1,0 +1,25 @@
+prereg_addendum_1.txt -- r9/toi4505dyn. Written 2026-12-08T21:47:41Z (date -u), BEFORE building or running any injection copy.
+Trigger: coordinator relayed dtt4review (review_block1.txt): in the dtt4 chain the per-sector timing scatter of TOI-4505.01 (chi2/dof 58,
+rms 19.3 min) is matched by a constant-timing null copy of the same light curve (chi2/dof 33, rms 19.1 min).
+Already seen when this is written (to be honest about order): the original prereg analysis has been run on the nominal DR4 orbit and on
+13 of 100 orbit draws (s3_fit preview): T_P passes C1-C3, T_O fails C2 (BIC(b)-min(BIC c,c2) = +16), prereg verdict "not decisive";
+free-period minima 628-680 d (T_P), 617 d / 308 d (T_O). The 100-draw run is still going and its final numbers will be reported as the
+prereg result; this addendum adds a noise control on top, it does not replace the prereg result.
+
+INJECTION CONTROL (code/s1_inject.py = s1_times.py with injection; same windows, coverage cut, B-fit, T-fit, prayer-bead errors)
+ Light curves: pre-whitened (P) set, all sectors. Copies at phase offsets dphi = 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80 of P from the
+ real transit (real transit >= 3.9 d away from any injected window). Injected signal: lane template (k, a/R*, u1, u2), CONSTANT b = 0.6754
+ (b_lin at 2022.0), A = 1, strictly periodic (P_lane, T0 + dphi*P), exposure-integrated, subtracted additively (x median flux).
+ The pipeline is then run unchanged with T0 -> T0 + dphi*P. Truth: zero TTV, zero db/dt.
+ Measures per copy and pooled: (i) timing O-C about a fitted line: rms, chi2/dof with the adopted errors, separately for 120/200-s and
+ 1800-s transits; (ii) per-sector b: chi2/dof about a constant, and the spurious linear db/dt with its error.
+ERROR FLOOR: sigma_floor(class) = value that, added in quadrature to the adopted per-transit errors, makes the pooled injected chi2/dof = 1
+ (class = 120/200-s, 1800-s). If pooled chi2/dof <= 1, floor = 0. Same for per-sector b (one floor for all sectors).
+RE-RUN WITH FLOOR: all prereg timing models (d, a, b with nominal orbit and the draws available, c, c2, c636) on T_P, T_P+G, T_O, T_P120
+ with errors sqrt(err^2 + floor^2) (ground transits unchanged: no ground injection possible); then the same s-scaling (only if the best
+ model still has chi2_nu > 1), the same BIC rule and the same verdict rule (C1-C4 / inconsistent triggers) -> "verdict with floor".
+ Free-period check repeated. db/dt: observed slope refitted with b errors sqrt(err^2 + floor_b^2), compared with the injected spurious-
+ slope distribution (7 copies): observed slope counts as distinct from noise only if |slope| > 3 x (rms of injected slopes, and its own
+ error) both.
+REPORT: both verdicts (prereg errors, floored errors). If they differ, the floored one is the more conservative reading and is the one to
+ quote; any claim of consistency needs the floored version to give it.

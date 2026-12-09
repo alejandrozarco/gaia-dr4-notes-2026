@@ -1,0 +1,79 @@
+prereg.txt -- r9/toi4505dyn, TOI-4505.01 = TIC 150299840 = Gaia DR3/DR4 5481734177988936576. Written 2026-12-08T21:06:21Z (date -u), BEFORE any new
+transit-time, b or model fit in this lane. Seen beforehand (from r9/dttvet, not new): per-sector tc offsets and T14/b of the lane run, the
+636/318-d sinusoid context fit (chi2 1931 -> 543), the ground g1 fits (incl. their tc), the DR4 rows. Consistency test, not a claim.
+
+QUESTION: is the Gaia DR4 companion (nss_two_body_orbit Orbital + rvs_two_body_orbit + nss_masses) quantitatively consistent with BOTH the
+transit-timing variations and the impact-parameter (duration) change of TOI-4505.01?
+
+FIXED INPUTS
+ DR4 astrometric orbit (Orbital row): P 636.450 +- 1.733 d, e 0.2705 +- 0.0291, omega 268.95 +- 5.65 deg, Omega 56.24 +- 1.57 deg,
+   i 125.67 +- 1.46 deg, a0 0.6023 +- 0.0117 mas, parallax 2.3237 +- 0.0070 mas, t_periastron 76.450 +- 9.765 d relative to J2017.5
+   (BTJD 936.875, the reference epoch verified by the project's DR4 convention gate conj/runs/calib_dr4_fp) -> T_peri BTJD 1013.33.
+ RVS orbit: P 633.75 +- 1.91 d, K 3.41 +- 0.53 km/s, e 0.2205 +- 0.0300, omega 78.88 +- 7.61 deg, t_periastron 60.02 +- 12.94 d (same epoch).
+ Astrometry alone leaves (omega, Omega) <-> (omega+180, Omega+180); the 3-D sign (which node recedes) is fixed by the RVS orbit: the pair
+   that reproduces the sign of the RVS velocity curve is used. Correlations between the DR4 elements are ignored (the correlation order of
+   the Orbital family is not settled in this project); errors propagated as independent Gaussians.
+ Masses: M1 1.406 (1.330-1.481) Msun, M2 0.227 (0.188-0.268) Msun (nss_masses); planet mass 1 M_Jup (unknown; small effect); companion
+   treated as dark (fluxratio ~0 -> photocentre = primary).
+ Planet: transit shape fixed to the lane template (k 0.084940, a/R* 15.927, u1 0.2050, u2 0.2661); P_lane 19.4723789 d, T0 BTJD 2068.26474;
+   inner orbit circular (e_in = 0 assumed; unknown).
+ Light curves: cached SPOC 120-s (S28-S98), TESS-SPOC 30-min FFI (S1-S13), 200-s FFI (S69) npz files from dttvet/dtt4 (no download), in two
+   versions: (P) pre-whitened with 12 sinusoids per sector (dttvet c2_prewhiten_refit.py output, copied) = PRIMARY; (O) original = check.
+ Ground: dttvet raw/exofop_4505 ASTEP/ASTEP+ csv and MoanaES dat (numbers only).
+
+STEP 1 TRANSIT TIMES AND b
+ Windows: |t - tc_lin| < 0.5*T14_tpl + 0.21 d (lane windows()); TESS transit used only if in-transit coverage >= 80 % and >= 1 h out of
+   transit on both sides (TESS partial transits excluded).
+ B-fit (per sector, for b and db/dt): per-transit tc free (grid +-150 min, 0.5 min, parabolic refine), one b and one depth scale A per sector,
+   per-transit quadratic baseline profiled; iterate tc <-> (b, A) twice. b error: Delta chi2 = 1 after rescaling to chi2_nu = 1, times the
+   time-averaging beta factor (bins 10-60 min).
+ Observed db/dt: weighted linear fit of per-sector b vs year, errors scaled by sqrt(chi2_nu) when chi2_nu > 1. Primary = all TESS sectors (P);
+   checks: 120-s only; (O).
+ T-fit (per transit, timing): shape fixed (k, a/R*, u from template; b = b_lin(t) from the B-fit line; A = that sector's A); free tc +
+   quadratic baseline. Error = max(beta-inflated formal error, prayer-bead (cyclic residual shift, >= 60 shifts) std of tc).
+ Ground: same fixed shape (b = b_lin(epoch), A = 1, u as template; sensitivity A free for full transits), quadratic baseline in time, free tc;
+   error = chi2-profile (chi2_nu = 1) x beta. Full transits (2021-08-11, 2022-07-08, 2022-08-16) always; partials (2021-05-06 egress,
+   2023-04-26 R/B, 2023-06-24 R/B, MoanaES 2022-02-02 .. 2022-12-30) only if the fitted tc places at least one contact inside the data
+   and the error is < 30 min; MoanaES 2023-03-18 excluded (negative errors). Two filters on one night are combined by weighted mean.
+ Timing sets: T_P (TESS pre-whitened) = PRIMARY, T_P+G (with ground), T_O (original), T_P120 (120/200-s only).
+
+STEP 2 TIMING MODELS (O-C relative to a free linear ephemeris c0 + c1*n in every model)
+ (d) none: k = 2.
+ (a) LTTE only, DR4 orbit fixed (amplitude from Kepler a1 = a_rel*M2/(M1+M2), sky geometry and RV sign from DR4; a0/parallax and K
+     versions reported): k = 2.
+ (b) physical: direct Newtonian 3-body integration (star, planet, companion; fixed-step RK4, step P_in/600, validated against halved step),
+     DR4 outer orbit fixed, LTTE of the inner barycentre included. Unknown inner-orbit orientation = nuisance: the inner orbit normal is any
+     vector with n.s = +-b_ref/(a/R*) at t_ref (s = line of sight); parameters: sign branch (2) x node angle phi (0-360 deg, 2 deg grid,
+     parabolic refine). Mutual inclination i_m follows from phi. k = 4 (c0, c1, phi, branch). Mean inner period matched by one iteration.
+     Cross-check of the amplitude with the Borkovits et al. (2003/2011) circular-inner-orbit quadrupole formula
+     A_L1 = P_in^2/(2 pi P_out) * M2/M_tot * (1-e_out^2)^-1.5.
+     Outer-orbit errors: 100 draws of (P, e, omega, Omega, i, T_peri, M1, M2) from the errors above; the phi scan repeated per draw;
+     reported as the distribution of chi2_min and of the allowed phi / i_m. BIC uses the nominal-orbit chi2.
+ (c) free sinusoid: c0, c1 + one sinusoid with free period 50-3000 d (log grid), k = 5; (c2) two harmonics P and P/2, free P, k = 7;
+     (c636) two harmonics at fixed 636.45 / 318.2 d, k = 6 (context; as dttvet).
+ Error treatment: chi2 with the adopted errors ("raw"), and "scaled": all errors multiplied by s = sqrt(chi2_min/dof) of the model with
+   the lowest raw BIC (if s > 1). BIC = chi2 + k ln N. Verdicts use the scaled values.
+ Free-period check (reported, not part of the verdict): does the global minimum of the (c) and (c2) scans fall within 2 sigma
+   (Delta chi2_scaled = 4 interval + DR4 error) of 636.45 d or 318.2 d?
+
+STEP 3 DURATION / b CHANGE
+ For every (branch, phi) of model (b) the same integration gives b(t) at each transit (sky separation / R*, R* = a_in/(a/R*)); predicted
+ db/dt = linear slope of b_model over the TESS epochs. Analytic cross-check: dOmega/dt = -(3/4) n_out^2/n_in * M2/M_tot *
+ (1-e_out^2)^-1.5 * cos i_m; db/dt = (a/R*) * dOmega/dt * ((n_out x n_in) . s).
+ Allowed region = (branch, phi) with Delta chi2_scaled(TTV, model b) <= 9 AND |db/dt_pred - db/dt_obs| <= 3 sigma (sigma = quadrature of
+ the observed slope error and the spread of db/dt_pred over the 100 draws at that phi). Reported as phi and i_m ranges and a map PNG.
+
+VERDICT RULE (primary set T_P, scaled errors)
+ consistent    : C1 BIC(d) - BIC(b) >= 10, AND C2 BIC(b) - min(BIC(c), BIC(c2)) <= 10, AND C3 the allowed region of step 3 is not empty,
+                 AND C4 C1-C3 also hold for T_O and T_P+G.
+ inconsistent  : BIC(b) >= BIC(d) (the companion does not improve the timing at all), OR the allowed region is empty at 3 sigma, OR
+                 BIC(b) - min(BIC(c), BIC(c2)) > 30.
+ not decisive  : anything else (incl. C1-C3 holding for T_P but failing a check set).
+ Extra numbers reported: chi2/BIC per model per set, LTTE amplitude, quadrupole amplitude, best phi and i_m, predicted vs observed db/dt.
+
+STEPS 4-5 (records): planet status and Gomes et al. 2024 (ApJ 961, 55) via ADS/arXiv (token only inside scripts); prior records for the
+ specific result (TTV / duration change explained by the DR4 companion): web, arXiv API, ADS full text, GitHub (derek/transit-trials HEAD:
+ ledger and search folders for TOI-4505 / TIC 150299840 / 5481734177988936576 and any duration/TDV run), Zenodo, via tools/prior_records.py
+ through a wrapper writing into this folder. A source that does not answer = HOLE, not a negative.
+Rules: nothing published/posted/committed; work only in this folder (enzo: /mnt/elements/enzo/r9_20261208/toi4505dyn/); <= 2 processes
+ mini / 3 enzo, nice 19, single thread, python -I. Wording "possible" only.

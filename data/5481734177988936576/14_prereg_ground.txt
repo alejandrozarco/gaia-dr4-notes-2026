@@ -1,0 +1,31 @@
+prereg_addendum_1.txt -- r9/dttvet, F00283 TOI-4505.01 ground-based check. Written 2026-12-08T19:35:24Z (date -u), BEFORE downloading or opening any
+ExoFOP light curve. Only the ExoFOP JSON metadata (time-series list and file names, fetched 2026-12-08T18:5x) has been seen.
+Approval (relayed by the coordinator): ExoFOP ground-based light curves for TOI-4505 (<= ~25 files) + its observer note files; ExoFOP only.
+
+FILES (planned, <= 25; skip anything > 200 MB)
+ Photometry: ASTEP 2021-08-11 Rc csv (listed Full), 2022-07-08 R csv (Full), 2022-08-16 R csv (Full); ASTEP partials 2021-05-06 Rc,
+ 2023-04-26 R+B, 2023-06-24 R+B csv (ingress/egress only); MoanaES 2022-02-02, 03-13, 04-21, 11-21, 12-30, 2023-03-18 .dat (coverage not
+ listed). Notes: ASTEP notes txt (2021-05-06, 2021-08-11, 2022-07-08, 2022-08-16, 2023-04-26, 2023-06-24); LCO-SAAO 2021-01-28 notes;
+ Hwd 2021-01-09 notes; PEST 2020-12-01 comments; Brierfield 2020-12-01 notes. (ExoFOP lists ASTEP 2025-06-13 R/B Full time-series
+ entries but no files under that tag: a hole if still absent.) LCO/Hwd/PEST/Brierfield photometry are partials (ingress or egress only)
+ and are not downloaded.
+WHICH COUNT FOR DURATION: "full" = after the fit, data cover both contact points (T1 and T4 of the fitted model) with >= 30 min of
+ out-of-transit baseline on each side and no gap > 30 min inside [T1-30 min, T4+30 min]. ExoFOP's "Full" label alone is not enough.
+ Partial transits: fitted only for mid-time / note; never used for T14.
+MODEL (same transit shape as the lane): dtchain.Template / deficit / t14 (read-only import), quadratic limb darkening u1 0.205,
+ u2 0.266 (the lane's TESS template; band difference handled as a sensitivity run with u1,u2 +-0.1), k = 0.08494 and a/R* = 15.927 fixed
+ (lane template), P fixed 19.47238 d. Free per epoch: mid-time tc, impact parameter b (=> T14 via t14()), depth scale A (as lane "freeA").
+ Exposure integration from the median cadence. Detrending fixed in advance: baseline = polynomial in time, degree 2, fitted
+ simultaneously with the transit (primary). Sensitivity: degree 1 and degree 3, and an airmass term if an airmass column exists; reported,
+ not used for the verdict. Fluxes: the file's detrended/relative target flux column as given (rel_flux_T1 or equivalent); 5-sigma clip of
+ residuals once. Errors: chi2 profile in T14 (via b grid) with chi2 rescaled to reduced chi2 = 1, then inflated by the time-averaging
+ beta factor (bins 10-60 min); pulsations (~1-4 ppt, ~0.8 d) are the main red noise and this is meant to absorb them.
+COMPARISON: TESS line = weighted linear fit of the lane's sec.freeA per-sector T14 vs year (all 36 sectors; +8.72 min/yr), with its
+ error band; also the TESS 120-s-only line. For each full ground epoch: delta = T14_ground - T14_line(epoch), z = delta / sqrt(err_g^2 +
+ err_line^2). Joint: chi2 of the full ground epochs vs (a) the TESS line, (b) a constant at the TESS weighted mean T14 of all sectors.
+VERDICT RULE:
+ supports       : ground epochs agree with the TESS line (chi2 p > 0.05) AND the line beats the constant by dchi2 >= 4.
+ argues against : ground epochs disagree with the TESS line (p < 0.01), or show a slope of opposite sign at >= 2 sigma.
+ not decisive   : anything else (e.g. both models acceptable, or < 2 usable full epochs).
+ Note: the ground epochs (2021.6-2022.6) lie inside the TESS span; agreement checks the TESS T14 scale and level independently of TESS
+ systematics, a lever arm of ~1 yr predicts only ~9 min of change. Band-dependent T14 (limb darkening) is a known small bias.

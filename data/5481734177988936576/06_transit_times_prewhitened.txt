@@ -1,0 +1,97 @@
+s1_times VER=P: 43 sectors, 45 full-coverage windows (half-window 0.379 d); P 19.4723789 T0 2068.26474; k 0.08494 a/R* 15.927 u 0.205,0.266
+  B sector   1 2018.573 exp 1800 ntr 1 b 0.7440 +- 0.0154 A 1.251 chi2nu 0.35 beta 1.05 T14 443.2
+  B sector   3 2018.733 exp 1800 ntr 1 b 0.7753 +- 0.0200 A 0.912 chi2nu 0.62 beta 1.23 T14 426.0
+  B sector   4 2018.840 exp 1800 ntr 1 b 0.7628 +- 0.0288 A 1.204 chi2nu 0.44 beta 1.00 T14 433.0
+  B sector   5 2018.893 exp 1800 ntr 1 b 0.7357 +- 0.0379 A 0.979 chi2nu 0.60 beta 1.00 T14 447.5
+  B sector   6 2019.000 exp 1800 ntr 1 b 0.6973 +- 0.0136 A 0.897 chi2nu 0.60 beta 1.00 T14 466.5
+  B sector   8 2019.106 exp 1800 ntr 1 b 0.7303 +- 0.0223 A 0.759 chi2nu 0.66 beta 1.24 T14 450.3
+  B sector   9 2019.213 exp 1800 ntr 1 b 0.7217 +- 0.0131 A 1.116 chi2nu 0.55 beta 1.00 T14 454.6
+  B sector  10 2019.266 exp 1800 ntr 1 b 0.7386 +- 0.0194 A 1.337 chi2nu 0.85 beta 1.17 T14 446.0
+  B sector  11 2019.373 exp 1800 ntr 1 b 0.6932 +- 0.0201 A 1.229 chi2nu 0.81 beta 1.10 T14 468.4
+  B sector  13 2019.506 exp 1800 ntr 2 b 0.5514 +- 0.0478 A 0.951 chi2nu 0.81 beta 1.06 T14 524.2
+  B sector  28 2020.599 exp 120 ntr 1 b 0.7152 +- 0.0126 A 0.692 chi2nu 1.01 beta 1.50 T14 457.8
+  B sector  29 2020.706 exp 120 ntr 1 b 0.7190 +- 0.0060 A 1.065 chi2nu 0.93 beta 1.00 T14 456.0
+  B sector  31 2020.839 exp 120 ntr 2 b 0.6985 +- 0.0088 A 0.954 chi2nu 0.95 beta 1.72 T14 465.9
+  B sector  32 2020.919 exp 120 ntr 1 b 0.6964 +- 0.0086 A 0.882 chi2nu 1.02 beta 1.20 T14 466.9
+  B sector  33 2020.999 exp 120 ntr 2 b 0.6902 +- 0.0056 A 0.979 chi2nu 0.90 beta 1.23 T14 469.8
+  B sector  34 2021.079 exp 120 ntr 1 b 0.6890 +- 0.0168 A 1.023 chi2nu 1.04 beta 1.87 T14 470.3
+  B sector  35 2021.132 exp 120 ntr 1 b 0.6904 +- 0.0057 A 1.174 chi2nu 0.90 beta 1.00 T14 469.7
+  B sector  36 2021.239 exp 120 ntr 1 b 0.7202 +- 0.0069 A 0.889 chi2nu 0.89 beta 1.00 T14 455.4
+  B sector  38 2021.345 exp 120 ntr 1 b 0.7074 +- 0.0067 A 1.169 chi2nu 0.90 beta 1.11 T14 461.7
+  B sector  39 2021.452 exp 120 ntr 1 b 0.6586 +- 0.0085 A 0.986 chi2nu 0.93 beta 1.17 T14 483.8
+  B sector  61 2023.105 exp 120 ntr 1 b 0.6561 +- 0.0144 A 0.995 chi2nu 1.07 beta 1.99 T14 484.9
+  B sector  62 2023.158 exp 120 ntr 1 b 0.6552 +- 0.0120 A 1.417 chi2nu 1.04 beta 1.99 T14 485.3
+  B sector  63 2023.211 exp 120 ntr 1 b 0.6127 +- 0.0079 A 1.042 chi2nu 0.93 beta 1.04 T14 502.4
+  B sector  64 2023.291 exp 120 ntr 2 b 0.6359 +- 0.0099 A 1.018 chi2nu 1.13 beta 1.81 T14 493.3
+  B sector  66 2023.451 exp 120 ntr 2 b 0.6322 +- 0.0074 A 0.918 chi2nu 0.94 beta 1.35 T14 494.8
+  B sector  68 2023.611 exp 120 ntr 2 b 0.6345 +- 0.0060 A 0.982 chi2nu 1.00 beta 1.20 T14 493.8
+  B sector  69 2023.691 exp 200 ntr 1 b 0.6426 +- 0.0069 A 1.254 chi2nu 1.05 beta 1.07 T14 490.5
+  B sector  87 2025.024 exp 120 ntr 1 b 0.5999 +- 0.0089 A 1.029 chi2nu 0.85 beta 1.11 T14 507.2
+  B sector  89 2025.157 exp 120 ntr 2 b 0.5998 +- 0.0088 A 0.996 chi2nu 1.06 beta 1.63 T14 507.3
+  B sector  90 2025.237 exp 120 ntr 1 b 0.6036 +- 0.0087 A 1.150 chi2nu 0.87 beta 1.15 T14 505.9
+  B sector  93 2025.450 exp 120 ntr 1 b 0.6251 +- 0.0081 A 1.042 chi2nu 1.07 beta 1.13 T14 497.6
+  B sector  94 2025.530 exp 120 ntr 2 b 0.6094 +- 0.0061 A 1.089 chi2nu 1.06 beta 1.28 T14 503.7
+  B sector  95 2025.610 exp 120 ntr 1 b 0.6197 +- 0.0065 A 1.139 chi2nu 0.86 beta 1.00 T14 499.7
+  B sector  96 2025.664 exp 120 ntr 1 b 0.5983 +- 0.0141 A 0.925 chi2nu 0.94 beta 1.59 T14 507.8
+  B sector  97 2025.744 exp 120 ntr 2 b 0.6089 +- 0.0092 A 1.021 chi2nu 0.91 beta 1.65 T14 503.9
+  B sector  98 2025.930 exp 120 ntr 1 b 0.6159 +- 0.0082 A 1.023 chi2nu 0.92 beta 1.08 T14 501.2
+b line (all sectors, n=36): b = 0.6754 + (-0.01958 +- 0.00139)*(yr-2022); chi2 131.7/34 (errors scaled by sqrt(chi2nu) if > 1)
+b line (120/200-s only, n=26): b = 0.6767 + (-0.02018 +- 0.00164)*(yr-2022); chi2 103.0/24
+  T S  1 E -38 tc 1328.31688 O-C(lane)   +3.66 min  err  4.76 (form 4.54 beta 1.05 pb 2.27) chi2nu 0.33
+  T S  3 E -35 tc 1386.74417 O-C(lane)  +18.28 min  err  5.76 (form 4.74 beta 1.21 pb 4.57) chi2nu 0.72
+  T S  4 E -33 tc 1425.68636 O-C(lane)  +14.59 min  err  7.02 (form 7.02 beta 1.00 pb 4.28) chi2nu 0.39
+  T S  5 E -32 tc 1445.16467 O-C(lane)  +23.12 min  err  8.68 (form 7.20 beta 1.00 pb 8.68) chi2nu 0.58
+  T S  6 E -30 tc 1484.09652 O-C(lane)   +4.53 min  err  3.67 (form 3.67 beta 1.00 pb 2.67) chi2nu 0.59
+  T S  8 E -28 tc 1523.03534 O-C(lane)   -4.01 min  err  6.34 (form 5.12 beta 1.24 pb 5.40) chi2nu 0.61
+  T S  9 E -26 tc 1561.99630 O-C(lane)  +19.31 min  err  3.39 (form 3.39 beta 1.00 pb 2.63) chi2nu 0.53
+  T S 10 E -25 tc 1581.47936 O-C(lane)  +34.69 min  err  5.49 (form 4.50 beta 1.18 pb 5.49) chi2nu 0.81
+  T S 11 E -23 tc 1620.41579 O-C(lane)  +22.71 min  err  4.66 (form 4.02 beta 1.16 pb 3.96) chi2nu 0.76
+  T S 13 E -21 tc 1659.34076 O-C(lane)   -5.79 min  err 29.37 (form 25.17 beta 1.11 pb 29.37) chi2nu 1.14
+  T S 13 E -20 tc 1678.81749 O-C(lane)   +0.47 min  err 22.15 (form 22.15 beta 1.00 pb 19.12) chi2nu 0.54
+  T S 28 E   0 tc 2068.25035 O-C(lane)  -20.72 min  err  5.31 (form 2.40 beta 1.51 pb 5.31) chi2nu 1.01
+  T S 29 E   2 tc 2107.19434 O-C(lane)  -21.83 min  err  1.56 (form 1.52 beta 1.00 pb 1.56) chi2nu 0.94
+  T S 31 E   4 tc 2146.14165 O-C(lane)  -18.15 min  err  4.77 (form 1.69 beta 1.79 pb 4.77) chi2nu 1.06
+  T S 31 E   5 tc 2165.62514 O-C(lane)   -2.14 min  err  5.57 (form 2.02 beta 1.64 pb 5.57) chi2nu 0.83
+  T S 32 E   6 tc 2185.09677 O-C(lane)   -3.22 min  err  2.77 (form 1.80 beta 1.20 pb 2.77) chi2nu 1.02
+  T S 33 E   7 tc 2204.57612 O-C(lane)   +6.80 min  err  2.22 (form 1.61 beta 1.19 pb 2.22) chi2nu 0.85
+  T S 33 E   8 tc 2224.05293 O-C(lane)  +13.19 min  err  2.74 (form 1.59 beta 1.27 pb 2.74) chi2nu 0.96
+  T S 34 E   9 tc 2243.51228 O-C(lane)   -5.57 min  err  5.27 (form 2.03 beta 1.88 pb 5.27) chi2nu 1.04
+  T S 35 E  10 tc 2262.99140 O-C(lane)   +4.14 min  err  1.44 (form 1.44 beta 1.00 pb 1.30) chi2nu 0.90
+  T S 36 E  12 tc 2301.92581 O-C(lane)  -10.76 min  err  2.17 (form 1.86 beta 1.16 pb 1.98) chi2nu 0.92
+  T S 38 E  14 tc 2340.86964 O-C(lane)  -12.10 min  err  1.97 (form 1.51 beta 1.19 pb 1.97) chi2nu 0.92
+  T S 39 E  16 tc 2379.82759 O-C(lane)   +6.90 min  err  3.26 (form 1.73 beta 1.30 pb 3.26) chi2nu 0.95
+  T S 61 E  47 tc 2983.45212 O-C(lane)  -20.77 min  err  4.56 (form 1.58 beta 1.99 pb 4.56) chi2nu 1.07
+  T S 62 E  48 tc 3002.93241 O-C(lane)   -9.39 min  err  3.24 (form 1.48 beta 2.00 pb 3.24) chi2nu 1.04
+  T S 63 E  49 tc 3022.40942 O-C(lane)   -2.72 min  err  2.75 (form 1.57 beta 1.45 pb 2.75) chi2nu 0.98
+  T S 64 E  50 tc 3041.89707 O-C(lane)  +19.28 min  err  5.71 (form 1.70 beta 2.01 pb 5.71) chi2nu 1.14
+  T S 64 E  51 tc 3061.35787 O-C(lane)   +2.60 min  err  4.27 (form 1.65 beta 1.65 pb 4.27) chi2nu 1.13
+  T S 66 E  53 tc 3100.30659 O-C(lane)   +8.30 min  err  2.30 (form 1.57 beta 1.17 pb 2.30) chi2nu 0.89
+  T S 66 E  54 tc 3119.77666 O-C(lane)   +4.98 min  err  4.03 (form 1.66 beta 1.57 pb 4.03) chi2nu 1.00
+  T S 68 E  56 tc 3158.71423 O-C(lane)   -5.37 min  err  2.63 (form 1.68 beta 1.12 pb 2.63) chi2nu 1.07
+  T S 68 E  57 tc 3178.18524 O-C(lane)   -7.35 min  err  2.67 (form 1.65 beta 1.31 pb 2.67) chi2nu 0.93
+  T S 69 E  58 tc 3197.65885 O-C(lane)   -5.57 min  err  1.37 (form 1.27 beta 1.08 pb 1.35) chi2nu 1.04
+  T S 87 E  83 tc 3684.47728 O-C(lane)   +7.32 min  err  2.04 (form 1.55 beta 1.16 pb 2.04) chi2nu 0.85
+  T S 89 E  85 tc 3723.41611 O-C(lane)   -1.20 min  err  5.23 (form 1.67 beta 1.84 pb 5.23) chi2nu 1.01
+  T S 89 E  86 tc 3742.89488 O-C(lane)   +7.99 min  err  3.41 (form 1.38 beta 1.46 pb 3.41) chi2nu 1.12
+  T S 90 E  87 tc 3762.36126 O-C(lane)   -0.65 min  err  1.74 (form 1.52 beta 1.15 pb 1.58) chi2nu 0.87
+  T S 93 E  91 tc 3840.24139 O-C(lane)  -14.16 min  err  2.34 (form 1.48 beta 1.17 pb 2.34) chi2nu 1.08
+  T S 94 E  92 tc 3859.71058 O-C(lane)  -18.74 min  err  2.55 (form 1.39 beta 1.19 pb 2.55) chi2nu 0.96
+  T S 94 E  93 tc 3879.18228 O-C(lane)  -19.72 min  err  2.40 (form 1.39 beta 1.38 pb 2.40) chi2nu 1.15
+  T S 95 E  94 tc 3898.65400 O-C(lane)  -20.68 min  err  1.38 (form 1.38 beta 1.00 pb 1.14) chi2nu 0.86
+  T S 96 E  95 tc 3918.11603 O-C(lane)  -35.58 min  err  4.24 (form 1.70 beta 1.60 pb 4.24) chi2nu 0.93
+  T S 97 E  96 tc 3937.59348 O-C(lane)  -28.28 min  err  2.87 (form 1.74 beta 1.50 pb 2.87) chi2nu 0.93
+  T S 97 E  97 tc 3957.05895 O-C(lane)  -38.22 min  err  4.15 (form 1.49 beta 1.80 pb 4.15) chi2nu 0.89
+  T S 98 E 100 tc 4015.48306 O-C(lane)  -28.18 min  err  2.25 (form 1.56 beta 1.17 pb 2.25) chi2nu 0.93
+  G 2021-08-11 ASTEP 0.4m   Rc full    E  19 tc(A=1) 2438.25281 O-C(lane)   +18.5 +-   5.3 min chi2nu 2.57 beta 1.61 T1in True T4in True | Afree:   +18.1 +-   5.1 A 1.10 | USE True
+  G 2022-07-08 ASTEP+ 0.4m  R  full    E  36 tc(A=1) 2769.23877 O-C(lane)   -45.5 +-  12.7 min chi2nu 10.20 beta 2.41 T1in True T4in True | Afree:   -38.6 +-   5.7 A 1.70 | USE True
+  G 2022-08-16 ASTEP+ 0.4m  R  full    E  38 tc(A=1) 2808.20455 O-C(lane)   -15.2 +-   3.0 min chi2nu 2.86 beta 2.02 T1in True T4in True | Afree:   -15.4 +-   3.0 A 1.03 | USE True
+  G 2021-05-06 ASTEP 0.4m   Rc partial E  14 tc(A=1) 2340.86705 O-C(lane)   -15.8 +-   2.8 min chi2nu 1.23 beta 1.00 T1in False T4in True | Afree:   -16.0 +-   2.7 A 1.04 | USE True
+  G 2023-04-26 ASTEP+ 0.4m  R  partial E  51 tc(A=1) 3061.36000 O-C(lane)    +5.7 +-   9.2 min chi2nu 14.69 beta 2.26 T1in True T4in False | Afree:    +6.3 +-   7.5 A 1.22 | USE True
+  G 2023-04-26 ASTEP+ 0.4m  B  partial E  51 tc(A=1) 3061.36006 O-C(lane)    +5.8 +-   8.3 min chi2nu 67.17 beta 2.93 T1in True T4in False | Afree:    +7.0 +-   6.3 A 1.56 | USE True
+  G 2023-06-24 ASTEP+ 0.4m  R  partial E  54 tc(A=1) 3119.77998 O-C(lane)    +9.8 +-   3.9 min chi2nu 4.56 beta 1.19 T1in False T4in True | Afree:   +10.7 +-   3.8 A 1.13 | USE True
+  G 2023-06-24 ASTEP+ 0.4m  B  partial E  54 tc(A=1) 3119.77571 O-C(lane)    +3.6 +-   4.8 min chi2nu 66.68 beta 1.00 T1in False T4in True | Afree:    +2.9 +-   4.9 A 0.89 | USE True
+  G 2022-02-02 MoanaES 0.6m r  partial E  28 tc(A=1) 2613.48221 O-C(lane)   -13.2 +-   7.2 min chi2nu 3.88 beta 1.00 T1in False T4in True | Afree:   -12.8 +-   6.0 A 1.19 | USE True
+  G 2022-03-13 MoanaES 0.6m r  partial E  30 tc(A=1) 2652.42685 O-C(lane)   -13.3 +-   7.9 min chi2nu 1.52 beta 1.00 T1in False T4in True | Afree:   -73.5 +-   6.5 A -1.39 | USE True
+  G 2022-04-21 MoanaES 0.6m r  partial E  32 tc(A=1) 2691.43523 O-C(lane)   +78.3 +-  15.3 min chi2nu 3.42 beta 1.00 T1in False T4in True | Afree:  +138.1 +-  10.3 A -5.74 | USE True
+  G 2022-11-21 MoanaES 0.6m i  partial E  43 tc(A=1) 2905.55077 O-C(lane)   -37.8 +-  11.5 min chi2nu 18.63 beta 1.58 T1in False T4in True | Afree:   +62.3 +-   6.1 A -1.40 | USE True
+  G 2022-12-30 MoanaES 0.6m r  partial E  45 tc(A=1) 2944.51840 O-C(lane)    -4.9 +-   6.0 min chi2nu 8.22 beta 1.00 T1in False T4in True | Afree:    -4.9 +-   5.9 A 1.05 | USE True
