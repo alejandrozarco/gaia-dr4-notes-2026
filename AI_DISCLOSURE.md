@@ -119,6 +119,14 @@ second round was dropped before anything was public. Note 6: DPAC's mass warning
 stated; the flag's definition is from the DR4 documentation. This was prompted by a later Zenodo preprint (2026-12-08) that
 reads the same flag. Corrections during the work: the round-2 depth scale, as above (never public).
 
+**Update after release (note 1, 2026-12-09).** A Claude model measured the public images of the field that it could reach
+(DSS, 2MASS, SDSS, Pan-STARRS1, UHS, unWISE, ZTF) after subtracting Alcor's light, with the method and the pass/fail rules
+written down before the measurements; it fitted the proper motion without Gaia positions of the source, compared the colours
+with field L dwarfs and tested for variability (scripts in `scripts/1565090038328509696/images/`). Its first astrometric
+solutions ignored the image distortion and were corrected after the first offsets had been seen; all reported numbers use the
+corrected code. A refreshed search for records of the source found J. Gagne's Zenodo list of ultracool-dwarf candidates, made
+public a few hours before note 1; it is now credited in the note.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
