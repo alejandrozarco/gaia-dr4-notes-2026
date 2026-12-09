@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.8"
+version: "v0.3.9"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
@@ -39,7 +39,11 @@ abstract: >-
   masses, consistent with a white dwarf; the orbit, the mass and the white-dwarf-candidate flag are DPAC's. Note 10: Gaia
   DR4 5870509841674585472 (TIC 208094101), a G dwarf in a 136.6-d astrometric orbit with a possible dark companion of about
   1.2-1.4 solar masses; the orbits and DPAC's mass of 1.40 solar masses are DPAC's, and a public GitHub repository
-  (danielJAmoils/gaia-dark-companions) had listed the star as a candidate before the note. Not peer reviewed; nothing here is
+  (danielJAmoils/gaia-dark-companions) had listed the star as a candidate before the note. Note 11: Gaia DR4
+  5481734177988936576 (TOI-4505, TIC 150299840), whose transiting planet candidate TOI-4505.01 shows a transit duration that
+  lengthens by about 8 minutes per year in TESS data from 2018 to 2025; DPAC's tables give a 636-d orbit with a companion of
+  about 0.23 solar masses, and the note tests whether that companion can cause both the duration change and the
+  transit-timing variations (compatible, not decisive). Not peer reviewed; nothing here is
   confirmed and no priority is claimed.
 keywords:
   - Gaia DR4
@@ -69,4 +73,8 @@ keywords:
   - white dwarf companions
   - Gaia DR4 5870509841674585472
   - TIC 208094101
+  - Gaia DR4 5481734177988936576
+  - TOI-4505
+  - TIC 150299840
+  - transit duration variations
 license: CC-BY-4.0

@@ -127,13 +127,28 @@ solutions ignored the image distortion and were corrected after the first offset
 corrected code. A refreshed search for records of the source found J. Gagne's Zenodo list of ultracool-dwarf candidates, made
 public a few hours before note 1; it is now credited in the note.
 
+**Note 11 (Gaia DR4 5481734177988936576 = TOI-4505, added 2026-12-09).** TOI-4505.01 was flagged on 2026-12-07 by runs of
+a Claude model that searched TESS objects of interest for slow changes of transit duration, with the selection rule and its
+threshold written down before the search and calibrated on null copies of the same light curves. Further runs on 2026-12-08
+removed the star's pulsations, fitted the ASTEP transits on ExoFOP, measured per-transit times and compared them with a
+three-body integration using DPAC's orbit; the timing and three-body tests and two later additions were written down with
+their times before their results (data files 13, 13a, 13b; the first addition was written after a preview of 13 of the 100
+orbit draws, which the file says). The search for earlier records ran on 2026-12-08 and 2026-12-09. Before release the
+scripts were run again from a fresh folder (`scripts/5481734177988936576/README.md`). Corrections during the work: the first
+ground-based fit used too coarse a grid of b and read the 2023 ASTEP times with the wrong date offset; one partial 2023
+transit that the pre-set rule labelled full was excluded by hand, citing the ExoFOP coverage label (data file 05 includes it in its comparison, the note does not); the first
+timing script failed on the ground-based fits and was re-run in full; a printout gave two sinusoid amplitudes in days
+(units only). The pre-set rule for the ground-based durations did not foresee that both the TESS trend and a constant duration
+could fail through per-transit scatter; taken literally it gives "argues against" the trend, and the run's report (not
+included here) keeps that and the reading "not decisive"; the note states both.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made. For notes 2-10 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+tests were made. For notes 2-11 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
 here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
 in this repository; for note 3 the sampler reported poor mixing.
 
