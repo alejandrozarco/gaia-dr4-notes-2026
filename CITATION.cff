@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.9"
+version: "v0.3.10"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
   - family-names: Zarco
     given-names: A.
-date-released: "2026-12-09"
+date-released: "2026-12-12"
 repository-code: "https://github.com/alejandrozarco/gaia-dr4-notes-2026"
 abstract: >-
   Notes on objects in the public Gaia DR4 tables that may be worth following up, with the catalogue rows used, derived
@@ -43,8 +43,11 @@ abstract: >-
   5481734177988936576 (TOI-4505, TIC 150299840), whose transiting planet candidate TOI-4505.01 shows a transit duration that
   lengthens by about 8 minutes per year in TESS data from 2018 to 2025; DPAC's tables give a 636-d orbit with a companion of
   about 0.23 solar masses, and the note tests whether that companion can cause both the duration change and the
-  transit-timing variations (compatible, not decisive). Not peer reviewed; nothing here is
-  confirmed and no priority is claimed.
+  transit-timing variations (compatible, not decisive). Note 12: Gaia DR4 5700697039585140608 (TIC 11303269), a K dwarf in
+  a 1412-d astrometric orbit with a possible dark companion of about 1.3-1.7 solar masses; the orbit and DPAC's mass of
+  1.49 solar masses are DPAC's, the GAMS triage catalogue (Shahaf et al. 2026) places the orbit in its class III, and
+  public tables on Zenodo and GitHub had listed the star before the note; no radial velocity is known. Not peer reviewed;
+  nothing here is confirmed and no priority is claimed.
 keywords:
   - Gaia DR4
   - brown dwarfs
@@ -77,4 +80,6 @@ keywords:
   - TOI-4505
   - TIC 150299840
   - transit duration variations
+  - Gaia DR4 5700697039585140608
+  - TIC 11303269
 license: CC-BY-4.0

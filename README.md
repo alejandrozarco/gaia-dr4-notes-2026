@@ -1,6 +1,6 @@
 # Gaia DR4 notes, 2026
 
-Status: comparisons of public catalogue and survey data, not peer reviewed. Date of this record: 2026-12-09 (UTC). Author: A. Zarco.
+Status: comparisons of public catalogue and survey data, not peer reviewed. Date of this record: 2026-12-12 (UTC). Author: A. Zarco.
 
 > [!IMPORTANT]
 > **Produced by AI models** under the direction of the repository owner; not peer reviewed, and not checked by a

@@ -142,13 +142,25 @@ timing script failed on the ground-based fits and was re-run in full; a printout
 could fail through per-transit scatter; taken literally it gives "argues against" the trend, and the run's report (not
 included here) keeps that and the reading "not decisive"; the note states both.
 
+**Note 12 (Gaia DR4 5700697039585140608 = TIC 11303269, added 2026-12-12).** The star was picked on 2026-12-11 by runs of a
+Claude model that collected DR4 stars listed by others as rows of public tables without a claim, ranked them and tested the
+best-ranked ones; the selection was made after seeing the data. Further runs on 2026-12-11 and 2026-12-12 refitted the epoch
+astrometry, ran the same refit on three control stars and a permutation test, and made the mass, photometry, kinematics and
+ephemeris calculations; each test's pass conditions were written down with their times before the test (data file 10 for the
+refit). The search for earlier records ran on 2026-12-11 and 2026-12-12. Corrections during the work: the first inclination
+formula in the refit had two terms swapped and was fixed before the refit was run; the pre-stated check against DPAC's mass
+assumed no parallax bias, which was wrong (DPAC's value is reproduced only with the bias subtracted); a first reading of "no
+GALEX coverage" came from incomplete tables and was corrected; the first search for earlier records did not query the GAMS
+catalogue, which lists the star, and the note credits it. The refit's pass conditions were set before the controls were run;
+the controls showed that passing them does not test whether the orbit is real, and the note says so.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made. For notes 2-11 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+tests were made. For notes 2-12 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
 here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
 in this repository; for note 3 the sampler reported poor mixing.
 
