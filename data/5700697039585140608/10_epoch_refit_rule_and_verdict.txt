@@ -1,0 +1,31 @@
+RULE -- independent orbit refit of Gaia DR4 5700697039585140608 (star B) from its DR4 EPOCH_ASTROMETRY.
+Written after the download (file read only to list its columns and row count: 109 transits) and before any fit.
+Seen before writing: the DR4 nss_two_body_orbit row (P 1411.6+-12.9 d, e 0.450+-0.045, a0 2.147+-0.085 mas, i 118.1,
+omega 118.4, Omega 14.66, gof 2.01, significance 25.3), the bare_deep report, skydex's G6/G8 description for another star.
+
+Model per CCD (as in alcor_mizar_bound/scripts/s6_fit_copy.py): w = sin(th)*(da + pmra*t + X(t)) + cos(th)*(dd + pmdec*t + Y(t))
+ + plx*f_al - cf_al*dnu, with (X, Y) the photocentre orbit in Thiele-Innes form (linear in A, B, F, G for fixed P, e, Tp).
+Weights 1/(sigma_al^2 + j^2), j = 0.097 mas (the DR4 astrometric_jitter). CCDs used_by_agis_al only; one 5-sigma clip pass on the 5p fit.
+Fits: 5p(+dnu); 7p acceleration; 9p jerk; Keplerian orbit by grid over P 100-8000 d (log), e 0-0.92, Tp phase, profiling the linear terms.
+Tests decided now:
+ T1 orbit vs polynomial: delta chi2 (9p - orbit) and BIC difference; orbit preferred if delta BIC > 10.
+ T2 agreement with DR4: refit P, e, a0 each within 3 sigma (sigma = quadrature of DR4 error and our grid/bootstrap spread).
+ T3 5-fold cross-validation by transit (held-out weighted RMS of AL residuals): orbit model must beat 9p by >= 1.5x.
+ T4 odd/even transit halves: P from each half within 3 sigma of each other and of DR4.
+Outcomes: all four pass -> "independent refit supports the DR4 orbit"; T1 or T3 fail -> "orbit not supported by the epoch data";
+ T2 or T4 fail with T1, T3 pass -> "orbit present but parameters uncertain" (then report the m2 range implied by the refit).
+Rule written: see the date -u line below. Never edited; addenda only, timestamped.
+Rule written 2026-12-11T14:15:40Z (date -u at save)
+
+----- verdict -----
+Star B 5700697039585140608 -- independent refit of the DR4 epoch astrometry (rule.txt, 14:15:40Z; fit run 14:16-14:23Z)
+Data: 102 transits, 899 CCD rows used (one 5-sigma clip), span 1838 d. Same data DR4 used: independent solver, not independent data.
+T1 orbit vs polynomial: chi2 5p 4332, 7p 2712, 9p 1691, orbit 918 (red. chi2 1.04); dBIC(9p - orbit) = 753 > 10 -> PASS
+T2 vs DR4: P 1399.6+-13.3 d (DR4 1411.6+-12.9, z -0.65); e 0.467+-0.051 (0.450, z +0.25); a0 2.121+-0.091 mas (2.147, z -0.21)
+   also i 117.2 (118.1), omega 120.9 (118.4), Omega 15.3 (14.7); plx 0.939 (0.926) -> PASS
+T3 5-fold CV by transit: held-out RMS 5p 1.176, 9p 0.843, orbit 0.512 mas; ratio 9p/orbit 1.65 >= 1.5 -> PASS (margin modest)
+T4 odd/even halves: P 1399.6 / 1385.8 d, e 0.45 / 0.58, a0 2.07 / 2.39 mas; P agree with each other and DR4 -> PASS
+Side check: DR4 t_periastron is counted from 2017.5 (chi2 920 at the DR4 elements vs 1351 if counted from 2016.0).
+Outcome by the rule: independent refit supports the DR4 orbit. Refit elements match DR4, so the DR4 mass estimate (m2 1.48, pessimistic 1.21 Msun) stands.
+Still open: no RVs; the companion's nature (cool massive WD, NS) is not decided by astrometry; gate BLOCKED (VizieR while CDS down; derek/diplo).
+Written 2026-12-11T14:24:19Z

@@ -1,0 +1,10 @@
+TIC 11303269 sep 0.13" Tmag 16.02 GAIA 5700697039585140608 contratio nan
+TESScut sectors with FFI coverage: {"detail":"Not Found"}
+MAST CAOM products with target_name 11303269: 0 
+MAST CAOM TESS/HLSP products within 3": 15 HLSP/ELEANOR/postcard-s0007-2-3-cal-0608-1942; HLSP/ELEANOR/postcard-s0007-2-3-cal-0608-1996; HLSP/ELEANOR/postcard-s0008-2-4-cal-1882-1996; HLSP/TICA/TICA FFI; TESS/SPOC/TESS FFI
+ASAS-SN variable stars (Jayasinghe+) II/366 cone 30": 0 rows
+ATLAS variables (Heinze+2018) J/AJ/156/241 cone 30": 0 rows
+Gaia DR3 vari_summary (VizieR) I/358/vclassre cone 5": 0 rows
+MAST GALEX catalog (GR6/7) cone 10": 0 rows
+MAST GALEX catalog (GR6/7) cone 600": 572 rows; nearest 23.3" NUV 19.6337776 FUV --
+ASAS-SN Sky Patrol light curve: not retrieved (web application; a light curve is a file product; G 16.7 is near the ASAS-SN g limit). ATLAS forced photometry: needs an account -> not used.

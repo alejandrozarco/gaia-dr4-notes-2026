@@ -1,0 +1,35 @@
+survey,service,url,query,n_rows,note
+LAMOST DR10 v2.0 LRS,LAMOST VO cone search,https://www.lamost.org/dr10/v2.0/voservice/conesearch,"cone 10""",0,"http 200; <?xml version=""1.0"" encoding=""UTF-8""?> <VOTABLE xmlns=""http://www.ivoa.net/xml/VOTable/v1.3"" xmlns:xsi=""http://www.w3.or"
+LAMOST DR10 v2.0 MRS,LAMOST VO cone search,https://www.lamost.org/dr10/v2.0/medcas/voservice/conesearch,"cone 10""",,"http 200; {""description"":""The requested URL was not found on the server. If you entered the URL manually please check your spellin"
+LAMOST DR11 v1.0 LRS,LAMOST VO cone search,https://www.lamost.org/dr11/v1.0/voservice/conesearch,"cone 10""",0,"http 200; <?xml version=""1.0"" encoding=""UTF-8""?> <VOTABLE xmlns=""http://www.ivoa.net/xml/VOTable/v1.3"" xmlns:xsi=""http://www.w3.or"
+LAMOST DR11 v1.0 MRS,LAMOST VO cone search,https://www.lamost.org/dr11/v1.0/medcas/voservice/conesearch,"cone 10""",,"http 200; {""description"":""The requested URL was not found on the server. If you entered the URL manually please check your spellin"
+"SDSS DR19 specObj (BOSS/SDSS optical) 10""",SkyServer SqlSearch,https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch,"SELECT s.specObjID, s.ra, s.dec, s.z, s.class, s.survey FROM dbo.fGetNearbySpecObjEq(122.849042, -21.756971, 0.1667) n J",0,"http 200; #Table1 specObjID,ra,dec,z,class,survey "
+"SDSS DR19 apogeeStar 10""",SkyServer SqlSearch,https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch,"SELECT apstar_id, ra, dec, vhelio_avg, nvisits FROM apogeeStar WHERE ra BETWEEN 122.846042 AND 122.852042 AND dec BETWEE",0,"http 200; #Table1 apstar_id,ra,dec,vhelio_avg,nvisits "
+"SDSS DR19 mos_target / MWM targets 10""",SkyServer SqlSearch,https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch,SELECT TOP 10 * FROM mos_target WHERE ra BETWEEN 122.846042 AND 122.852042 AND dec BETWEEN -21.759971 AND -21.753971,0,"http 200; #Table1 target_pk,ra,dec,pmra,pmdec,epoch,parallax,catalogid,htmid,cx,cy,cz "
+RAVE DR6,VizieR mirror,III/283,"cone 10""",0,
+6dF DR3,VizieR mirror,VII/259,"cone 10""",0,
+APOGEE DR17,VizieR mirror,III/286,"cone 10""",0,
+GALAH DR3,VizieR mirror,J/MNRAS/506/150,"cone 10""",0,
+"GALAH DR4 (VizieR, if present)",VizieR mirror,J/MNRAS/539/*,"cone 10""",0,
+Gaia-ESO DR5,VizieR mirror,J/A+A/666/A121,"cone 10""",0,
+LAMOST LRS DR9 (VizieR),VizieR mirror,V/164,"cone 10""",0,
+LAMOST MRS DR11 (VizieR),VizieR mirror,V/162,"cone 10""",0,
+SB9,VizieR mirror,B/sb9,"cone 30""",0,
+RAVE coverage 30 arcmin,VizieR mirror,III/283,"cone 1800""",30,
+GALAH DR4,Data Central TAP,https://datacentral.org.au/vo/tap/sync,"SELECT sobject_id, ra, dec, rv_comp_1 FROM galah_dr4.allspec WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 122",,"http 400; <?xml version=""1.0"" encoding=""utf-8""?> <VOTABLE version=""1.3"" xmlns=""http://www.ivoa.net/xml/VOTable/v1.3"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.ivoa.net"
+ESO Phase 3 (all products),ESO TAP ObsCore,https://archive.eso.org/tap_obs/sync,"SELECT obs_collection, instrument_name, dataproduct_type, s_ra, s_dec, t_min, obs_id FROM ivoa.ObsCore WHERE 1=CONTAINS(",,"http 400; <?xml version=""1.0""?> <VOTABLE version=""1.3"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.ivoa.net/xml/VOTable/v1.3"" > <RESOURCE type='results'> <INFO name=""QUERY_STATUS"""
+ESO raw science frames,ESO TAP dbo.raw,https://archive.eso.org/tap_obs/sync,"SELECT dp_id, instrument, dp_cat, dp_tech, exp_start FROM dbo.raw WHERE ra BETWEEN 122.846042 AND 122.852042 AND dec BET",0,"http 200; dp_id,instrument,dp_cat,dp_tech,exp_start "
+MAST (all missions),MAST CAOM,mast.stsci.edu,"cone 10""",21,GALEX/image/AIS; HLSP/image/ELEANOR; HLSP/image/TICA; PS1/image/3PI; TESS/image/SPOC
+LAMOST dr10/v2.0 catalogue (LRS),LAMOST TAP,https://www.lamost.org/dr10/v2.0/voservice/tap/sync,"box 10"" star B",0,
+LAMOST dr10/v2.0 catalogue (LRS),LAMOST TAP,https://www.lamost.org/dr10/v2.0/voservice/tap/sync,"box 60"" control M67",19,
+LAMOST dr10/v2.0 med_catalogue (MRS),LAMOST TAP,https://www.lamost.org/dr10/v2.0/voservice/tap/sync,"box 10"" star B",0,
+LAMOST dr10/v2.0 med_catalogue (MRS),LAMOST TAP,https://www.lamost.org/dr10/v2.0/voservice/tap/sync,"box 60"" control M67",272,
+LAMOST dr11/v1.0 catalogue (LRS),LAMOST TAP,https://www.lamost.org/dr11/v1.0/voservice/tap/sync,"box 10"" star B",0,
+LAMOST dr11/v1.0 catalogue (LRS),LAMOST TAP,https://www.lamost.org/dr11/v1.0/voservice/tap/sync,"box 60"" control M67",22,
+LAMOST dr11/v1.0 med_catalogue (MRS),LAMOST TAP,https://www.lamost.org/dr11/v1.0/voservice/tap/sync,"box 10"" star B",0,
+LAMOST dr11/v1.0 med_catalogue (MRS),LAMOST TAP,https://www.lamost.org/dr11/v1.0/voservice/tap/sync,"box 60"" control M67",286,
+"ESO Phase 3 (ObsCore, product centre within 0.02 deg)",ESO TAP,https://archive.eso.org/tap_obs/sync,box 0.02 deg,0,
+GALAH DR4 mainstartable,Data Central TAP,https://datacentral.org.au/vo/tap/sync,"cone 10"" star B",,
+GALAH DR4 mainstartable,Data Central TAP,https://datacentral.org.au/vo/tap/sync,"cone 60"" control M67",,
+GALAH DR4 mainstartable,Data Central TAP,https://datacentral.org.au/vo/tap/sync,"cone 10"" star B",0,
+GALAH DR4 mainstartable,Data Central TAP,https://datacentral.org.au/vo/tap/sync,"cone 300"" control M67",50,

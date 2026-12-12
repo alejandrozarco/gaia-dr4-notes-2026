@@ -1,0 +1,30 @@
+group,label,service,table,radius_arcsec,n_rows,nearest
+X,ROSAT 2RXS,HEASARC,rass2rxs,60,0,
+X,ROSAT 2RXS within 1 deg (context),HEASARC,rass2rxs,3600,5,"nearest 2431.2"""
+X,ROSAT RASS FSC,HEASARC,rassfsc,60,0,
+X,ROSAT pointed obs within 1 deg,HEASARC,rosmaster,3600,1,"nearest 1307.1"""
+X,eRASS1 main,HEASARC,erass1main,30,0,
+X,eRASS1 main within 30 arcmin (coverage/limit),HEASARC,erass1main,1800,18,"nearest 314.4"""
+X,eRASS1 hard,HEASARC,erass1hard,60,0,
+X,eRASS master obs log within 2 deg,HEASARC,erassmastr,7200,1,"nearest 2788.9"""
+X,XMM serendipitous (4XMM/5XMM),HEASARC,xmmssc,30,0,
+X,XMM obs within 20 arcmin,HEASARC,xmmmaster,1200,0,
+X,XMM slew clean,HEASARC,xmmslewcln,60,0,
+X,Chandra CSC,HEASARC,csc,30,0,
+X,Chandra obs within 15 arcmin,HEASARC,chanmaster,900,0,
+X,Swift 2SXPS,HEASARC,swift2sxps,30,0,
+X,Swift obs within 12 arcmin,HEASARC,swiftmastr,720,0,
+G,Fermi 4FGL (fermilpsc) within 1 deg,HEASARC,fermilpsc,3600,0,
+P,ATNF pulsars within 5 arcmin,HEASARC,atnfpulsar,300,0,
+R,NVSS,HEASARC,nvss,30,0,
+R,NVSS within 10 arcmin (coverage),HEASARC,nvss,600,4,"nearest 303.2"""
+R,"SUMSS (coverage, dec < -30)",HEASARC,sumss,600,0,
+R,RACS-low DR1 (Hale+2021),VizieR,J/other/PASA/38.58/gausscut,30,0,
+R,RACS-low DR1 within 10 arcmin (coverage),VizieR,J/other/PASA/38.58/gausscut,600,6,"nearest 145.6"""
+R,VLASS epoch 1 QL (Gordon+2021),VizieR,J/ApJS/255/30/comp,30,0,
+R,VLASS epoch 1 within 10 arcmin (coverage),VizieR,J/ApJS/255/30/comp,600,5,"nearest 309.4"""
+R,TGSS ADR1,VizieR,J/A+A/598/A78/table3,60,0,
+U,GALEX GUVcat AIS,VizieR,II/335/galex_ais,10,0,
+U,GALEX GUVcat within 10 arcmin (coverage),VizieR,II/335/galex_ais,600,0,
+U,GALEX GR6/7 AIS (Bianchi+2017 MIS too),VizieR,II/312/ais,10,0,
+U,GALEX log (HEASARC galexlog) within 1 deg,HEASARC,galexlog,3600,0,

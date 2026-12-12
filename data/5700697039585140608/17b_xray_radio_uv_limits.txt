@@ -1,0 +1,12 @@
+eRASS1 main (HEASARC erass1main; German half, field covered): 0 within 30"; 18 sources within 30', nearest 314"; faintest 0.2-2.3 keV flux 3.77e-14 erg/s/cm2 -> L_X < ~4.6e+30 erg/s at 1012 pc (empirical); median exposure of those sources 98 s
+ROSAT 2RXS: 0 within 60"; 5 within 1 deg (nearest 40.5'), faintest 0.0224 ct/s, exposures 284-360 s (shallower than eRASS1; no flux limit derived)
+NVSS 1.4 GHz: 0 within 30"; 4 within 10' (faintest 3.5 mJy); 5 x 0.45 mJy rms = 2.25 mJy -> nu L_nu < 3.9e+27 erg/s
+VLASS epoch 1 QL 3 GHz: 0 within 30"; 5 components within 10' (faintest Fpeak 0.88 mJy/beam); 5 x median local e_Fpeak 0.160 = 0.80 mJy -> nu L_nu < 2.9e+27 erg/s (QL flux scale ~10-15 % low per Gordon+2021)
+RACS-low DR1 887.5 MHz: 0 within 30"; 6 within 10'; 5 x median local rms (['Noise']) 0.363 = 1.81 mJy -> nu L_nu < 2.0e+27 erg/s
+TGSS ADR1 150 MHz: 0 within 60"; 12 within 30' (coverage)
+SUMSS: no rows within 10' (SUMSS covers dec < -30 deg; star B dec -21.8: not covered)
+GALEX: VizieR GUVcat AIS (II/335) and GR5 AIS (II/312) return no source within 2 deg and HEASARC galexlog no observation within 3 deg, BUT MAST lists AIS NUV tile AIS_306_1_69 (89 s) over the position and the MAST GALEX catalogue has 572 sources within 10' (see the GALEX line below, deepB_galex.py); the VizieR/HEASARC GALEX tables are incomplete here
+XMM-Newton, Chandra, Swift: no catalogued source and no pointed observation within 20', 15', 12' respectively: no limit from these missions
+ROSAT pointed: one PSPC/HRI pointing 22' away (RP201117N00), not analysed
+Fermi 4FGL (HEASARC fermilpsc): no source within 1 deg. ATNF pulsar catalogue (HEASARC atnfpulsar): none within 5'
+GALEX (MAST GALEX GR6/7 catalogue; AIS tile AIS_306_1_69, NUV only, 89 s per MAST CAOM): no source within 10"; 572 sources within 10' (382 with NUV S/N >= 3; 0 with FUV); 95th percentile NUV of detected sources 20.94 mag (faintest 21.19) -> star B NUV > ~20.9 (AB), M_NUV > ~10.9 at 1012 pc before extinction (A_NUV ~ 0.6-0.8 mag for E(B-V) ~ 0.07-0.1; not subtracted). No FUV exposure.

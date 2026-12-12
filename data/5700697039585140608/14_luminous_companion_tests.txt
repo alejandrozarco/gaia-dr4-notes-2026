@@ -1,0 +1,24 @@
+=== run A_2MASS: mags [16.668, 17.223, 15.958, 15.05, 14.537, 14.439, 14.464, 14.532] sigma [0.05, 0.05, 0.05, 0.066, 0.089, 0.105, 0.057, 0.069]  plx_c 0.9880 DM 10.026 a0 2.121+-0.136 mas P 1399.6 d
+  host-only SED: chi2 5.1 at M1 0.77 delta +0.332 A_V 0.032 (GSP-Phot A_V 0.270)
+  D : chi2 5.1 (phot+prior 5.1, a0 term 0.0) at M1 0.77 Mc 1.526 beta_G 0.000 a0_pred 2.121 delta +0.332 A_V 0.032  dchi2 vs D 0.0; largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 3.089 mas
+  S1: chi2 117.4 (phot+prior 12.3, a0 term 105.2) at M1 0.82 m2 0.434 beta_G 0.068 a0_pred 0.724 delta +0.720 A_V 0.202  dchi2 vs D 112.3 EXCLUDED (>=25); largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 0.987 mas
+  S2: chi2 69.4 (phot+prior 15.1, a0 term 54.3) at M1 0.82 pair 0.376 + 0.376 beta_G 0.081 a0_pred 1.117 delta +0.803 A_V 0.117  dchi2 vs D 64.3 EXCLUDED (>=25); largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 1.169 mas
+  W : chi2 5.4 (phot+prior 5.3, a0 term 0.1) at M1 0.77 WD 1.38 + MS 0.080 beta_G 0.000 a0_pred 2.069 delta +0.336 A_V 0.026  dchi2 vs D 0.3 allowed (<9); largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 2.215 mas
+  W: allowed (dchi2<9) MS companion masses up to 0.481 Msun; WD masses in allowed set 0.92-1.38; beta_G in allowed set 0.0001-0.1197
+  D: host M1 range with dchi2<9: 0.74-0.91; companion mass range 1.054-2.124
+  W with WD < 1.0: allowed at host M1 0.76-0.82, MS up to 0.359
+  W with WD < 1.2: allowed at host M1 0.74-0.88, MS up to 0.447
+  W with host M1 >= 0.65: WD 0.92-1.38, MS up to 0.481
+  S2 equal pair 0.74+0.74: best chi2 107.6 at M1 1.08, beta_G 0.196, a0_pred 1.260 mas
+=== run B_VHS: mags [16.668, 17.223, 15.958, 15.076, 14.537, 14.458, 14.464, 14.532] sigma [0.05, 0.05, 0.05, 0.03, 0.089, 0.031, 0.057, 0.069]  plx_c 0.9880 DM 10.026 a0 2.121+-0.136 mas P 1399.6 d
+  host-only SED: chi2 5.3 at M1 0.76 delta +0.287 A_V 0.000 (GSP-Phot A_V 0.270)
+  D : chi2 5.3 (phot+prior 5.3, a0 term 0.0) at M1 0.76 Mc 1.518 beta_G 0.000 a0_pred 2.121 delta +0.287 A_V 0.000  dchi2 vs D 0.0; largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 3.089 mas
+  S1: chi2 117.8 (phot+prior 12.9, a0 term 104.9) at M1 0.82 m2 0.444 beta_G 0.074 a0_pred 0.726 delta +0.715 A_V 0.216  dchi2 vs D 112.5 EXCLUDED (>=25); largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 0.987 mas
+  S2: chi2 69.7 (phot+prior 15.4, a0 term 54.3) at M1 0.82 pair 0.376 + 0.376 beta_G 0.081 a0_pred 1.117 delta +0.787 A_V 0.138  dchi2 vs D 64.5 EXCLUDED (>=25); largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 1.169 mas
+  W : chi2 5.6 (phot+prior 5.5, a0 term 0.1) at M1 0.76 WD 1.38 + MS 0.080 beta_G 0.000 a0_pred 2.075 delta +0.289 A_V 0.000  dchi2 vs D 0.3 allowed (<9); largest a0 any configuration gives for M1 0.6-0.9 (geometry only) 2.215 mas
+  W: allowed (dchi2<9) MS companion masses up to 0.481 Msun; WD masses in allowed set 0.92-1.38; beta_G in allowed set 0.0001-0.1197
+  D: host M1 range with dchi2<9: 0.74-0.90; companion mass range 1.052-2.120
+  W with WD < 1.0: allowed at host M1 0.76-0.81, MS up to 0.346
+  W with WD < 1.2: allowed at host M1 0.74-0.88, MS up to 0.447
+  W with host M1 >= 0.65: WD 0.92-1.38, MS up to 0.481
+  S2 equal pair 0.74+0.74: best chi2 108.3 at M1 1.08, beta_G 0.196, a0_pred 1.260 mas
