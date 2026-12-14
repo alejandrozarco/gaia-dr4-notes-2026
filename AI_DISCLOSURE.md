@@ -125,7 +125,16 @@ written down before the measurements; it fitted the proper motion without Gaia p
 with field L dwarfs and tested for variability (scripts in `scripts/1565090038328509696/images/`). Its first astrometric
 solutions ignored the image distortion and were corrected after the first offsets had been seen; all reported numbers use the
 corrected code. A refreshed search for records of the source found J. Gagne's Zenodo list of ultracool-dwarf candidates, made
-public a few hours before note 1; it is now credited in the note.
+public about two hours before version 0.1 of note 1; it is now credited in the note.
+
+**Update after release (note 1, 2026-12-14).** The note, its data files and scripts were reviewed independently by an
+OpenAI model (GPT-6.3-Astra, run read-only through the Codex command-line tool). A Claude model then re-derived each point
+from the files of this repository before changing the note: Gaia transits near Alcor's diffraction spikes are missing for
+this source, so the parallax test was narrowed; the image-based proper motion is described as close to DR4 rather than
+agreeing with it, with separate fits for 2MASS H and Ks; speeds relative to Alcor are given at one distance; a sign error
+in the WISE zero point (`images/drv_wise.py`) was fixed (W1 and W2 change by 0.24 and 0.32 mag; the note does not use them);
+the evidence figure was redrawn after errors in two panels; and the time of J. Gagne's list relative to note 1 was
+corrected. Points that could not be re-derived from the repository were not added.
 
 **Note 11 (Gaia DR4 5481734177988936576 = TOI-4505, added 2026-12-09).** TOI-4505.01 was flagged on 2026-12-07 by runs of
 a Claude model that searched TESS objects of interest for slow changes of transit duration, with the selection rule and its
