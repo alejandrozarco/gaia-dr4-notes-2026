@@ -6,5 +6,5 @@ PS1 residuals from Gaia DR4 5-par track (mean),,,,,"mean dRA* -43+-27 mas, mean 
 Gaia DR3 2-param position 2016.0 -> DR4 2017.5 (Gaia-internal),114.93551750138457,0.7755625437344918,-10.520305130512495,1.0075334300952423,DR3 2-par pos absorbs parallax as noise; not independent of Gaia
 Gaia DR2 2-param position 2015.5 -> DR4 2017.5 (Gaia-internal),104.96099725577874,3.15,-27.9941939965056,4.85,DR2 errors 6-10 mas
 UHS-only J2015.07/K2019.48/H2023.39 (adopt 30 mas/epoch),120.33394370099991,5.096649615896559,-11.959640160229576,5.096649615896559,
-PS1+UHS common zero point (no Gaia data used),122.8895146099499,3.4238701286275264,5.035785869127034,3.8592179828071425,
-PS1+UHS separate zero points (no Gaia data used),120.98668491083171,5.4223387385912405,-12.467901320694565,4.842360246295377,
+PS1+UHS common zero point (no Gaia position or proper motion of the source used),122.8895146099499,3.4238701286275264,5.035785869127034,3.8592179828071425,parallax fixed at the DR4 value (40.72 mas)
+PS1+UHS separate zero points (no Gaia position or proper motion of the source used),120.98668491083171,5.4223387385912405,-12.467901320694565,4.842360246295377,parallax fixed at the DR4 value (40.72 mas)

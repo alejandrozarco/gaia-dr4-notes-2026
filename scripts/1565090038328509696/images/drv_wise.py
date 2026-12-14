@@ -27,7 +27,10 @@ for p in sorted(glob.glob(os.path.join(W, 'raw/unwise/*_img_m.fits'))):
             rr = np.hypot(xx - s.x, yy - s.y); a = img[rr < 5].sum() - np.median(img[(rr > 7) & (rr < 10)]) * (rr < 5).sum()
             if a > 0 and s.flux > 0: ap.append(-2.5 * np.log10(a / s.flux))
         corr = float(np.median(ap)) if len(ap) >= 3 else np.nan
-        out.update(zp=22.5 - corr if np.isfinite(corr) else np.nan, ezp=float(1.25 * np.std(ap) / np.sqrt(len(ap))) if len(ap) > 2 else np.nan, nzp=len(ap))
+        # corr = m(aperture) - m(fit) < 0 when the aperture holds more flux, so mag = 22.5 - 2.5 log10(fit flux) + corr.
+        # Corrected on 2026-12-14: this line read 22.5 - corr (sign error found in an independent review); the zp column of
+        # meas_wise.csv was recomputed as 22.5 + corr from the stored values (the images were not re-measured).
+        out.update(zp=22.5 + corr if np.isfinite(corr) else np.nan, ezp=float(1.25 * np.std(ap) / np.sqrt(len(ap))) if len(ap) > 2 else np.nan, nzp=len(ap))
         C.stamp_png(os.path.join(W, f'figs/diag_wise_{fn[:-5]}.png'), ctx, f'unWISE {fn} MJD {mjd:.1f}', half_arcsec=30)
     rows.append(out)
     print(fn, out.get('status'), out.get('n_ref'), out.get('ref_rms_mas'), {k: out.get(k) for k in ['A_flux', 'A_eflux', 'A_mirror_sd', 'B_flux', 'A_dxi_mas', 'A_deta_mas', 'B_dxi_mas', 'B_deta_mas', 'zp', 'mjd']}, flush=True)

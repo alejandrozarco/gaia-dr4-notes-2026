@@ -23,6 +23,7 @@ tg, al = rows["1565090038328509696"], rows["1565090003967879424"]
 tra, tde = float(tg["ra"]), float(tg["dec"]); tpmra, tpmde = float(tg["pmra"]), float(tg["pmdec"])
 ara, ade = float(al["ra"]), float(al["dec"])
 plx = float(tg["parallax"]) - float(tg["tentative_parallax_bias"])
+plxA = float(al["parallax"])  # Alcor's DR4 parallax, as used for the speeds in relative_motion.csv (changed 2026-12-14)
 cosd = math.cos(math.radians(tde))
 
 fig, axs = plt.subplots(2, 2, figsize=(12, 9.6))
@@ -58,9 +59,9 @@ ax = axs[0, 1]
 rm = list(csv.DictReader(open(f"{T}/review/relative_motion.csv")))
 vesc = (2.12, 2.29)
 for v, ls in zip(vesc, ["--", "-"]):
-    r = v * plx / 4.74047
+    r = v * plxA / 4.74047
     ax.add_patch(Circle((tpmra, tpmde), r, fill=False, ls=ls, lw=1.2, color=INK2))
-ax.text(tpmra, tpmde + vesc[1] * plx / 4.74047 - 6.0, "escape speed at 808 au projected\n(circles: 2.1 and 2.3 km/s)",
+ax.text(tpmra, tpmde + vesc[1] * plxA / 4.74047 - 6.0, "escape speed at 808 au projected\n(circles: 2.1 and 2.3 km/s)",
         ha="center", va="top", fontsize=8.5, color=INK2)
 ax.errorbar(tpmra, tpmde, xerr=float(tg["pmra_error"]), yerr=float(tg["pmdec_error"]), fmt="*", ms=16,
             color=BLUE, mec="white", mew=1, zorder=6, label="candidate (DR4)")
@@ -73,7 +74,7 @@ for i, r in enumerate(rm):
                 fontsize=8.5, color=INK)
 ax.set_xlim(tpmra - 26, tpmra + 26); ax.set_ylim(tpmde - 34, tpmde + 18); ax.set_aspect("equal")
 ax.set_xlabel("pmRA (mas/yr)"); ax.set_ylabel("pmDec (mas/yr)")
-ax.set_title("(b) Proper motion of the source and of Alcor, with the escape speed", loc="left", color=INK)
+ax.set_title("(b) Proper motions and the escape speed", loc="left", color=INK)
 ax.legend(fontsize=8.5, loc="lower right")
 
 # (c) colour-magnitude diagram against the 20-pc census (Kirkpatrick et al. 2021)
@@ -115,8 +116,8 @@ for blk in re.split(r"!\s+t \(Gyr\) =", txt)[1:]:
             try: m, lL = float(p[0]), float(p[2])
             except ValueError: continue
             tracks.setdefault(m, []).append((age, lL))
-ax.add_patch(Rectangle((0.30, -3.78), 0.20, 0.10, color=BLUE, alpha=0.10, lw=0, label="300-500 Myr"))
-ax.add_patch(Rectangle((0.391, -3.78), 0.046, 0.10, color=BLUE, alpha=0.35, lw=0, label="Ursa Major age 414 +- 23 Myr"))
+ax.add_patch(Rectangle((0.30, -3.83), 0.20, 0.20, color=BLUE, alpha=0.10, lw=0, label="300-500 Myr"))
+ax.add_patch(Rectangle((0.391, -3.83), 0.046, 0.20, color=BLUE, alpha=0.35, lw=0, label="Ursa Major age 414 +- 23 Myr"))
 for m in [0.04, 0.05, 0.06, 0.07, 0.075, 0.08, 0.09]:
     if m not in tracks: continue
     a = np.array(sorted(tracks[m])); sel = (a[:, 0] >= 0.1) & (a[:, 0] <= 3)
@@ -127,11 +128,12 @@ for m in [0.04, 0.05, 0.06, 0.07, 0.075, 0.08, 0.09]:
     ax.text(xe * 1.04, ye, f"{m:.3f}".rstrip("0"), fontsize=8, color=INK if star else INK2, va="center")
 ax.set_xscale("log"); ax.set_xlim(0.1, 3.4); ax.set_ylim(-4.6, -2.6)
 ax.set_xticks([0.1, 0.2, 0.3, 0.5, 1, 2]); ax.set_xticklabels(["0.1", "0.2", "0.3", "0.5", "1", "2"])
+ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())  # newer matplotlib labels minor log ticks
 ax.set_xlabel("Age (Gyr)"); ax.set_ylabel("log L / Lsun")
 ax.set_title("(d) Luminosity and age, with model tracks", loc="left", color=INK)
 ax.text(0.115, -3.70, "candidate\nlog L -3.73 +- 0.10", fontsize=9, color=BLUE, va="center")
 ax.legend(fontsize=8.5, loc="lower left")
-ax.text(0.99, 0.97, "Baraffe et al. 2015 tracks, labelled in Msun:\nsolid = stars (>= 0.075), dashed = brown dwarfs",
+ax.text(0.99, 0.97, "Baraffe et al. 2015 tracks, labelled in Msun:\nsolid: 0.075 Msun and above, dashed: below",
         transform=ax.transAxes, ha="right", va="top", fontsize=8, color=INK2)
 fig.savefig(f"{OUT}/alcor_bd_evidence.png", dpi=150)
 

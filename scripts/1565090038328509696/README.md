@@ -53,3 +53,20 @@ Not re-run from this folder: the steps that query archives or measure images (th
 | `sed_var_plots.py` | colours against field L0-L3 dwarfs, variability, colour and position plots (data files 27, 28) |
 | `figs_seq.py` | the image sequence figure (needs the images) |
 | `hdrs.py` | prints FITS headers |
+
+## Corrections of 2026-12-14
+
+Two scripts were changed after an independent review; all other scripts are still as they were run.
+
+- `images/drv_wise.py`: the unWISE zero point used `22.5 - corr`, where `corr` is the median aperture-minus-fit magnitude of
+  the reference stars; it is now `22.5 + corr`. The images were not measured again: the `zp` column of
+  `data/1565090038328509696/image_measurements/meas_wise.csv` was recomputed from the stored values, and `fit_pm.py` and
+  `sed_var_plots.py` were re-run as described above (fresh work folder, same inputs). Data files 24, 27 and 28 change in the W1
+  and W2 rows only; data files 25 and 26 are unchanged apart from the last digits of a few floating-point values, which were
+  not replaced.
+- `figures/make_figs.py`: in panel (d) the shaded luminosity band was half the stated height (-3.78 to -3.68); it now spans
+  -3.83 to -3.63. The escape-speed circles in panel (b) now use Alcor's DR4 parallax, as the speeds in `review/relative_motion.csv`
+  do (before: the source's parallax after the bias term). The title of panel (b) was shortened (it was cut off), the legend of
+  panel (d) no longer calls the tracks of 0.075 Msun and above "stars", and minor tick labels, which newer matplotlib versions
+  print on the log axis, are switched off. `figures/1565090038328509696_evidence.png` was redrawn with it from the working
+  files of 2026-12-03; the image figure was not changed.

@@ -8,10 +8,10 @@ Rows as retrieved on 2026-12-03 (UTC); derived tables were computed from these r
 | `02_uhs_dr3_detections.csv` | UKIRT Hemisphere Survey DR3 detections (WFCAM Science Archive): J 2015.05, K 2019.4, H 2023.3 (MKO, aperMag3) |
 | `03_ps1_dr2_detections.csv` | Pan-STARRS1 DR2 single-epoch detections (MAST), 2010-2014 |
 | `04_photometry_compiled.csv` | compiled photometry with notes on contamination, and absolute magnitudes (derived) |
-| `05_proper_motion_without_gaia.csv` | proper motion from ground-based positions only (derived) |
+| `05_proper_motion_without_gaia.csv` | proper motion from ground-based positions only (derived). These fits use no Gaia position or proper motion of the source, but several fix the parallax at the DR4 value; on 2026-12-14 the labels of the two PS1+UHS rows, which said "no Gaia data used", were reworded and that parallax was noted |
 | `06_relative_motion_vs_alcor.csv` | proper motion of the source minus Alcor's, and the tangential velocity, for four references for Alcor's motion (DR4, EDR3, Hipparcos-Gaia long-term mean, Hipparcos) (derived) |
-| `07_spectral_type_from_published_relations.csv` | spectral type from the Dupuy & Liu 2012 and Kirkpatrick et al. 2021 relations (numeric scale: M6 = 6, L0 = 10) (derived) |
-| `08_mass_interpolation_bhac15_atmo2020.csv` | mass interpolated in the Baraffe et al. 2015 and ATMO 2020 (Phillips et al. 2020) tables at 0.3-0.625 Gyr from log L, Teff and absolute magnitudes (derived) |
+| `07_spectral_type_from_published_relations.csv` | spectral type from the Dupuy & Liu 2012 relations (numeric scale: M6 = 6, L0 = 10) (derived). The last row, `F15 Teff(MH)`, is a temperature in K (Filippazzo et al. 2015), not a spectral type. The fits to the Kirkpatrick et al. 2021 census are printed by `review/spt.py` and are not in this file |
+| `08_mass_interpolation_bhac15_atmo2020.csv` | mass interpolated in the Baraffe et al. 2015 and ATMO 2020 (Phillips et al. 2020) tables at 0.3-0.625 Gyr from log L, Teff and absolute magnitudes (derived; an earlier calculation with log L -3.73 +- 0.05; the values in the note are from file 15) |
 | `09_alcor_glare_mirror_apertures.csv` | residual light of Alcor at the source's separation at other position angles (derived) |
 | `10_2mass_rows_near_1999_position.csv` | 2MASS All-Sky PSC row of Alcor and Point Source Reject Table rows within 1.5" of the source's 1999 position (IRSA), with separations (derived columns) |
 | `11_vizier_all_catalogue_cone_20as_summary.txt` | summary of an all-catalogue VizieR cone of 20" (CfA mirror), with distances to the source's 1990-2023 track and to Alcor (derived) |
@@ -34,9 +34,16 @@ Rows as retrieved on 2026-12-03 (UTC); derived tables were computed from these r
 | `26_proper_motion_fits_without_gaia.csv` | proper-motion fits from these positions, without Gaia positions of the source (fixed and free parallax; subsets; rows marked POST HOC were added after the first results), with chi2 against the source's DR4 motion, a fixed source and Alcor's motions (derived) |
 | `27_colours_vs_field_early_L.csv` | colours from these images against field L0-L3 dwarfs of Best et al. 2018 (derived) |
 | `28_photometry_per_band_variability.csv` | mean magnitude per band and the variability test between epochs (derived) |
+| `29_gaia_dr4_all_source_astrometry_within_45as_of_alcor.csv` | Gaia DR4 `gaiadr4.all_source_astrometry` rows within 45" of Alcor (the source, Alcor, and a third entry 18.7" from Alcor that is not in `gaia_source`: quality_flag 5, position only, no parallax or proper motion; possibly an artefact of Alcor's light, not used in the note), retrieved on 2026-12-03 and added to this folder on 2026-12-14; it holds `duplicated_source` for DR4 |
 | `image_measurements/` | inputs of the image update: one row per image and survey from the measurement runs (`meas_*.csv`, derived), and the Gaia DR4 (9') and 2MASS PSC (10') reference rows used for the astrometric and photometric solutions (`*_copy.csv`) |
 
 Credit: Gaia DR4 and DR3, ESA/Gaia/DPAC (Gaia Collaboration 2026, doi:10.57780/esa-da4c46f; Gaia Collaboration 2023);
 UKIRT Hemisphere Survey (Dye et al. 2018 and later releases; WFCAM Science Archive); Pan-STARRS1 (Chambers et al. 2016;
 MAST); 2MASS (Skrutskie et al. 2006; IRSA); SDSS (SDSS DR17); unWISE (Lang 2014; Schlafly et al. 2019; NERSC); Digitized Sky
 Survey (STScI); VizieR (CDS). These rows remain under their providers' terms.
+
+Correction of 2026-12-14: the unWISE zero points in `image_measurements/meas_wise.csv` had the wrong sign for the aperture
+correction (see `scripts/1565090038328509696/images/drv_wise.py`). The `zp` column of that file was recomputed from the stored
+values as 22.5 + corr, where the stored value was 22.5 - corr (the images were not measured again), and data files 24, 27 and
+28 were regenerated with `fit_pm.py` and `sed_var_plots.py`. Only the W1 and W2 rows change (magnitudes 0.24 and 0.32 mag
+brighter); positions, detections and the other bands are unchanged. The W1 and W2 values remain limited by Alcor's halo.
