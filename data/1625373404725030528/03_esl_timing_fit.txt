@@ -1,0 +1,22 @@
+rows 1383 bad-nonempty 1383 sectors 40 authors {'SPOC': 1160, 'TESS-SPOC': 223}
+m1 1.162 m2 0.704  expected s: +1 (RV star), -m1/m2 = -1.651 (companion)
+all transits: N 1383  s = -1.518 +- 0.058 (raw) +- 0.058 (x1.00)  z -26.1  chi2 841.8/1380 with orbit, 1523.9/1381 without; P 843.8842940 min per epoch
+per-sector means: 40 sectors  s = -1.518 +- 0.061 (x1.04)  chi2 40.3/37 with orbit, 722.9/38 linear only
+nulls |z| (11 T_peri shifts, P x0.5, x2, x1.3): 23.5 13.1 2.9 16.1 23.0 24.9 22.0 8.7 5.3 14.0 21.7 6.9 17.0 15.9 ; max 24.9 vs |z| 26.1
+no orbit chi2 1523.9; DR4 orbit chi2 841.8 (s -1.518); improvement 682.0
+T_peri +  1/12 P: chi2 973.9 (dchi2 vs DR4 +132.0) s -1.50
+T_peri +  2/12 P: chi2 1353.5 (dchi2 vs DR4 +511.7) s -0.87
+T_peri +  3/12 P: chi2 1514.6 (dchi2 vs DR4 +672.7) s +0.20
+T_peri +  4/12 P: chi2 1264.5 (dchi2 vs DR4 +422.6) s +0.86
+T_peri +  5/12 P: chi2 996.2 (dchi2 vs DR4 +154.4) s +1.09
+T_peri +  6/12 P: chi2 905.1 (dchi2 vs DR4 +63.3) s +1.24
+T_peri +  7/12 P: chi2 1039.1 (dchi2 vs DR4 +197.3) s +1.43
+T_peri +  8/12 P: chi2 1444.2 (dchi2 vs DR4 +602.3) s +0.68
+T_peri +  9/12 P: chi2 1492.9 (dchi2 vs DR4 +651.1) s -0.34
+T_peri + 10/12 P: chi2 1326.7 (dchi2 vs DR4 +484.9) s -0.71
+T_peri + 11/12 P: chi2 1054.9 (dchi2 vs DR4 +213.1) s -1.13
+P x 0.5: chi2 1473.5 (dchi2 vs DR4 +631.6) s +0.43
+P x 2.0: chi2 1234.6 (dchi2 vs DR4 +392.7) s -2.15
+P x 1.3: chi2 1270.6 (dchi2 vs DR4 +428.8) s +0.81
+T_peri profile: best shift 0.015 P, chi2 836.6
+P profile: best factor 1.008, chi2 838.1
