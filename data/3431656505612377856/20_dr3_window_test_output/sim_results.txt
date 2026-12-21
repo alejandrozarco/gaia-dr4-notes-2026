@@ -1,0 +1,49 @@
+orbit draws: correlated 400 kept of 400, e clipped at 0 in 15; independent 400 kept, e clipped 8
+parallax bias subtracted from drawn parallax: -0.0476 mas (no effect on the along-scan displacement)
+DR4 (gaia_source, orbit solution): plx 10.290 +- 0.545, pmra 93.842 +- 0.393, pmdec -98.769 +- 0.298
+DR3 (queried): plx 6.527 +- 1.0518, pmra 86.593 +- 1.2435, pmdec -92.284 +- 0.8155; AEN 6.011 (sig 17.845); RUWE 1.686; n_good_obs_al 208; matched transits 24; params 95
+DR2 (queried): plx 9.178 +- 0.6616, pmra 80.352 +- 1.8581, pmdec -117.619 +- 1.5801; AEN 0.000; n_good_obs_al 119; params 31
+DR3 window (primary) sampling: 24 transits, 211 used CCD observations; first 2015.227, last 2017.341, span 772.4 d; distinct visits (>1 d apart) 13
+   scan angle mod 180 (deg): 19, 19, 26, 27, 27, 31, 31, 40, 43, 44, 44, 45, 45, 135, 135, 135, 138, 138, 140, 140, 166, 166, 167, 167; per 30-deg bin [5, 8, 0, 0, 7, 4]; largest gap 90 deg; mean resultant length of 2*theta 0.38 (0 = even, 1 = one direction)
+   parallax factor AL range -0.707 to 0.707
+DR2 window (run D) sampling: 12 transits, 105 used CCD observations; first 2015.227, last 2016.268, span 380.3 d; distinct visits (>1 d apart) 7
+   scan angle mod 180 (deg): 31, 31, 40, 43, 44, 44, 45, 135, 135, 138, 140, 140; per 30-deg bin [0, 7, 0, 0, 5, 0]; largest gap 90 deg; mean resultant length of 2*theta 0.21 (0 = even, 1 = one direction)
+   parallax factor AL range -0.707 to 0.699
+
+=== PRIMARY (rule): DR3 window, own transits, catalogue orbit, decoded correlations
+--- primary: verdict S (max|z| 1.93; AEN obs 6.011 in [4.147, 18.567]: True; AEN-contradiction (pred p50 8.776 >= 0.5 and obs < 0.25 x p5 = 2.090): False); chi2 = sum z^2 = 7.61
+  d_parallax pred p2.5/16/50/84/97.5 -5.623 / -5.321 / -5.016 / -4.615 / -4.154 | obs -3.763 | den 1.237 | z +1.01 | z0 -3.17
+  d_pmra     pred p2.5/16/50/84/97.5 -5.634 / -5.129 / -4.454 / -3.883 / -3.228 | obs -7.249 | den 1.446 | z -1.93 | z0 -5.55
+  d_pmdec    pred p2.5/16/50/84/97.5 7.291 / 7.722 / 8.155 / 8.669 / 9.172 | obs 6.485 | den 0.990 | z -1.69 | z0 +7.46
+  aen        pred p2.5/16/50/84/97.5 8.294 / 8.526 / 8.776 / 9.014 / 9.283 | p5 8.360 | obs 6.011
+
+=== sensitivity: primary with independent orbit draws (orbit.py draws)
+--- primary_independent_draws: verdict S (max|z| 0.60; AEN obs 6.011 in [3.377, 19.428]: True; AEN-contradiction (pred p50 8.524 >= 0.5 and obs < 0.25 x p5 = 1.721): False); chi2 = sum z^2 = 0.81
+  d_parallax pred p2.5/16/50/84/97.5 -5.552 / -5.121 / -4.526 / -3.542 / -1.254 | obs -3.763 | den 1.425 | z +0.54 | z0 -3.17
+  d_pmra     pred p2.5/16/50/84/97.5 -10.445 / -8.491 / -4.053 / 1.847 / 6.517 | obs -7.249 | den 5.331 | z -0.60 | z0 -5.55
+  d_pmdec    pred p2.5/16/50/84/97.5 -6.238 / 2.337 / 8.583 / 12.492 / 13.773 | obs 6.485 | den 5.151 | z -0.41 | z0 +7.46
+  aen        pred p2.5/16/50/84/97.5 6.755 / 7.455 / 8.524 / 9.360 / 9.714 | p5 6.883 | obs 6.011
+
+=== secondary C: random DR3-like sampling (t4_dr3sim.py scheme)
+C: N = round(208/9) = 23 transits per sampling, 400 samplings (one per orbit draw)
+--- C_random_sampling: verdict S (max|z| 2.25; AEN obs 6.011 in [2.955, 23.738]: True; AEN-contradiction (pred p50 8.844 >= 0.5 and obs < 0.25 x p5 = 1.593): False); chi2 = sum z^2 = 5.94
+  d_parallax pred p2.5/16/50/84/97.5 -8.246 / -4.786 / -1.542 / 1.562 / 6.328 | obs -3.763 | den 3.388 | z -0.66 | z0 -3.17
+  d_pmra     pred p2.5/16/50/84/97.5 -12.795 / -8.413 / -4.582 / -0.876 / 2.251 | obs -7.249 | den 3.988 | z -0.67 | z0 -5.55
+  d_pmdec    pred p2.5/16/50/84/97.5 -13.826 / -8.090 / -3.408 / 0.526 / 5.797 | obs 6.485 | den 4.395 | z +2.25 | z0 +7.46
+  aen        pred p2.5/16/50/84/97.5 5.910 / 7.365 / 8.844 / 10.598 / 11.869 | p5 6.371 | obs 6.011
+
+=== secondary D: DR2 window, own transits, against the DR2 row
+--- D_dr2_window: verdict C (max|z| 4.17; AEN obs 0.000 in [0.650, 5.252]: False; AEN-contradiction (pred p50 2.022 >= 0.5 and obs < 0.25 x p5 = 0.354): True); chi2 = sum z^2 = 20.02
+  d_parallax pred p2.5/16/50/84/97.5 -1.055 / -0.744 / -0.316 / 0.113 / 0.582 | obs -1.112 | den 0.960 | z -0.83 | z0 -1.30
+  d_pmra     pred p2.5/16/50/84/97.5 -19.330 / -17.854 / -16.626 / -15.352 / -14.044 | obs -13.490 | den 2.275 | z +1.38 | z0 -7.10
+  d_pmdec    pred p2.5/16/50/84/97.5 -29.536 / -28.349 / -27.148 / -26.014 / -24.941 | obs -18.850 | den 1.988 | z +4.17 | z0 -11.72
+  aen        pred p2.5/16/50/84/97.5 1.299 / 1.663 / 2.022 / 2.410 / 2.626 | p5 1.418 | obs 0.000
+
+=== extra (E9, not in the rule, no threshold): 5-parameter fit of the real DR4 abscissae of the DR3-window transits
+per-transit means, equal weights (24 transits): plx 4.730, pmra 88.255, pmdec -89.398; rms residual (AEN-proxy style) 8.17 mas
+   minus DR3 published: plx -1.797, pmra +1.662, pmdec +2.886 (DR3 sigmas 1.05, 1.24, 0.82)
+   minus DR4 catalogue: plx -5.560, pmra -5.587, pmdec +9.371 (compare the primary prediction medians above)
+CCD level, weights 1/sigma^2 (211 obs): plx 4.190 +- 0.522, pmra 87.380 +- 0.703, pmdec -89.133 +- 0.486; chi2 605 for 206 dof; excess noise for chi2/dof = 1: 6.54 mas
+   minus DR3 published: plx -2.338, pmra +0.787, pmdec +3.151
+CCD level, weights 1/(sigma^2+0.76^2) (211 obs): plx 4.226 +- 0.534, pmra 87.469 +- 0.719, pmdec -89.150 +- 0.496; chi2 585 for 206 dof; excess noise for chi2/dof = 1: 6.54 mas
+   minus DR3 published: plx -2.301, pmra +0.876, pmdec +3.135

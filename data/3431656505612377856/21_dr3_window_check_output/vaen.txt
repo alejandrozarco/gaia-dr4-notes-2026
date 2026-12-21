@@ -1,0 +1,13 @@
+DR3 window, DR4 own CCD abscissae (n 211), 5p fit, weights 1/(s^2+eps^2): plx 4.831+-1.052 pmra 88.718+-1.382 pmdec -89.361+-0.899; chi2(eps=0) 615.7 for 206 dof; excess noise eps 6.54 mas | published DR3: plx 6.527 pmra 86.593 pmdec -92.284 AEN 6.011
+   same window, transit means, equal weights: plx 4.730 pmra 88.255 pmdec -89.398; residual rms proxy (n/(n-5)) 8.17 mas
+   catalogue orbit subtracted first: chi2(eps=0) 200.0 for 206 dof (ratio 0.97), eps 0.00 mas; 5p plx 10.159 pmra 93.439 pmdec -98.152
+DR2 window, DR4 own CCD abscissae (n 105), 5p fit, weights 1/(s^2+eps^2): plx 9.793+-0.712 pmra 77.868+-2.139 pmdec -121.751+-1.952; chi2(eps=0) 81.8 for 100 dof; excess noise eps 0.00 mas | published DR2: plx 9.178 pmra 80.352 pmdec -117.619 AEN 0.000
+   same window, transit means, equal weights: plx 8.993 pmra 77.472 pmdec -121.460; residual rms proxy (n/(n-5)) 1.68 mas
+   catalogue orbit subtracted first: chi2(eps=0) 83.5 for 100 dof (ratio 0.83), eps 0.00 mas; 5p plx 9.216 pmra 97.185 pmdec -93.540
+
+AGIS-like excess noise for the catalogue orbit + simulated per-CCD noise (400 corr7 draws, seed 4242; noise seed 5):
+   DR3 window (211 CCDs), noise = 1.00 x DR4 centroid error: eps p2.5 6.62 p16 7.04 p50 7.48 p84 7.95 p97.5 8.33; fraction eps=0: 0.000 | published AEN 6.011
+   DR3 window (211 CCDs), noise = 0.85 x DR4 centroid error: eps p2.5 6.18 p16 6.58 p50 7.02 p84 7.47 p97.5 7.92; fraction eps=0: 0.000 | published AEN 6.011
+   DR2 window (105 CCDs), noise = 1.00 x DR4 centroid error: eps p2.5 0.00 p16 0.00 p50 1.58 p84 2.32 p97.5 3.10; fraction eps=0: 0.185 | published AEN 0.000
+   DR2 window (105 CCDs), noise = 0.85 x DR4 centroid error: eps p2.5 0.00 p16 0.00 p50 0.00 p84 0.00 p97.5 1.33; fraction eps=0: 0.885 | published AEN 0.000
+DR3 window, DR4 own CCD abscissae, weights 1/sigma^2 (no eps): plx 4.190+-0.522 pmra 87.380 pmdec -89.133 chi2 604.9 for 206 dof

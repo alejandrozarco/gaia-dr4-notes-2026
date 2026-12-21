@@ -1,0 +1,5 @@
+RUN C (own): random DR3-like sampling, 23 transits per draw  [n draws 400]
+   d_parallax pred p2.5   -7.813 p16   -4.948 p50   -1.532 p84    2.141 p97.5    6.389 | obs   -3.763 den 3.738 z -0.60 (z0 -3.17)
+   d_pmra     pred p2.5  -12.111 p16   -8.105 p50   -4.667 p84   -2.006 p97.5    2.574 | obs   -7.249 den 3.317 z -0.78 (z0 -5.55)
+   d_pmdec    pred p2.5  -13.958 p16   -7.631 p50   -2.617 p84    1.369 p97.5    6.562 | obs    6.485 den 4.583 z +1.99 (z0 +7.46)
+   AEN proxy p2.5 5.711 p5 6.239 p16 7.296 p50 9.104 p84 10.477 p97.5 11.484; band [2.856, 22.968]; chi2 4.91; verdict S

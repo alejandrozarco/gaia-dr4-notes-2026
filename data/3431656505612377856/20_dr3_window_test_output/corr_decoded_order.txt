@@ -1,0 +1,1 @@
+ACCEPTED slots 5..11 = a0, omega, Omega, inc, e, P, Tp

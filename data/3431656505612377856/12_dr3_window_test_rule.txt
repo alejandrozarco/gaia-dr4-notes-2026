@@ -1,0 +1,35 @@
+Rule for the DR3-window consistency test of note 7 (Gaia DR4 3431656505612377856), written 2026-12-21 before any simulation of this star was run.
+User request (2026-12-21): "Run the test" (the DR3 consistency test of note 7's DR4 orbit, idea from VaultSpark VS-RULED-0056/0057/0085).
+
+Question: if the DR4 catalogue orbit (gaiadr4.nss_two_body_orbit, Orbital, P 951.4 d, a0 18.52 mas) is right, would Gaia DR3's single-star
+5-parameter solution of this source look like what DR3 published (parallax 6.527 +- 1.052 mas, pm (86.593, -92.284) mas/yr, AEN 6.011 mas,
+RUWE 1.686)?
+
+Simulation (primary):
+- Sampling: the star's own DR4 epoch-astrometry transits whose observation times fall in the DR3 window (JD 2456863.9375 to 2457901.86389),
+  with their own scan angles and parallax factors as given in the DR4 epoch file (repo data/3431656505612377856/gaia_epoch_data); one
+  along-scan abscissa per transit (CCD values averaged), equal weights.
+- Signal: DR4 single-star motion is the reference; the along-scan photocentre displacement of the DR4 orbit (Thiele-Innes from the catalogue
+  row) at each transit time, for 400 Monte Carlo draws over the catalogue errors (with correlations if the row gives them, else without; say
+  which), parallax bias -0.048 mas removed as in note 7.
+- Fit: a 5-parameter linear model (offsets, pm, parallax; reference epoch J2016.0) to the displacements of each draw. Predicted DR3-minus-DR4
+  differences = the fitted pm and parallax terms; predicted AEN proxy = rms of the fit residuals (with ntr/(ntr-5) correction).
+- Observed: DR3 minus DR4 (DR4 = gaia_source single-star values: parallax 10.290 +- 0.545, pm (93.842 +- 0.393, -98.769 +- 0.298));
+  DR3 errors from gaiadr3.gaia_source (query).
+
+Decision (fixed now):
+- z for each of d_parallax, d_pmra, d_pmdec = (observed - predicted median) / sqrt(sigma_DR3^2 + sigma_DR4^2 + half 16-84 % spread of the prediction^2 + 0.05^2).
+- S (consistent): all three |z| <= 3 and observed AEN within [p2.5/2, p97.5*2] of the predicted AEN proxy.
+- C (contradiction): any |z| > 5, or predicted AEN median >= 0.5 mas while observed AEN < 0.25 x predicted p5.
+- N (inconclusive): otherwise.
+- Also reported (no threshold): z0 = the same differences assuming no orbit (prediction 0).
+
+Secondary runs (reported, same thresholds, not the headline):
+- B: the orbit refitted without the six 2016 transits (note 7's fold test, M2 about 1.17 Msun): does it predict DR3 better or worse than the
+  catalogue orbit? Compare chi2 = sum z^2 of the three differences for the two orbits.
+- C: random DR3-like sampling (times uniform in the window, scan angles uniform, N = DR3 astrometric_n_good_obs_al/9) as in bare_deep t4_dr3sim.py, to see how much the result depends on the real sampling.
+- D: DR2 window (JD 2456863.9375 to 2457531.5) against the DR2 row, only if DR2 has a 5-parameter solution for the source.
+
+Limits stated in advance: DR3 and DR4 share the data of the DR3 window, so this tests consistency of the DR4 orbit with DR3's processing,
+not independent data. DR3 used a different attitude and calibration and per-CCD weighting; the AEN proxy is approximate. A pass does not
+show that the companion is dark or massive; a contradiction weighs against the DR4 orbit (or its size) as published.

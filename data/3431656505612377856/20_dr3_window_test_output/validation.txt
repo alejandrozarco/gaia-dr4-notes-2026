@@ -1,0 +1,11 @@
+used CCD observations 486 in 56 transits; jd_bary 2457106.579-2458769.625
+catalogue Thiele-Innes from Campbell (orbit.py): A -10.245 B -9.242 F 12.990 G 2.835 mas (note 7 refit: -11.882, -9.037, 11.400, 1.775 at its own T0 -377.1 d)
+V1 jitter 0.760 (DPAC): plx 10.201 +- 0.426, pmra 93.744 +- 0.273, pmdec -98.753 +- 0.226; chi2 607 (486 obs); minus catalogue in catalogue sigmas: -0.16, -0.25, +0.05
+V1 variant jitter 2.25 (note 7): plx 10.186 +- 0.492, pmra 93.673 +- 0.314, pmdec -98.719 +- 0.259; chi2 475 (486 obs); minus catalogue in catalogue sigmas: -0.19, -0.43, +0.17
+V1 variant jitter 0: plx 10.203 +- 0.416, pmra 93.754 +- 0.267, pmdec -98.758 +- 0.221; chi2 632 (486 obs); minus catalogue in catalogue sigmas: -0.16, -0.22, +0.04
+V1 variant per-transit means, equal weights (56 transits): plx 10.088, pmra 93.137, pmdec -98.449; minus catalogue in catalogue sigmas: -0.37, -1.79, +1.07; rms residual 2.09 mas
+V1 control (orbit added with the wrong sign): plx 5.121, pm (88.172, -99.378), chi2 9656
+V1 PASS (all three within 1 catalogue sigma, DPAC jitter weights): True
+V2 5-parameter only, weights 1/sigma^2: plx 7.725 +- 0.416, pm (90.94, -99.05), chi2 2985 for 481 dof (note 7: 7.725, (90.94, -99.05), 2985)
+V2 variant per-transit means, equal weights: plx 5.979, pm (91.66, -99.09); rms residual 10.15 mas
+V3 parallax factor (t4_dr3sim formula, Earth) minus file parallax_factor_al over 56 transits: rms 0.0042, max |diff| 0.0073; best scale file/formula 1.0090 (Gaia at L2 is ~1 % farther than the Earth)

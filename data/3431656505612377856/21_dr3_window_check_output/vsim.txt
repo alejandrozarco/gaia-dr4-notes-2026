@@ -1,0 +1,141 @@
+DR3 window: 26 transits in file, 24 usable, 211 used CCDs, visits (4-d gap) 13, span 772.4 d (2015.227-2017.341)
+   DR3 row: matched_transits 26, astrometric_matched_transits 24, visibility_periods_used 13, n_obs_al 208
+DR2 window: 14 transits in file, 12 usable, 105 used CCDs, visits (4-d gap) 7
+   DR2 row: astrometric_matched_observations 14, visibility_periods_used 9, n_obs_al 120 (119 good)
+   nearest usable transit to the DR3 window edges: 242.6 d after start, 22.9 d before end
+   DR3 scan angles mod 180: 19 19 26 27 27 31 31 40 43 44 44 45 45 135 135 135 138 138 140 140 166 166 167 167
+
+Draws: corr7, 400, seed 4242, e<0 reflected in 11 draws
+PRIMARY (rule): 24 DR3-window transits, transit means, equal weights, corr7, tref J2016.0  [n draws 400]
+   d_parallax pred p2.5   -5.572 p16   -5.288 p50   -4.970 p84   -4.665 p97.5   -4.283 | obs   -3.763 den 1.226 z +0.98 (z0 -3.17)
+   d_pmra     pred p2.5   -5.749 p16   -5.179 p50   -4.515 p84   -3.866 p97.5   -3.307 | obs   -7.249 den 1.461 z -1.87 (z0 -5.55)
+   d_pmdec    pred p2.5    7.367 p16    7.705 p50    8.206 p84    8.712 p97.5    9.199 | obs    6.485 den 1.005 z -1.71 (z0 +7.46)
+   AEN proxy p2.5 8.313 p5 8.371 p16 8.528 p50 8.764 p84 9.007 p97.5 9.261; band [4.157, 18.522]; chi2 7.41; verdict S
+primary with 4000 draws (seed 777)  [n draws 4000]
+   d_parallax pred p2.5   -5.600 p16   -5.297 p50   -4.981 p84   -4.622 p97.5   -4.288 | obs   -3.763 den 1.233 z +0.99 (z0 -3.17)
+   d_pmra     pred p2.5   -5.776 p16   -5.123 p50   -4.465 p84   -3.806 p97.5   -3.189 | obs   -7.249 den 1.462 z -1.90 (z0 -5.55)
+   d_pmdec    pred p2.5    7.317 p16    7.737 p50    8.202 p84    8.701 p97.5    9.197 | obs    6.485 den 0.994 z -1.73 (z0 +7.46)
+   AEN proxy p2.5 8.289 p5 8.359 p16 8.514 p50 8.767 p84 9.016 p97.5 9.252; band [4.145, 18.505]; chi2 7.59; verdict S
+
+--- break attempts on the primary ---
+5p reference epoch J2017.5 instead of J2016.0  [n draws 400]
+   d_parallax pred p2.5   -5.572 p16   -5.288 p50   -4.970 p84   -4.665 p97.5   -4.283 | obs   -3.763 den 1.226 z +0.98 (z0 -3.17)
+   d_pmra     pred p2.5   -5.749 p16   -5.179 p50   -4.515 p84   -3.866 p97.5   -3.307 | obs   -7.249 den 1.461 z -1.87 (z0 -5.55)
+   d_pmdec    pred p2.5    7.367 p16    7.705 p50    8.206 p84    8.712 p97.5    9.199 | obs    6.485 den 1.005 z -1.71 (z0 +7.46)
+   AEN proxy p2.5 8.313 p5 8.371 p16 8.528 p50 8.764 p84 9.007 p97.5 9.261; band [4.157, 18.522]; chi2 7.41; verdict S
+5p reference epoch J2010.0  [n draws 400]
+   d_parallax pred p2.5   -5.572 p16   -5.288 p50   -4.970 p84   -4.665 p97.5   -4.283 | obs   -3.763 den 1.226 z +0.98 (z0 -3.17)
+   d_pmra     pred p2.5   -5.749 p16   -5.179 p50   -4.515 p84   -3.866 p97.5   -3.307 | obs   -7.249 den 1.461 z -1.87 (z0 -5.55)
+   d_pmdec    pred p2.5    7.367 p16    7.705 p50    8.206 p84    8.712 p97.5    9.199 | obs    6.485 den 1.005 z -1.71 (z0 +7.46)
+   AEN proxy p2.5 8.313 p5 8.371 p16 8.528 p50 8.764 p84 9.007 p97.5 9.261; band [4.157, 18.522]; chi2 7.41; verdict S
+independent orbit draws (correlations ignored)  [n draws 400]
+   d_parallax pred p2.5   -5.489 p16   -5.108 p50   -4.603 p84   -3.185 p97.5   -1.540 | obs   -3.763 den 1.526 z +0.55 (z0 -3.17)
+   d_pmra     pred p2.5  -10.720 p16   -8.947 p50   -4.424 p84    1.900 p97.5    6.985 | obs   -7.249 den 5.578 z -0.51 (z0 -5.55)
+   d_pmdec    pred p2.5   -5.532 p16    1.245 p50    8.227 p84   12.355 p97.5   13.558 | obs    6.485 den 5.622 z -0.31 (z0 +7.46)
+   AEN proxy p2.5 6.764 p5 6.974 p16 7.378 p50 8.654 p84 9.350 p97.5 9.734; band [3.382, 19.467]; chi2 0.66; verdict S
+full 12x12 draws: predicted DR3 = DR4 5p draw + orbit term (DR4-orbit correlation propagated), sigma_DR3 only  [n draws 4000]
+   d_parallax pred p2.5    4.274 p16    4.765 p50    5.317 p84    5.854 p97.5    6.362 | obs    6.527 den 1.185 z +1.02 (z0 -3.17)
+   d_pmra     pred p2.5   88.311 p16   88.830 p50   89.373 p84   89.940 p97.5   90.464 | obs   86.593 den 1.363 z -2.04 (z0 -5.55)
+   d_pmdec    pred p2.5  -91.467 p16  -91.036 p50  -90.567 p84  -90.072 p97.5  -89.586 | obs  -92.284 den 0.948 z -1.81 (z0 +7.46)
+   AEN proxy p2.5 8.264 p5 8.342 p16 8.514 p50 8.768 p84 9.008 p97.5 9.239; band [4.132, 18.478]; chi2 8.48; verdict S
+CCD level (211 used CCDs), equal weights  [n draws 400]
+   d_parallax pred p2.5   -5.654 p16   -5.366 p50   -5.050 p84   -4.735 p97.5   -4.344 | obs   -3.763 den 1.227 z +1.05 (z0 -3.17)
+   d_pmra     pred p2.5   -5.946 p16   -5.376 p50   -4.708 p84   -4.062 p97.5   -3.493 | obs   -7.249 den 1.461 z -1.74 (z0 -5.55)
+   d_pmdec    pred p2.5    7.336 p16    7.677 p50    8.178 p84    8.686 p97.5    9.173 | obs    6.485 den 1.005 z -1.68 (z0 +7.46)
+   AEN proxy p2.5 7.507 p5 7.559 p16 7.702 p50 7.915 p84 8.134 p97.5 8.358; band [3.753, 16.716]; chi2 6.96; verdict S
+CCD level, weights 1/sigma^2 (DR4 centroid errors)  [n draws 400]
+   d_parallax pred p2.5   -6.481 p16   -6.233 p50   -5.944 p84   -5.706 p97.5   -5.457 | obs   -3.763 den 1.215 z +1.80 (z0 -3.17)
+   d_pmra     pred p2.5   -7.522 p16   -6.873 p50   -6.098 p84   -5.400 p97.5   -4.738 | obs   -7.249 den 1.498 z -0.77 (z0 -5.55)
+   d_pmdec    pred p2.5    8.058 p16    8.481 p50    8.994 p84    9.550 p97.5   10.055 | obs    6.485 den 1.021 z -2.46 (z0 +7.46)
+   AEN proxy p2.5 6.382 p5 6.426 p16 6.536 p50 6.719 p84 6.903 p97.5 7.093; band [3.191, 14.186]; chi2 9.86; verdict S
+barycentric-corrected transit times  [n draws 400]
+   d_parallax pred p2.5   -5.572 p16   -5.288 p50   -4.970 p84   -4.665 p97.5   -4.282 | obs   -3.763 den 1.226 z +0.98 (z0 -3.17)
+   d_pmra     pred p2.5   -5.749 p16   -5.179 p50   -4.515 p84   -3.866 p97.5   -3.307 | obs   -7.249 den 1.461 z -1.87 (z0 -5.55)
+   d_pmdec    pred p2.5    7.367 p16    7.705 p50    8.206 p84    8.712 p97.5    9.199 | obs    6.485 den 1.005 z -1.71 (z0 +7.46)
+   AEN proxy p2.5 8.313 p5 8.371 p16 8.528 p50 8.765 p84 9.007 p97.5 9.261; band [4.157, 18.522]; chi2 7.41; verdict S
+WRONG convention: dRA* = A X + F Y, dDec = B X + G Y (task-quoted formula)  [n draws 400]
+   d_parallax pred p2.5   -7.395 p16   -7.183 p50   -6.887 p84   -6.489 p97.5   -6.069 | obs   -3.763 den 1.236 z +2.53 (z0 -3.17)
+   d_pmra     pred p2.5    1.264 p16    1.765 p50    2.308 p84    2.896 p97.5    3.429 | obs   -7.249 den 1.422 z -6.72 (z0 -5.55)
+   d_pmdec    pred p2.5   -1.031 p16   -0.544 p50    0.062 p84    0.675 p97.5    1.228 | obs    6.485 den 1.062 z +6.05 (z0 +7.46)
+   AEN proxy p2.5 6.983 p5 7.060 p16 7.300 p50 7.596 p84 7.908 p97.5 8.182; band [3.491, 16.365]; chi2 88.11; verdict C
+WRONG Tp reference: t_periastron relative to J2016.0  [n draws 400]
+   d_parallax pred p2.5    5.035 p16    5.417 p50    5.840 p84    6.252 p97.5    6.641 | obs   -3.763 den 1.257 z -7.64 (z0 -3.17)
+   d_pmra     pred p2.5   -1.176 p16   -0.633 p50   -0.024 p84    0.655 p97.5    1.223 | obs   -7.249 den 1.455 z -4.96 (z0 -5.55)
+   d_pmdec    pred p2.5  -14.039 p16  -13.422 p50  -12.907 p84  -12.352 p97.5  -11.814 | obs    6.485 den 1.021 z +18.99 (z0 +7.46)
+   AEN proxy p2.5 7.093 p5 7.151 p16 7.305 p50 7.524 p84 7.771 p97.5 8.036; band [3.546, 16.072]; chi2 443.82; verdict C
+WRONG sign: orbit flipped  [n draws 400]
+   d_parallax pred p2.5    4.283 p16    4.665 p50    4.970 p84    5.288 p97.5    5.572 | obs   -3.763 den 1.226 z -7.12 (z0 -3.17)
+   d_pmra     pred p2.5    3.307 p16    3.866 p50    4.515 p84    5.179 p97.5    5.749 | obs   -7.249 den 1.461 z -8.05 (z0 -5.55)
+   d_pmdec    pred p2.5   -9.199 p16   -8.712 p50   -8.206 p84   -7.705 p97.5   -7.367 | obs    6.485 den 1.005 z +14.62 (z0 +7.46)
+   AEN proxy p2.5 8.313 p5 8.371 p16 8.528 p50 8.764 p84 9.007 p97.5 9.261; band [4.157, 18.522]; chi2 329.26; verdict C
+
+parallax bias (DR4 tentative_parallax_bias -0.0476): the orbit term does not depend on it; observed d_parallax:
+   as rule (no correction)                       obs -3.763 z +0.98
+   DR4 corrected (plx - bias)                    obs -3.811 z +0.95
+   sign error (plx + bias)                       obs -3.715 z +1.02
+   both corrected, DR3 zero point -0.03 assumed  obs -3.781 z +0.97
+
+--- the two transits that are empty in DR4 (NSL-geometry scan angles; pf from own ephemeris) ---
+   2016.321: candidates psi -31.5 pf +0.368, psi 22.7 pf -0.368
+   2014.786: candidates psi 137.2 pf +0.609, psi -141.7 pf -0.609
+DR3 window 26 transits + empties (2016.321 psi -31, 2014.786 psi 137)  [n draws 400]
+   d_parallax pred p2.5   -6.935 p16   -6.665 p50   -6.401 p84   -6.125 p97.5   -5.737 | obs   -3.763 den 1.216 z +2.17 (z0 -3.17)
+   d_pmra     pred p2.5   -3.184 p16   -2.592 p50   -1.990 p84   -1.424 p97.5   -0.921 | obs   -7.249 den 1.430 z -3.68 (z0 -5.55)
+   d_pmdec    pred p2.5    6.143 p16    6.452 p50    6.914 p84    7.390 p97.5    7.819 | obs    6.485 den 0.988 z -0.43 (z0 +7.46)
+   AEN proxy p2.5 8.509 p5 8.580 p16 8.756 p50 8.983 p84 9.241 p97.5 9.450; band [4.255, 18.900]; chi2 18.42; verdict N
+RUN D (DR2 window) 14 transits + empties (2016.321 psi -31, 2014.786 psi 137)  [n draws 400]
+   d_parallax pred p2.5   -1.173 p16   -0.874 p50   -0.480 p84   -0.065 p97.5    0.343 | obs   -1.112 den 0.949 z -0.67 (z0 -1.30)
+   d_pmra     pred p2.5  -19.320 p16  -17.882 p50  -16.744 p84  -15.556 p97.5  -13.926 | obs  -13.490 den 2.228 z +1.46 (z0 -7.10)
+   d_pmdec    pred p2.5  -28.469 p16  -27.393 p50  -26.244 p84  -25.245 p97.5  -24.363 | obs  -18.850 den 1.934 z +3.82 (z0 -11.72)
+   AEN proxy p2.5 1.922 p5 2.012 p16 2.241 p50 2.615 p84 2.974 p97.5 3.287; band [0.961, 6.574]; chi2 17.19; verdict C
+DR3 window 26 transits + empties (2016.321 psi -31, 2014.786 psi -142)  [n draws 400]
+   d_parallax pred p2.5   -4.596 p16   -4.402 p50   -4.129 p84   -3.882 p97.5   -3.514 | obs   -3.763 den 1.214 z +0.30 (z0 -3.17)
+   d_pmra     pred p2.5   -8.534 p16   -8.090 p50   -7.522 p84   -6.944 p97.5   -6.503 | obs   -7.249 den 1.425 z +0.19 (z0 -5.55)
+   d_pmdec    pred p2.5    5.671 p16    5.967 p50    6.358 p84    6.753 p97.5    7.145 | obs    6.485 den 0.954 z +0.13 (z0 +7.46)
+   AEN proxy p2.5 9.132 p5 9.237 p16 9.387 p50 9.644 p84 9.904 p97.5 10.158; band [4.566, 20.316]; chi2 0.14; verdict S
+RUN D (DR2 window) 14 transits + empties (2016.321 psi -31, 2014.786 psi -142)  [n draws 400]
+   d_parallax pred p2.5   -1.342 p16   -1.085 p50   -0.808 p84   -0.490 p97.5   -0.183 | obs   -1.112 den 0.909 z -0.33 (z0 -1.30)
+   d_pmra     pred p2.5  -18.367 p16  -17.264 p50  -15.792 p84  -14.597 p97.5  -13.282 | obs  -13.490 den 2.321 z +0.99 (z0 -7.10)
+   d_pmdec    pred p2.5  -23.500 p16  -22.720 p50  -21.887 p84  -20.928 p97.5  -20.165 | obs  -18.850 den 1.842 z +1.65 (z0 -11.72)
+   AEN proxy p2.5 2.308 p5 2.411 p16 2.652 p50 2.942 p84 3.237 p97.5 3.558; band [1.154, 7.116]; chi2 3.82; verdict C
+DR3 window 26 transits + empties (2016.321 psi 23, 2014.786 psi 137)  [n draws 400]
+   d_parallax pred p2.5   -5.357 p16   -5.086 p50   -4.802 p84   -4.455 p97.5   -4.059 | obs   -3.763 den 1.227 z +0.85 (z0 -3.17)
+   d_pmra     pred p2.5   -3.626 p16   -3.047 p50   -2.444 p84   -1.867 p97.5   -1.382 | obs   -7.249 den 1.432 z -3.36 (z0 -5.55)
+   d_pmdec    pred p2.5    6.254 p16    6.561 p50    7.029 p84    7.516 p97.5    7.931 | obs    6.485 den 0.992 z -0.55 (z0 +7.46)
+   AEN proxy p2.5 9.454 p5 9.533 p16 9.738 p50 10.023 p84 10.317 p97.5 10.571; band [4.727, 21.142]; chi2 12.28; verdict N
+RUN D (DR2 window) 14 transits + empties (2016.321 psi 23, 2014.786 psi 137)  [n draws 400]
+   d_parallax pred p2.5   -1.889 p16   -1.506 p50   -1.087 p84   -0.626 p97.5   -0.125 | obs   -1.112 den 0.965 z -0.03 (z0 -1.30)
+   d_pmra     pred p2.5  -16.347 p16  -14.978 p50  -13.774 p84  -12.543 p97.5  -11.303 | obs  -13.490 den 2.257 z +0.13 (z0 -7.10)
+   d_pmdec    pred p2.5  -28.299 p16  -27.239 p50  -25.998 p84  -25.009 p97.5  -23.951 | obs  -18.850 den 1.957 z +3.65 (z0 -11.72)
+   AEN proxy p2.5 1.670 p5 1.787 p16 2.018 p50 2.399 p84 2.774 p97.5 3.055; band [0.835, 6.110]; chi2 13.35; verdict C
+DR3 window 26 transits + empties (2016.321 psi 23, 2014.786 psi -142)  [n draws 400]
+   d_parallax pred p2.5   -2.948 p16   -2.719 p50   -2.433 p84   -2.128 p97.5   -1.769 | obs   -3.763 den 1.222 z -1.09 (z0 -3.17)
+   d_pmra     pred p2.5   -9.234 p16   -8.788 p50   -8.226 p84   -7.645 p97.5   -7.203 | obs   -7.249 den 1.425 z +0.69 (z0 -5.55)
+   d_pmdec    pred p2.5    5.883 p16    6.195 p50    6.576 p84    6.965 p97.5    7.348 | obs    6.485 den 0.951 z -0.10 (z0 +7.46)
+   AEN proxy p2.5 9.999 p5 10.074 p16 10.278 p50 10.589 p84 10.850 p97.5 11.173; band [5.000, 22.346]; chi2 1.66; verdict S
+RUN D (DR2 window) 14 transits + empties (2016.321 psi 23, 2014.786 psi -142)  [n draws 400]
+   d_parallax pred p2.5   -1.878 p16   -1.587 p50   -1.259 p84   -0.889 p97.5   -0.525 | obs   -1.112 den 0.927 z +0.16 (z0 -1.30)
+   d_pmra     pred p2.5  -15.520 p16  -14.538 p50  -13.223 p84  -11.937 p97.5  -10.723 | obs  -13.490 den 2.303 z -0.12 (z0 -7.10)
+   d_pmdec    pred p2.5  -24.872 p16  -24.138 p50  -23.209 p84  -22.207 p97.5  -21.504 | obs  -18.850 den 1.876 z +2.32 (z0 -11.72)
+   AEN proxy p2.5 2.137 p5 2.255 p16 2.481 p50 2.759 p84 3.030 p97.5 3.335; band [1.068, 6.669]; chi2 5.44; verdict C
+RUN D as the test agent ran it: DR2 window, 12 usable transits  [n draws 400]
+   d_parallax pred p2.5   -1.029 p16   -0.725 p50   -0.297 p84    0.121 p97.5    0.571 | obs   -1.112 den 0.957 z -0.85 (z0 -1.30)
+   d_pmra     pred p2.5  -19.680 p16  -18.071 p50  -16.632 p84  -15.301 p97.5  -13.757 | obs  -13.490 den 2.351 z +1.34 (z0 -7.10)
+   d_pmdec    pred p2.5  -29.534 p16  -28.318 p50  -27.242 p84  -25.940 p97.5  -25.104 | obs  -18.850 den 2.000 z +4.20 (z0 -11.72)
+   AEN proxy p2.5 1.293 p5 1.406 p16 1.671 p50 2.062 p84 2.434 p97.5 2.735; band [0.647, 5.470]; chi2 20.11; verdict C
+
+--- leave one visit out (primary sampling) ---
+   drop visit 2015.227 (2 tr): z -5.47 -8.37 -7.28  AEN p50 6.56  verdict C
+   drop visit 2015.295 (2 tr): z +3.75 +3.32 -7.06  AEN p50 7.42  verdict C
+   drop visit 2015.672 (2 tr): z +1.14 -1.98 -1.86  AEN p50 9.26  verdict S
+   drop visit 2015.752 (2 tr): z +3.92 -3.28 +0.49  AEN p50 8.52  verdict N
+   drop visit 2015.813 (2 tr): z +0.02 -1.54 -0.75  AEN p50 8.85  verdict S
+   drop visit 2016.182 (1 tr): z +0.57 -1.86 -1.53  AEN p50 8.91  verdict S
+   drop visit 2016.268 (1 tr): z +3.19 -2.35 -1.14  AEN p50 6.72  verdict N
+   drop visit 2016.701 (1 tr): z +0.27 -2.51 -1.87  AEN p50 8.85  verdict S
+   drop visit 2016.793 (1 tr): z +1.57 -1.31 -1.79  AEN p50 8.87  verdict S
+   drop visit 2016.837 (2 tr): z +0.70 -2.19 -1.96  AEN p50 9.19  verdict S
+   drop visit 2017.211 (1 tr): z +1.00 -1.87 -1.71  AEN p50 9.00  verdict S
+   drop visit 2017.313 (3 tr): z -1.94 +3.21 +2.03  AEN p50 8.08  verdict N
+   drop visit 2017.341 (4 tr): z +1.12 -2.81 -0.16  AEN p50 9.72  verdict S
+   tally {'C': 2, 'S': 8, 'N': 3}

@@ -1,0 +1,33 @@
+reference point 90.14736550250278 29.248579249316382 ; catalogue (DR4 orbital solution) position minus reference point at J2017.5: dRA* 0.323 +- 0.997, dDec -5.372 +- 1.418 mas
+used CCD observations: 486 (catalogue astrometric_n_good_obs_al 460, n_obs 487)
+
+== 1. single-star 5p fits (no orbit), weights 1/(sigma^2+jit^2), jit = 0.760
+  w = da* sin psi + dd cos psi + plx*pf (adopted)         off (-0.39, -0.58)  pmra 90.958+-0.273  pmdec -99.065+-0.226  plx 7.661+-0.426 chi2 2864.1
+  w = da* cos psi + dd sin psi + plx*pf (swapped axes)    off (-0.58, -0.39)  pmra -99.065+-0.226  pmdec 90.958+-0.273  plx 7.661+-0.426 chi2 2864.1
+  adopted but plx * (-pf)                                 off (-0.39, -0.58)  pmra 90.958+-0.273  pmdec -99.065+-0.226  plx -7.661+-0.426 chi2 2864.1
+  adopted, weights 1/sigma^2 (note 7 single-star check): off (-0.41, -0.59)  pmra 90.937+-0.267  pmdec -99.046+-0.221  plx 7.725+-0.416 chi2 2985.5
+
+== 2. catalogue orbit subtracted, 5p fit (z = (fit - catalogue)/catalogue error for plx, pmra, pmdec)
+  catalogue Thiele-Innes (classical formulae): A -10.245 B -9.242 F 12.990 G 2.835
+  classical Tp rel. J2016.0: off (-2.37, -2.02)  pmra 90.083+-0.273  pmdec -98.605+-0.226  plx 4.314+-0.426 chi2 9262.3  z(plx,pmra,pmdec) = -10.96 -9.56 +0.55  off-cat (-2.69, 3.35)
+  classical Tp rel. J2017.5: off (0.12, -5.04)  pmra 93.744+-0.273  pmdec -98.753+-0.226  plx 10.201+-0.426 chi2 607.3  z(plx,pmra,pmdec) = -0.16 -0.25 +0.05  off-cat (-0.20, 0.33)
+  classical Tp rel. J2010.0: off (1.43, -7.38)  pmra 94.864+-0.273  pmdec -98.281+-0.226  plx 8.584+-0.426 chi2 1785.8  z(plx,pmra,pmdec) = -3.13 +2.60 +1.64  off-cat (1.11, -2.00)
+  swapped   Tp rel. J2016.0: off (-3.49, 0.13)  pmra 92.447+-0.273  pmdec -99.662+-0.226  plx 2.551+-0.426 chi2 7269.1  z(plx,pmra,pmdec) = -14.19 -3.55 -3.00  off-cat (-3.81, 5.51)
+  swapped   Tp rel. J2017.5: off (-0.28, -4.34)  pmra 91.600+-0.273  pmdec -97.463+-0.226  plx 11.456+-0.426 chi2 1746.3  z(plx,pmra,pmdec) = +2.14 -5.70 +4.38  off-cat (-0.61, 1.03)
+  swapped   Tp rel. J2010.0: off (-0.57, -3.44)  pmra 93.769+-0.273  pmdec -97.138+-0.226  plx 8.657+-0.426 chi2 2969.7  z(plx,pmra,pmdec) = -2.99 -0.19 +5.47  off-cat (-0.90, 1.93)
+  flipped   Tp rel. J2016.0: off (1.58, 0.86)  pmra 91.833+-0.273  pmdec -99.526+-0.226  plx 11.008+-0.426 chi2 1154.6  z(plx,pmra,pmdec) = +1.32 -5.11 -2.54  off-cat (1.26, 6.23)
+  flipped   Tp rel. J2017.5: off (-0.90, 3.88)  pmra 88.172+-0.273  pmdec -99.378+-0.226  plx 5.120+-0.426 chi2 9656.0  z(plx,pmra,pmdec) = -9.48 -14.42 -2.04  off-cat (-1.22, 9.25)
+  flipped   Tp rel. J2010.0: off (-2.21, 6.21)  pmra 87.052+-0.273  pmdec -99.850+-0.226  plx 6.738+-0.426 chi2 8631.1  z(plx,pmra,pmdec) = -6.51 -17.27 -3.63  off-cat (-2.53, 11.59)
+
+== 3. linear fit: 5p + coefficients of [X sin psi, Y sin psi, X cos psi, Y cos psi] at catalogue P, e, Tp
+  Tp rel. J2016.0: chi2 617.6; 5p: off (2.98, -0.97)  pmra 93.196+-0.315  pmdec -99.150+-0.234  plx 10.682+-0.449
+     fitted coef on X sin, Y sin, X cos, Y cos: 8.21+-0.56 0.72+-0.61 14.66+-0.34 -6.48+-0.36
+     classical expects (B, G, A, F) = (-9.24, 2.83, -10.25, 12.99); swapped expects (A, F, B, G) = (-10.25, 12.99, -9.24, 2.83)
+  Tp rel. J2017.5: chi2 604.8; 5p: off (0.32, -5.31)  pmra 93.655+-0.310  pmdec -98.770+-0.234  plx 10.247+-0.446
+     fitted coef on X sin, Y sin, X cos, Y cos: -8.60+-0.60 2.91+-0.57 -10.59+-0.36 12.80+-0.37
+     classical expects (B, G, A, F) = (-9.24, 2.83, -10.25, 12.99); swapped expects (A, F, B, G) = (-10.25, 12.99, -9.24, 2.83)
+
+== 4. Tp scan (linear TI fit at catalogue P, e), chi2 vs absolute Tp
+  best Tp_abs 2457556.0 (JD), chi2 604.7
+  catalogue Tp -358.55 rel. J2016.0 -> JD 2457030.4 (folded into scan range), i.e. -525.6 d from the scan minimum (Tp error 62.3 d)
+  catalogue Tp -358.55 rel. J2017.5 -> JD 2457578.3 (folded into scan range), i.e. 22.3 d from the scan minimum (Tp error 62.3 d)

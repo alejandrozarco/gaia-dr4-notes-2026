@@ -1,0 +1,97 @@
+Deviation and interpretation log, lane n7dr3_20261221 (rule.txt sha256 3dead5c7838ab77978e647fca879dd7330dad2021febca85d4b44c4d331a901a, hash checked 13:49Z file time, re-checked at start).
+Each entry is written before the outcome it affects is computed. Times UTC.
+
+2026-12-21T13:58Z (written after the DR3/DR2 row queries and the listing of transits, before any fit, decode or simulation)
+
+E1 Sampling (primary). The DR4 epoch file has 58 transits; 2 of them (obs. years 2014.786 and 2016.321, both inside the DR3
+   window) have no finite CCD value at all (no abscissa, no scan angle, no parallax factor), so they cannot be used. The other
+   24 transits inside the DR3 window all have CCD observations with used_by_agis_al = true. Primary sampling = these 24 transits.
+   (24 equals DR3's astrometric_matched_transits; DR3 n_good_obs_al = 208, DR4 used CCD observations in the window = 211.)
+   Per transit: time = mean of the used CCD times (barycentric, obs_time_tcb + obs_time_bary_corr, for the orbit phase and the
+   pm term); scan angle = circular mean of the used CCD angles; parallax factor = the transit's parallax_factor_al. Window membership
+   by obs_time_tcb (no barycentric correction); the nearest transits are 82 d and 23 d from the window edges, so TCB/UTC makes no
+   difference. Interpretation, not a deviation.
+
+E2 Correlations. The row gives a 66-element correlation vector (12 parameters). The archive's own column descriptions
+   (TAP_SCHEMA, out/dr4_nss_tbo_column_descriptions.csv) say "upper triangle, column-major" and bit_index = "boolean mask for the
+   fields in the correlation matrix" (8191 = 13 bits for 12 parameters), but not the order of the seven orbital parameters, and no
+   DR4 documentation can be read here (no downloads, no web quota). The first ten entries equal gaia_source's ten astrometric
+   correlations (ra, dec, parallax, pmra, pmdec). Procedure fixed now: decode the order of the seven Campbell parameters
+   (P, t_periastron, e, i, omega, Omega, a0) by comparing the catalogue matrix with the correlation matrix of the same model fitted
+   to the DR4 epoch data (Jacobian at the catalogue values, used CCD observations, weights 1/(sigma^2 + 0.760^2), DPAC's jitter),
+   over all 5040 orders. Accept the decode only if (a) the rms difference over the 56 entries that involve an orbital parameter is
+   <= 0.15 for the best order, (b) the second-best order has an rms at least 1.5 times larger, unless it differs from the best only
+   by swapping two parameters whose correlation with each other is |r| >= 0.98 (then the swap changes nothing material and is
+   reported). If accepted: primary draws are multivariate normal in the seven orbital parameters (their 7x7 block); otherwise
+   independent normals as in bare_deep orbit.py. Either way the other choice is reported as a sensitivity line (not the headline).
+   DR4's five astrometric parameters are not drawn: DR4 single-star motion is the reference and the rule's z puts sigma_DR4 in the
+   denominator; the correlation between the DR4 parallax/pm and the orbit parameters is therefore not propagated (limit, stated).
+   Draws follow orbit.py otherwise: e clipped to [0, 0.98], draws with a0 <= 0, P <= 0 or parallax <= 0 dropped.
+
+E3 Parallax bias. -0.0476 mas (gaia_source tentative_parallax_bias) is subtracted from the drawn parallax as in orbit.draws / note 7.
+   It does not enter the along-scan displacement (a0 is angular), so it has no effect on any predicted quantity. Observed
+   differences use DR4 parallax 10.290 as the rule states (no zero-point applied to DR3 or DR4). Not a deviation.
+
+E4 Fit and reference epoch. 5 parameters (two offsets, pmra, pmdec, parallax), equal weights, tau = (barycentric JD - 2457389.0)/365.25
+   (J2016.0 as in t4_dr3sim.py); the parallax column is the transit's parallax_factor_al from the file (primary, B, D) or the
+   t4_dr3sim.py Earth-ephemeris factor (C). AEN proxy = sqrt(mean(res^2) * ntr/(ntr-5)), as t4_dr3sim.py. RNG seed 20261221 for the
+   orbit draws (the same draw set is used for primary, C and D so that only the sampling differs).
+
+E5 Run B reference. The no-2016 orbit and its barycentric parallax/pm come from one fit, so for B the reference is that fit's own
+   parallax and pm (observed = DR3 minus B-refit values; sigma_DR4 replaced by the B-refit errors). For a like-for-like comparison the
+   same code is also run on all data (note 7's all-data refit, "B0"), and B is also reported with the catalogue reference (variant).
+   B draws: 400 from the multivariate normal of (A, B, F, G, P, e, T0) of the refit, covariance from the numerical Jacobian of the full
+   12-parameter model with fold_test.py's weights and jitter; photocentre from the refit Thiele-Innes constants directly.
+   B's fit must reproduce fold_test.py's printed "all" and "drop 2016" lines (data file 10) before it is used.
+   chi2 = sum z^2 over the three differences, compared between the catalogue orbit (primary) and B (rule).
+
+E6 Run C. N = round(208/9) = 23 transits, times uniform in the DR3 window, scan angles uniform in [0, 2 pi), parallax factors from
+   astropy's built-in Earth ephemeris as in t4_dr3sim.py (no download; IERS auto-download switched off), a fresh sampling for every
+   orbit draw (t4_dr3sim.py NSAMP = 1). Same orbit draws as the primary. Validation of this machinery: its parallax factors at the
+   real transit times and scan angles are compared with the file's parallax_factor_al.
+
+E7 Run D. DR2 has a 5-parameter solution (astrometric_params_solved 31), so D is run: DR4 transits in JD 2456863.9375-2457531.5 with
+   data (12 of 14; the same 2 empty transits), observed = DR2 minus DR4 catalogue, DR2 errors from the queried row, DR2 AEN = 0.0
+   as published. Same thresholds as the rule (the AEN = 0 of DR2 is reported as it is; DR2's excess noise is known to be computed
+   differently, a limit, not a reason to change the threshold).
+
+E8 Validation criteria (task text): V1 5p fit after subtracting the catalogue orbit (central values) on all used DR4 CCD
+   observations, weights 1/(sigma^2 + 0.760^2): parallax, pmra, pmdec each within 1 catalogue sigma of 10.290, 93.842, -98.769
+   (variants reported: per-transit averages with equal weights; note 7's jitter 2.25 mas). V2 5p-only fit, weights 1/sigma^2 (as
+   note 7): parallax near 7.7 mas (note 7: 7.725). If V1 fails, conventions are investigated before any simulation.
+
+E9 Extra (not in the rule, no threshold, reported separately): the 5-parameter fit of the real DR4 abscissae of the 24 DR3-window
+   transits (per-transit means, equal weights; and CCD-level with weights), compared with DR3's published values.
+
+2026-12-21T14:08Z (after validation and the decode, before any simulation)
+V  Validation passed (out/validation.txt): V1 with the catalogue orbit subtracted, parallax/pmra/pmdec are -0.16, -0.25, +0.05
+   catalogue sigmas from the catalogue values (chi2 607 against 2985 without the orbit; the orbit with the wrong sign gives
+   parallax 5.12 and chi2 9656); V2 reproduces note 7's single-star fit exactly (parallax 7.725); V3 run C's parallax factors agree with
+   the file's to 0.004 rms (scale 1.009, L2). No convention change needed.
+E2' Decode accepted (out/decode_corr.txt): catalogue slots 5..11 = a0, omega, Omega, inc, e, P, Tp (rms 0.015 against the refit's
+   matrix; the runner-up, rms 0.019, only swaps omega and Tp, which correlate at r = 0.997). Primary draws therefore use the decoded
+   7x7 block (out/corr_decoded_C7.txt); independent draws are the sensitivity line. This is an inference from the data, not from DPAC
+   documentation (none readable here): stated as such in the results.
+
+2026-12-21T14:16Z (after the primary, C, D and B outputs had been read)
+E10 Extra sensitivity, added after seeing the results (so labelled as post hoc; no threshold, headline unchanged): DR3's own transit set
+   is not known here (DR3 had 24 matched transits; DR4 has 24 usable plus 2 empty ones in the window, one of them in 2014.79, which
+   DR3 may have used). To show how much the primary z values depend on the exact transit set, the primary is repeated leaving out
+   one visit (transits closer than 1 d) at a time, with the same orbit draws.
+E11 Note on run B's draws (post hoc remark, no change made): B and B0 draw Thiele-Innes constants with (P, e, T0) from a linearized
+   covariance (fixed in E5); the T0-Thiele-Innes trade-off is a rotation, so the linear draws widen B's and B0's prediction spread
+   somewhat compared with the Campbell-parameter draws of the primary. B0 (all data, same code) is reported so that B is compared
+   like for like.
+
+2026-12-21T14:20Z
+E12 Extra, post hoc (no threshold): the two empty transits in the window (2014.786 and 2016.321) have masked scan angle, parallax
+   factor and abscissae in the DR4 file (transit_proc_flags -32208), so they cannot be added to any sampling; DR3 or DR2 may have used
+   them. For run D, the same E9-type fit of DR4's real abscissae in the DR2 window (CCD level, excess noise for chi2/dof = 1; per-transit
+   means) is added, to see whether DR4's own data in that window need an excess noise (DR2 published 0.0), and the leave-one-visit-out
+   of E10 is repeated for D.
+
+2026-12-21T14:07Z Correction of the entry times above: the headers "14:08Z", "14:16Z" and "14:20Z" were estimates typed when the entries
+   were written and are wrong (later than the real times). The order is right; the real times, from file modification times (UTC):
+   validation.txt 13:58:28, decode_corr.txt 13:59:06, entry "14:08Z" written about 13:59:30 to 14:00:30 and copied to enzo with the
+   launch of main_sim.py / runB.py (finished 14:01:08 and 14:03:07), entry "14:16Z" written about 14:04:30 (loo_visits.txt 14:05:04),
+   entry "14:20Z" written about 14:05:50 (extra_dr2.txt 14:06:02). Entry 1 ("13:58Z") was written before validation.txt (13:58:28).

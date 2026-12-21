@@ -1,0 +1,8 @@
+table_name,column_name,description,unit,datatype
+gaiadr4.nss_two_body_orbit,correlations,Vector form of the upper triangle of the correlation matrix (column-major ordered),,float
+gaiadr4.nss_two_body_orbit,inclination,Orbital inclination,deg,double
+gaiadr4.nss_two_body_orbit,arg_periastron,Argument of periastron,deg,double
+gaiadr4.nss_two_body_orbit,bit_index,boolean mask for the fields in the correlation matrix,,long
+gaiadr4.nss_two_body_orbit,pos_ascending_node,Position angle of the ascending node,deg,double
+gaiadr4.nss_two_body_orbit,semi_major_axis,Angular semi-major axis of the photocentre or of the variable component,mas,double
+gaiadr4.nss_two_body_orbit,t_periastron,Periastron epoch,d,double

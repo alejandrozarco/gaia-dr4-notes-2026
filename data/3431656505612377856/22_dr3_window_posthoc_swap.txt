@@ -1,0 +1,21 @@
+visits 13 sizes [2, 2, 2, 2, 2, 1, 1, 1, 1, 2, 1, 3, 4]
+drop visit 5 (2016.182) add 2016.321 psi  -31: ntr 24 nvis 13 z +0.97 -1.98 -1.77 aen50 8.95 verdict S
+drop visit 5 (2016.182) add 2016.321 psi   23: ntr 24 nvis 13 z -0.47 -1.54 -1.94 aen50 9.97 verdict S
+drop visit 5 (2016.182) add 2014.786 psi  137: ntr 24 nvis 13 z +1.29 -3.40 -0.15 aen50 9.08 verdict N
+drop visit 5 (2016.182) add 2014.786 psi -142: ntr 24 nvis 13 z -0.48 +0.24 +0.47 aen50 9.78 verdict S
+drop visit 6 (2016.268) add 2016.321 psi  -31: ntr 24 nvis 13 z +3.46 -2.46 -1.30 aen50 6.79 verdict N
+drop visit 6 (2016.268) add 2016.321 psi   23: ntr 24 nvis 13 z +1.77 -1.94 -1.69 aen50 8.61 verdict S
+drop visit 6 (2016.268) add 2014.786 psi  137: ntr 24 nvis 13 z +3.94 -3.69 +0.04 aen50 6.94 verdict N
+drop visit 6 (2016.268) add 2014.786 psi -142: ntr 24 nvis 13 z +2.29 -0.30 +0.83 aen50 7.90 verdict S
+drop visit 7 (2016.701) add 2016.321 psi  -31: ntr 24 nvis 13 z +0.56 -2.63 -2.06 aen50 8.85 verdict S
+drop visit 7 (2016.701) add 2016.321 psi   23: ntr 24 nvis 13 z -0.69 -2.12 -2.29 aen50 9.95 verdict S
+drop visit 7 (2016.701) add 2014.786 psi  137: ntr 24 nvis 13 z +1.13 -4.13 -0.43 aen50 9.06 verdict N
+drop visit 7 (2016.701) add 2014.786 psi -142: ntr 24 nvis 13 z -0.75 -0.44 +0.10 aen50 9.72 verdict S
+drop visit 8 (2016.793) add 2016.321 psi  -31: ntr 24 nvis 13 z +1.79 -1.51 -1.97 aen50 8.90 verdict S
+drop visit 8 (2016.793) add 2016.321 psi   23: ntr 24 nvis 13 z +0.45 -1.07 -2.22 aen50 9.97 verdict S
+drop visit 8 (2016.793) add 2014.786 psi  137: ntr 24 nvis 13 z +2.42 -2.82 -0.43 aen50 9.05 verdict S
+drop visit 8 (2016.793) add 2014.786 psi -142: ntr 24 nvis 13 z +0.62 +0.88 +0.21 aen50 9.77 verdict S
+drop visit 10 (2017.211) add 2016.321 psi  -31: ntr 24 nvis 13 z +1.38 -2.16 -1.81 aen50 8.99 verdict S
+drop visit 10 (2017.211) add 2016.321 psi   23: ntr 24 nvis 13 z -0.15 -1.34 -2.23 aen50 10.05 verdict S
+drop visit 10 (2017.211) add 2014.786 psi  137: ntr 24 nvis 13 z +2.00 -3.77 -0.21 aen50 9.17 verdict N
+drop visit 10 (2017.211) add 2014.786 psi -142: ntr 24 nvis 13 z -0.19 +0.62 +0.12 aen50 9.87 verdict S
