@@ -136,6 +136,24 @@ in the WISE zero point (`images/drv_wise.py`) was fixed (W1 and W2 change by 0.2
 the evidence figure was redrawn after errors in two panels; and the time of J. Gagne's list relative to note 1 was
 corrected. Points that could not be re-derived from the repository were not added.
 
+**Update after release (note 7, 2026-12-21).** Under the owner's direction, a Claude model tested whether Gaia DR3's
+single-star parallax and proper motion of the source are what the DR4 orbit predicts for DR3's own observations. The decision
+rule was written down, and its SHA-256 recorded locally, before any simulation of the source was run (data files 12 and 13; the
+hash was not timestamped by an outside service); interpretations and deviations were logged before the results they affect
+(`deviations_log.txt` in data folder 20), and the checks and arguments added after the results had been seen are labelled as
+such in the note. A separate run of a Claude model then wrote its own code for the test, without using the code of the test
+run, reproduced the numbers and tried to change the outcome; it had seen the test's results, and it also found that the DR2
+comparison lacks two transits that DR2 used, which the test run had not noticed. A reviewing run of a Claude model checked the
+draft against the stored files and the search records before release; it added one check after the results (samplings that keep
+DR3's counts with one transit exchanged; data file 22, `dr3_window_posthoc/swap.py`), and its findings led to corrections of
+the draft's credits and search summary. Before release the scripts of all three runs were run again from the files of this
+repository and reproduced the stored outputs (one line that the check had added to an output by a separate command is noted in
+the scripts README). Runs of a Claude model searched again for records of the source on 2026-12-21; the later listings found
+are credited in the note. Corrections during the work: three entry times in the deviation log were typed later than the real
+times and were corrected in the log from the file times; the validation script did not start under its original name (a clash
+with a system module) and was renamed before any result came from it. The order of the orbital parameters in DPAC's correlation
+vector is not documented in the archive; it was inferred from the data, with acceptance criteria fixed before the inference.
+
 **Note 11 (Gaia DR4 5481734177988936576 = TOI-4505, added 2026-12-09).** TOI-4505.01 was flagged on 2026-12-07 by runs of
 a Claude model that searched TESS objects of interest for slow changes of transit duration, with the selection rule and its
 threshold written down before the search and calibrated on null copies of the same light curves. Further runs on 2026-12-08
