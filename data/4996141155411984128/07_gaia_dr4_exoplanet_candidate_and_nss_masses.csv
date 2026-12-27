@@ -1,0 +1,2 @@
+source_id,gaia_candidate_id,origin,solution_type,solution_id,m1,m1_lower,m1_upper,m2_lower,m2_upper,fluxratio_lower,fluxratio_upper,combination_method,m1_ref,flag,exoplanet_candidate_hrd_proba,lowmass_candidate_hrd_proba
+4996141155411984128,Gaia-ASOI-04740,ExoProba,Orbital,4329405996008407073,0.05,0.025,0.075,0.0014488695,0.08433096,0.0,1.0,ORBITAL_M1,LowMass,P,0.5,0.5

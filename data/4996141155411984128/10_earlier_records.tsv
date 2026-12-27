@@ -1,0 +1,283 @@
+kind	record	what it holds
+orbit or masses of the pair, or an analysis of the 717-d signal	Golimowski, Minniti, Henry & Ford 2006, AAS 208, 05.04; Cool Stars 14, abstract 262; 2007, IAU Symp. 240, 329 (poster)	preliminary relative orbit from HST and VLT/NACO images to 2005 Nov: P 4.0981 +- 0.3124 yr, e 0.055 +- 0.063, a 91.4 +- 4.4 mas, i 54.3 +- 6.7 deg, total 0.100 +- 0.026 Msun (parallax 76.86 mas); with an assumed 3:2 mass ratio 0.060 +- 0.016 and 0.040 +- 0.010 Msun
+orbit or masses of the pair, or an analysis of the 717-d signal	Gaia Collaboration 2026, arXiv:2612.15775, and gaiadr4.nss_two_body_orbit, gaia_exoplanet_candidates (Gaia-ASOI-04740), nss_masses, spurious_signal, gbms_multiples (DPAC)	717-d orbit of the light centre, attributed to the known pair; false positive as a planet; pairs BC with A
+orbit or masses of the pair, or an analysis of the 717-d signal	Zer0codestuff/exploringtheuniverse (GitHub; read at 6a9100ae8379, 2026-12-23, and 4f2a3371c727, 2026-12-24, where only wording had changed)	own search of the DR4 epochs: 716 d; explains the signal as a near-equal pair; reports the second star in the Gaia windows; data files since commit aeadf55 (2026-12-23 04:37 UT) hold a relative track of an equal pair, P 715.83 d, e 0.521, 64.9 mas (57.96 mas in a second file), its size set by an assumed mass
+orbit or masses of the pair, or an analysis of the 717-d signal	OpenOrbit (El-Badry et al. 2026, arXiv:2612.30798)	own DR4 light-centre orbit: P 716.4 +- 10.3 d, e 0.459, 2.127 mas, i 42.8 deg
+orbit or masses of the pair, or an analysis of the 717-d signal	GAMS triage catalogue (Shahaf et al. 2026, arXiv:2612.15890)	both DPAC solutions listed, status no_m1, no class
+orbit or masses of the pair, or an analysis of the 717-d signal	TheWingTheWong/wobble (GitHub)	automatic refit of the DR4 epochs: 715.7 +- 5.5 d; no word on the pair
+orbit or masses of the pair, or an analysis of the 717-d signal	exoplanet.eu, GJ 1001 B and GJ 1001 C (updated 2024-07-01)	listed as planets of 60 +- 16 and 40 +- 10 MJup, C with P 1460 d; cites the 2007 poster
+orbit or masses of the pair, or an analysis of the 717-d signal	An-Axolotl/Planets-Of-Interest (GitHub)	DR4 candidate marked doubtful because of the close pair; takes GJ 1001 C over from exoplanet.eu
+orbit or masses of the pair, or an analysis of the 717-d signal	CadeSummers/Hybrasil (GitHub)	DR4 candidate held; host is a brown dwarf in its words
+orbit or masses of the pair, or an analysis of the 717-d signal	reery/Star-View (GitHub)	DPAC orbit and masses, resolved pair from Golimowski et al.; quotes the 2007 masses without adopting them
+orbit or masses of the pair, or an analysis of the 717-d signal	phillippro/Gaia-DR4 (GitHub; folder brown-dwarfs/moons, commit 2fcefe113f69 of 2026-12-25 03:42 UT)	refit of the 108 DR4 transits: circular orbit 710.7 d, 2.10 mas; with the DPAC shape 716.8 d. The 4.10-yr imaging period fits less well (gain 139 against 474), half of it, 748.8 d, better (455). A comment in its code says that a harmonic should not be identified without a resolved orbit. Search for a further signal with the orbit taken out: strongest peak 5.06 d, not significant. No relative orbit, no total mass
+orbit or masses of the pair, or an analysis of the 717-d signal	derek/transit-trials (GitHub)	A-BC as a wide pair; velocity search of A
+orbit or masses of the pair, or an analysis of the 717-d signal	zhang2023-byte/my-skills (GitHub)	named as an L+L pair
+orbit or masses of the pair, or an analysis of the 717-d signal	Klein, Zenodo 25022731	motion test between DR2 and DR3: moves, orbit too uncertain; mass not computable
+orbit or masses of the pair, or an analysis of the 717-d signal	matthewjohnpayne/BSU422_unsolved (GitHub)	teaching table with 0.040 (B), 0.040 (C) and 0.234 (A) Msun, no source given
+catalogue or paper	Washington Double Star Catalog	GKI 2 Ba,Bb and ERO 1 AB, no orbit
+catalogue or paper	Multiple Star Catalog (Tokovinin)	Ba,Bb with an estimated period of about 3.2 yr
+catalogue or paper	UltracoolSheet	separation, no orbit
+catalogue or paper	SIMPLE-AstroDB (GitHub SIMPLE-AstroDB/SIMPLE-db)	no orbit or mass
+catalogue or paper	CNS5 (Golovin et al. 2023)	CNS5 11 (BC) and 12 (A)
+catalogue or paper	Gaia Catalogue of Nearby Stars (2021)	both sources
+catalogue or paper	Pope et al. 2013	HST 2004 image: 84.6 +- 0.2 mas
+catalogue or paper	Factor & Kraus 2022, 2023	same image: 83.2 +- 0.5 mas; masses from models
+catalogue or paper	Reid et al. 2006	HST 2004 image; masses from models
+catalogue or paper	Dupuy & Liu 2012	flux ratios of 2004
+catalogue or paper	Destriez et al. 2026 (arXiv:2610.31006)	3.5 sigma astrometric excess of A
+catalogue or paper	Beiler et al. 2026 (arXiv:2612.01620)	listing
+catalogue or paper	Basri et al. 2000	no lithium, v sin i
+catalogue or paper	Leggett et al. 2002	temperature
+catalogue or paper	Tokovinin 2008	estimated masses 0.06 + 0.06 and period, from the separation
+catalogue or paper	Liu, Dupuy & Leggett 2010	estimated period about 3 yr, model mass ratio 0.99
+catalogue or paper	Blake et al. 2010	four blended velocities
+catalogue or paper	Seifahrt et al. 2010	one blended velocity
+catalogue or paper	Dieterich et al. 2014	parallax of BC 77.02 +- 2.07 mas; repeats 0.10 Msun
+catalogue or paper	Filippazzo et al. 2015	luminosity of the pair
+catalogue or paper	Faherty et al. 2020	estimated masses
+catalogue or paper	Kirkpatrick et al. 2021	parallax
+catalogue or paper	Suarez & Metchev 2022	Spitzer spectrum
+catalogue or paper	Baig et al. 2024 (arXiv:2408.07024)	DR3 parallaxes
+catalogue or paper	Kao & Pineda 2025 (arXiv:2403.08860)	radio non-detection
+catalogue or paper	Winters et al. 2026 (arXiv:2602.00382)	velocities of A
+catalogue or paper	Jano-Munoz et al. 2026 (arXiv:2610.19902)	light curves
+catalogue or paper	LeBlanc et al. 2026 (arXiv:2609.17729)	A with its wide companion
+catalogue or paper	Unwin et al. 2008	target for the SIM mission; period of about 4 yr
+catalogue or paper	Bouy et al. 2008	names the monitoring programme of Golimowski et al.
+catalogue or paper	Dieterich et al. 2012	work under way on the parallax and on dynamical masses of the pair
+catalogue or paper	Theses of Day-Jones 2009, Stumpf 2010 and Manjavacas 2015	mention of the pair; no orbit
+catalogue or paper	Database of Ultracool Parallaxes (copy of the 2016 table)	parallax only
+catalogue or paper	SUPERWIDE catalogue	A with BC as a wide pair
+catalogue or paper	stellarcatalog.com	page on the system
+catalogue or paper	andys.fandom.com, page "Luyten 362-29 System"	page on the system
+GitHub, target table for DR4 orbits of ultracool binaries	FerSophia/GaiaDR4Orbits	one row of 177; no orbit of the pair (last change seen 2026-11-29)
+GitHub, copies of the DR4 candidate row	tothur/galaxylab	listing
+GitHub, copies of the DR4 candidate row	chrissotraidis/astrohunter	listing
+GitHub, copies of the DR4 candidate row	PDK05/exoplanet-hunting	listing; minimum mass of 482 Earth masses; not a rocky planet in its words
+GitHub, copies of the DR4 candidate row	torlakciksahin/seticommons	listing
+GitHub, copies of the exoplanet.eu entry	0rbitingZer0/ExoDiff	listing
+GitHub, copies of the exoplanet.eu entry	RichardScottOZ/Exoplanet-compilation	listing
+GitHub, copies of the exoplanet.eu entry	dsj1984/whatssettled-data	listing
+GitHub, copies of the exoplanet.eu entry	batistitooo/ExoInstruments	listing
+GitHub, copies of the exoplanet.eu entry	treis335/Exoplanets	listing
+GitHub, copies of the exoplanet.eu entry	jvanzand/dr4_sensitivity	listing
+GitHub, rows of BC or A	macrogrants/skydex	listing
+GitHub, rows of BC or A	Script-hpp/dr4cast	listing
+GitHub, rows of BC or A	Nsa-2026/skyshift	listing
+GitHub, rows of BC or A	JosephKarpinski/ASAS-SN	listing
+GitHub, rows of BC or A	JoaoDPassos/brown-dwarf-search	listing
+GitHub, rows of BC or A	j-faria/gaia-exoplanet-candidates	listing
+GitHub, rows of BC or A	lalygator/extrem	listing
+GitHub, rows of BC or A	OgetayKayali/vlotss-brown-dwarf-candidates	listing
+GitHub, rows of BC or A	dawnstrata/cold-neighbours-search	listing
+GitHub, rows of BC or A	PhilipHBevan/GalacticAtlas-Catalogues	listing
+GitHub, rows of BC or A	a2z-open/NASA	listing
+GitHub, rows of BC or A	lbillings-pixel/meet-the-neighbors	listing
+GitHub, rows of BC or A	maximbilan/gaia-dr4	listing
+GitHub, rows of BC or A	studioblaze/gaia-reise	listing
+GitHub, rows of BC or A	shikharsehgal1/tess-gaia-dr4-candidates	listing
+GitHub, rows of BC or A	Armanghavami/Gaia-DR4-red-dwarf-orbital-candidates	listing
+GitHub, rows of BC or A	barber5/gaia-dr4-extragalactic-planets	listing
+GitHub, rows of BC or A	rpinho/exotic-star-multiples-2026	listing
+GitHub, rows of BC or A	thesis09/night-sky	listing
+GitHub, rows of BC or A	Geri-Borbas-Shape/Gaia	listing
+GitHub, rows of BC or A	beyondthesky0099/Universe-sandbox	listing
+GitHub, rows of BC or A	3fon3fonov/exostriker	listing
+GitHub, rows of BC or A	alexmensch/stellata	listing
+GitHub, rows of BC or A	abergkvist/gaia-comoving-stars	listing
+GitHub, rows of BC or A	acilione/universe_visualizer	listing
+GitHub, rows of BC or A	AstroTaj91/gaia-wobble-sieve	listing
+GitHub, rows of BC or A	Ath0ms38/exoplanet-chaser	listing
+GitHub, rows of BC or A	hailleenvarela/exoplanetas-gaia	listing
+GitHub, rows of BC or A	YadurajManu/PlanetatyAnalysis	listing
+GitHub, rows of BC or A	savir18/STARMAP	listing
+GitHub, rows of BC or A	SpaceCanopus/stars	listing
+GitHub, rows of BC or A	PaulThiede/star-mapper	listing
+GitHub, rows of BC or A	disruptiveplanets/splash	listing
+GitHub, rows of BC or A	educrot/SPOCK	listing
+GitHub, rows of BC or A	educrot22/SPOCK_v2	listing
+GitHub, rows of BC or A	fredzannarbor/galax3d	listing
+GitHub, rows of BC or A	iangama/cosmos2	listing
+GitHub, rows of BC or A	visgl/loaders.gl	listing
+GitHub, rows of BC or A	BrownDwarf/ApJdataFrames	listing
+GitHub, rows of BC or A	XEphem/Catalogs	listing
+GitHub, rows of BC or A	XEphem/XEphem	listing
+GitHub, rows of BC or A	Vannadin/nearstars-db	listing
+GitHub, rows of BC or A	FrunkQ/star-system-generator	listing
+GitHub, rows of BC or A	electronicsbyjulie/alienorum	listing
+GitHub, rows of BC or A	GMBlackjack/GMsNotes	listing
+GitHub, rows of BC or A	balessi/astro-lists	listing
+GitHub, rows of BC or A	kelle/NIRTemplates_Manuscript	listing
+GitHub, rows of BC or A	suarezgenaro/seda	listing
+GitHub, rows of BC or A	julie-dujardin/space-map	listing
+GitHub, rows of BC or A	lonestarchaser/SED	listing
+GitHub, rows of BC or A	andycasey/orchestra	listing
+GitHub, rows of BC or A	TaTooKa/3dstarmap	listing
+GitHub, rows of BC or A	danwatt/bobiverse-3d	listing
+GitHub, rows of BC or A	jeromeheuze/roc-star-chart	listing
+GitHub, rows of BC or A	leogulus/Datavisualization	listing
+GitHub, rows of BC or A	Will-Cooper/targetlist-generator	listing
+GitHub, rows of BC or A	rsiverd/ultracool	listing
+GitHub, rows of BC or A	yohandarosa/Parallax-AI	listing
+GitHub, rows of BC or A	felsspat/solar-system	listing
+GitHub, rows of BC or A	pedro-fixingstuff/celestia-ultracool	listing
+GitHub, rows of BC or A	dovvnloading/Open-Space	listing: survey of HARPS velocities of A; takes over the exoplanet.eu entry
+GitHub, rows of BC or A	0100001001101111/skydex	listing
+GitHub, rows of BC or A	Belzedar94/skydex	listing
+GitHub, rows of BC or A	CubeJerry/skydex	listing
+GitHub, rows of BC or A	Legionof7/skydex	listing
+GitHub, rows of BC or A	dlab-anton/skydex	listing
+GitHub, rows of BC or A	krn17/skydex	listing
+GitHub, rows of BC or A	MichaelHunnekuhl/Local-Space-3D	listing
+GitHub, rows of BC or A	Neomelt/first-parsec	listing
+GitHub, rows of BC or A	RuzhenWong/known-universe	listing
+GitHub, rows of BC or A	akwjdioaejgioj24012039siojdaoijwdhawdje/galaxy-map	listing
+GitHub, rows of BC or A	emamajek/SpectralType	listing
+GitHub, rows of BC or A	jonathanmaxberman/seti-public	listing
+GitHub, rows of BC or A	jpdeleon/archive_digger	listing
+GitHub, rows of BC or A	lfinnerty/RVfitting	listing
+GitHub, rows of BC or A	liakomedia/visual-data-cosmos	listing
+GitHub, rows of BC or A	mhooton/orchard	listing
+GitHub, rows of BC or A	ml-astro/stellar	listing
+GitHub, rows of BC or A	sandover/cwise-j012845	listing
+GitHub, rows of BC or A	sub-surface/astro-theory	listing
+GitHub, rows of BC or A	tvankov/exoplanet-atlas-3d	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	tessgi/TessGiWebsite	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	tessgi/TSSCWebsite	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	2daKaizen-gun/pale-blue-code	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	AliBaig-xD/tess-quiet	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	California-Planet-Search/EZRV	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	ernewton/TSS_ARC	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	irongopher75/Exoplanet_Detection_Model	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	Nearik42/exoplanet-search-tess	listing
+GitHub, TESS or velocity target lists with TIC 120459870 (A); seen as search lines only	spacetraveller42/optical_seti	listing
+GitHub, copies of general star lists or course material; seen as search lines only	Azfaazdzikri/exoplanet-in-habitable-zone-prediction	listing
+GitHub, copies of general star lists or course material; seen as search lines only	BDNYC/sedkit	listing
+GitHub, copies of general star lists or course material; seen as search lines only	CodyChase88/StarChart	listing
+GitHub, copies of general star lists or course material; seen as search lines only	LukasOttenhof/JupOtter	listing
+GitHub, copies of general star lists or course material; seen as search lines only	NadavShanun-design/hyperspace-sim	listing
+GitHub, copies of general star lists or course material; seen as search lines only	PhysicsSteven/VirtualDemos	listing
+GitHub, copies of general star lists or course material; seen as search lines only	TheWand3rer/astrolabium	listing
+GitHub, copies of general star lists or course material; seen as search lines only	adactio/astronomicon	listing
+GitHub, copies of general star lists or course material; seen as search lines only	aportilla/helio	listing
+GitHub, copies of general star lists or course material; seen as search lines only	dhroth/count_quasars	listing
+GitHub, copies of general star lists or course material; seen as search lines only	grasshoff/vorlesung2019	listing
+GitHub, copies of general star lists or course material; seen as search lines only	gtts-ux/cosmosEngine	listing
+GitHub, copies of general star lists or course material; seen as search lines only	happyFRC/UPB-3D-Unity	listing
+GitHub, copies of general star lists or course material; seen as search lines only	naregdemirjian/MapMaker	listing
+GitHub, copies of general star lists or course material; seen as search lines only	nelsonco/phys_categorizer	listing
+GitHub, copies of general star lists or course material; seen as search lines only	netoelix/alien-rpg	listing
+GitHub, copies of general star lists or course material; seen as search lines only	philum/cms	listing
+GitHub, copies of general star lists or course material; seen as search lines only	retrojetpacks/Useful-PhD-Code	listing
+GitHub, copies of general star lists or course material; seen as search lines only	ronak14p/avon-astro-catwise-neowise-cold-movers	listing
+GitHub, copies of general star lists or course material; seen as search lines only	sterlinm/PythonClass	listing
+GitHub, copies of general star lists or course material; seen as search lines only	thaynecurrie/phys7903_fall2026	listing
+GitHub, copies of general star lists or course material; seen as search lines only	theGreenJedi/Courses	listing
+GitHub, copies of general star lists or course material; seen as search lines only	theGreenJedi/Path	listing
+GitHub, copies of general star lists or course material; seen as search lines only	vcwilliams902-cmyk/elite-enhanced-mobile-port	listing
+GitHub, copies of general star lists or course material; seen as search lines only	vhalyolee/PyScripts	listing
+GitHub, copies of general star lists or course material; seen as search lines only	xhd2015/Python	listing
+GitHub, copies of general star lists or course material; seen as search lines only	Aweymouth13/Scientfic-Python	listing
+GitHub, copies of general star lists or course material; seen as search lines only	astroseandillon/Python-for-data-analysis	listing
+GitHub, copies of general star lists or course material; seen as search lines only	ASainio/WISE-Light-Curves	listing
+GitHub, copies of general star lists or course material; seen as search lines only	AraxTheCoder/nasa-challenge	listing
+GitHub, copies of general star lists or course material; seen as search lines only	EnjoyLifeFund/macSierra-py36-pkgs	listing
+GitHub, copies of general star lists or course material; seen as search lines only	emilyselwood/starviewer	listing
+GitHub, copies of general star lists or course material; seen as search lines only	faradayhezz/starfield-atlas	listing
+GitHub, copies of general star lists or course material; seen as search lines only	jpokeefe/Warp2010	listing
+GitHub, copies of general star lists or course material; seen as search lines only	mcnees/Solar-Neighborhood	listing
+GitHub, copies of general star lists or course material; seen as search lines only	radar624mtd/Cosmos	listing
+GitHub, copies of general star lists or course material; seen as search lines only	rafi021/Python-Books	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	Alien178/Python-Projects	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	Alien178/Scrapped-Data-Sorting	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	Alien178/Web-Scrapping-2	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	Animal27/Project-128	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	Anshika0309/Anshika	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	Coderpro404/Project-C130	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	HuritaLal/Project-129	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	LapisIsCool/pro-129	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	MANAN743/PRO-C129	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	ShambhaviSingh21/PROJECT_128	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	SharanyoBanerjee/C129hw	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	a-Nirali/WEB-SCRAPING---2	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	advpro4/PRO-C142-Project-Soln	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	agsuvidha/C129_Merging	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	ahaansinghmaurya/Merger	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	ahaansinghmaurya/Web-Scraping-2	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	ananyaarvind14/Data-Merging	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	anmosoft/PRO-C128-WEB-SCRAPING---2	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	anmosoft/PRO-C129-DATA-MERGING	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	anmosoft/PRO-C130-DATA-CLEANING	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	anmosoft/PRO-C131	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	anmosoft/PRO-C131-CALCULATING-GRAVITY	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	ayushmondal307/PRO-C129	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	joaozinho2007/marcelo	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	sudhaSN/C141	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	sudo-junaiddev/old-repos-archived	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	xau-aman/project129	listing
+GitHub, class exercises that copy one list of brown dwarfs; seen as search lines only	yuggandhi29/Data-Scraping-And-Sorting	listing
+GitHub, star maps of computer games; seen as search lines only	pioneerspacesim/pioneer	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	sagpant/pioneer	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	TartanLlama/pioneer-test	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	VS-Copilot-Content-Exclusion-Test/newPioneer	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	walterar/pioneer-sp	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	Luomu/ssp	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	DarkSession/EDOverwatch.Archive	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	fazleskhan/elite_dangerous_discord_tools	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	gregsochanik/elitey_rust	name of the star or system only
+GitHub, star maps of computer games; seen as search lines only	mkizub/EDRobot	name of the star or system only
+Zenodo, rows of BC or A	Roberts, Zenodo 25149326	listing
+Zenodo, rows of BC or A	Roberts, Zenodo 25456074	listing
+Zenodo, rows of BC or A	Pinho, Zenodo 25127549	listing
+Zenodo, rows of BC or A	Pinho, Zenodo 25075218	listing
+Zenodo, rows of BC or A	Sharma, Zenodo 25223459	listing
+Zenodo, rows of BC or A	Sharma, Zenodo 24783628	listing
+Zenodo, rows of BC or A	Sharma, Zenodo 25134107	listing
+Zenodo, rows of BC or A	Barber, Zenodo 25224508	listing
+Zenodo, rows of BC or A	Barber, Zenodo 25221993	listing
+Zenodo, rows of BC or A	Ghavami, Zenodo 25138179	listing
+Zenodo, rows of BC or A	Maeda, Zenodo 25114755	listing
+Zenodo, rows of BC or A	Zenodo 25566566 (OmniSky)	listing
+Zenodo, rows of BC or A	Zenodo 25643026 and 25645799 (Stellata)	listing
+figshare	31678630	radio observations of the pair, 2016
+GitHub, rows of BC or A	Sidsolegend/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	Tomiblanchard/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	avalon-vanguard/star-map	listing
+GitHub, rows of BC or A	bestdo77/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	divenire05/skydex	listing (copy of macrogrants/skydex)
+GitHub, copies of the DR4 candidate row	luisbustabad-inv/gaia-open-vetting-catalogs	candidate row Gaia-ASOI-04740 with a copied orbit (717.25 d, e 0.34, i 41.0 deg) and copied mass ranges; too far south, no test of their own
+GitHub, copies of general star lists or course material	nicholaslegrand102/stellarium	planet file with GJ 1001 B at 180 au from A, mass 60, 1999; not the pair B-C
+GitHub, rows of BC or A	ogiebo-survey/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	paulamihc/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	pravj/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	yuval-harpaz/astro	list of HST images
+Zenodo, rows of BC or A	Zenodo 25668857 (audit of archive spectra)	archive spectra of A and LHS 102B (HARPS, UVES), names only
+GitHub, rows of BC or A	HarryLuUMN/skydex	listing (copy of macrogrants/skydex)
+GitHub, copies of the exoplanet.eu entry	OpenExoplanetCatalogue/oec_gzip	listing
+GitHub, rows of BC or A	apolofebo/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	dichro/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	johnafish/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	misha-sychoff/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	parithosh/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	patrickmanev/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	simonlucalandi/skydex	listing (copy of macrogrants/skydex)
+GitHub, copies of general star lists or course material	sunshuwei/stellarium	planet file with GJ 1001 B at 180 au from A, mass 60, 1999; not the pair B-C
+GitHub, rows of BC or A	uson1x/skydex	listing (copy of macrogrants/skydex)
+GitHub, rows of BC or A	yorkeccak/skydex	listing (copy of macrogrants/skydex)
+GitHub, copies of general star lists or course material	Stellarium/stellarium	planet file with GJ 1001 B at 180 au from A, mass 60, 1999; not the pair B-C
+GitHub, copies of the DR4 candidate row	cenobyte/seticommons	listing (copy of torlakciksahin/seticommons)
+GitHub, copies of general star lists or course material	cla7aye15I4nd/opensource-Stellarium__stellarium	planet file with GJ 1001 B at 180 au from A, mass 60, 1999; not the pair B-C
+GitHub, copies of general star lists or course material	joinother/stellarium	planet file with GJ 1001 B at 180 au from A, mass 60, 1999; not the pair B-C
+GitHub, rows of BC or A	localonthe808s/bluish-void	listing
+GitHub, copies of general star lists or course material	martignoni/stellarium	planet file with GJ 1001 B at 180 au from A, mass 60, 1999; not the pair B-C
+GitHub, copies of general star lists or course material	meefs/stellarium	planet file with GJ 1001 B at 180 au from A, mass 60, 1999; not the pair B-C
+GitHub, rows of BC or A	namandhakad712/skydex	listing (copy of macrogrants/skydex)
+Zenodo, rows of BC or A	Zenodo 25651004 (L. Bustabad, ZTF vetting of the DR4 exoplanet candidates; 2026-12-27)	candidate row Gaia-ASOI-04740 with a copied orbit (717.25 d, e 0.34, i 41.0 deg) and copied mass ranges; too far south, no test of their own
+Zenodo, rows of BC or A	Zenodo 25681117 (completeness of wide-binary searches; 2026-12-27)	BC with "orbit, 716.849 d" (the DPAC period), A "clean"
+GitHub, copies of general star lists or course material	Aweymouth13/phys7943	course material with a table of brown dwarf magnitudes
+GitHub, copies of general star lists or course material	aitsc/WSIM	copied abstracts of papers, among them Golimowski et al. 2004
+GitHub, copies of general star lists or course material	oguzhankoc55/Text-Smilarity-NLP	copied abstracts of papers, among them Golimowski et al. 2004
+GitHub, copies of general star lists or course material	benjaminpope/hot	reference list; the pair is named in the abstract of a radio paper
+GitHub, copies of general star lists or course material	benjaminpope/k2halo	reference list; the pair is named in the abstract of a radio paper
+GitHub, copies of general star lists or course material	benjaminpope/video	reference list; the pair is named in the abstract of a radio paper
+GitHub, copies of general star lists or course material	ekaterinailin/multiperiod-flares-draft	reference list; the pair is named in the abstract of a radio paper

@@ -1,0 +1,28 @@
+# GJ 1001BC: position of the fainter star (C) from the brighter star (B). PA east of north, ICRS, 0-360 deg.
+# sep_mas, pa_deg: mean of n_red reductions of the same frames, with the measured NACO S13 pixel scale per filter and detector axis (about 13.24 in J, 13.26 in H, 13.27 in Ks, mas per pixel on the sky). Made by rescale_positions.py from files 11 and 12.
+# e_sep, e_pa: per epoch, with the difference between reductions, the scale error of one night (0.04 %) and a floor of 0.25 mas (0.5 mas for ACS/HRC).
+# Not in the errors: common pixel scale (NACO S13 0.05 %, NACO S27 0.2 %, HRC 0.04 %, NICMOS 0.3 % assumed); common north (S13 0.1 deg after correction, S27 0.4 deg, HRC 0.02 deg, NICMOS 0.3 deg assumed).
+# north_corr: added to the header angle, from GJ 1001A and BC in NACO S27 frames within a day; already in all angles here. r3, r4 = third and fourth reduction, after the same corrections.
+# omc_sep, omc_pa: measured minus fitted orbit, with the fitted scale and north terms.
+date_ut,mjd,sep_mas,e_sep,pa_deg,e_pa,n_red,sep_r3,pa_r3,sep_r4,pa_r4,north_corr_deg,omc_sep,omc_pa,camera,programme,note
+2002-10-11,52558.8058,89.31,2.02,49.21,1.20,1,89.31,49.21,,,,0.42,1.08,HST NICMOS NIC2,HST 9485,coarse pixels (76 mas)
+2003-08-20,52871.4482,85.68,0.50,95.71,0.16,2,85.36,95.62,86.00,95.80,,-0.02,0.11,HST ACS/HRC,HST 9990,
+2004-09-17,53265.8650,85.91,1.03,44.72,0.80,1,85.91,44.72,,,,1.37,0.43,HST NICMOS NIC1,HST 10143,binary near detector edge
+2004-10-07,53285.1849,88.61,0.28,47.80,0.31,2,88.57,47.59,88.64,48.02,-0.02,0.05,0.04,VLT NACO S13,074.C-0407(A),
+2005-01-16,53386.0401,100.02,0.50,63.22,0.28,1,100.02,63.22,,,-0.16,-0.22,-0.14,VLT NACO S13,074.C-0407(B),weak night; Ks only; one reduction
+2005-11-25,53699.0679,63.58,0.31,120.55,0.35,2,63.50,120.81,63.66,120.30,-0.17,-0.01,-0.35,VLT NACO S13,076.C-0151(A),
+2005-12-05,53709.0768,60.43,0.52,124.40,0.68,1,60.43,124.40,,,-0.17,-0.43,-0.14,VLT NACO S13,076.C-0151(B),weak night; Ks only; one reduction
+2006-06-29,53915.3655,59.03,0.30,22.58,0.54,2,59.03,22.37,59.04,22.79,0.08,0.00,-0.31,VLT NACO S13,077.C-0405(A),
+2006-07-19,53935.3602,67.17,0.28,29.86,0.15,2,67.22,29.80,67.11,29.93,0.06,0.01,-0.11,VLT NACO S13,077.C-0405(B),
+2006-09-14,53992.1659,84.18,0.30,43.91,0.25,2,84.21,43.70,84.16,44.12,0.24,0.02,0.03,VLT NACO S13,077.C-0405(B),
+2006-11-11,54050.0414,94.54,0.37,54.08,0.30,2,94.68,53.82,94.40,54.33,0.28,-0.09,0.07,VLT NACO S13,078.C-0357(A),
+2007-06-19,54270.4234,93.90,0.49,85.87,0.13,2,94.30,85.82,93.50,85.93,0.02,-0.07,0.07,VLT NACO S13,079.C-0487(A),
+2007-09-09,54352.1477,81.21,0.28,100.74,0.14,2,81.28,100.80,81.15,100.68,0.35,0.26,-0.02,VLT NACO S13,079.C-0487(B),
+2008-06-10,54627.4172,51.65,3.00,15.35,8.00,1,51.65,15.35,,,0.39,-0.10,-0.40,VLT NACO S13,381.C-0383(A),side lobe of the star image on this night; weak
+2008-08-25,54703.2296,80.12,0.29,40.49,0.14,2,80.06,40.39,80.18,40.59,-0.04,0.10,0.06,VLT NACO S13,381.C-0383(B),
+2013-08-06,56510.2871,86.02,1.10,94.58,1.59,1,86.02,94.58,,,,0.57,-0.74,VLT NACO S27,091.C-0714(A),measured after the orbit was known; not independent support
+2013-08-06,56510.3777,84.46,1.10,93.15,1.59,1,84.46,93.15,,,,-0.97,-2.19,VLT NACO S27,091.C-0714(A),measured after the orbit was known; not independent support
+2013-08-12,56516.2922,84.27,1.10,94.11,1.59,1,84.27,94.11,,,,-0.11,-2.39,VLT NACO S27,091.C-0714(A),measured after the orbit was known; not independent support
+2013-08-23,56527.3608,81.96,1.10,98.86,1.59,1,81.96,98.86,,,,-0.37,0.13,VLT NACO S27,091.C-0714(A),measured after the orbit was known; not independent support
+2013-08-29,56533.1806,78.40,1.10,100.66,1.59,1,78.40,100.66,,,,-2.80,0.70,VLT NACO S27,091.C-0714(A),measured after the orbit was known; not independent support
+2013-08-31,56535.1880,80.20,1.10,97.51,1.59,1,80.20,97.51,,,,-0.61,-2.88,VLT NACO S27,091.C-0714(A),measured after the orbit was known; not independent support

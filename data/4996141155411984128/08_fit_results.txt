@@ -1,0 +1,77 @@
+images only                                  P 727.60+-0.31 e 0.6574+-0.0029 i 33.5+-0.9 node 27.0 omega 232.5 a 67.29+-0.41 plx 81.255 M 0.1431+-0.0026 chi2 23.8/42
+gaia single star chi2 535.4 for 108 transits
+main                                         P 727.57+-0.30 e 0.6573+-0.0028 i 33.5+-0.9 node 27.1 omega 232.5 a 67.31+-0.40 plx 81.259 M 0.1433+-0.0025 chi2 23.7/42 gaia 111.7 qC 0.497+-0.006
+scale, north terms [ 0.0011 -0.      0.     -0.001 ] [-0.128 -0.002  0.029  0.467]
+plain light centre                           P 727.55+-0.30 e 0.6573+-0.0028 i 33.5+-0.9 node 27.1 omega 232.5 a 67.32+-0.40 plx 81.258 M 0.1433+-0.0025 chi2 23.7/42 gaia 123.3 qC 0.504+-0.005
+gaia alone {'P': 723.631, 'sP': 11.183, 'e': 0.62, 'se': 0.14, 'a0': 2.277, 'i': 44.885, 'chi2': 115.352}
+gaia alone, 1270 to 1725 d {'P': 1685.204, 'sP': 254.219, 'e': 0.97, 'se': 0.0, 'a0': 2.575, 'i': 78.662, 'chi2': 357.238}
+carried {'chi2_single_A_parallax': 535.495060453793, 'chi2_carried': 123.39676928372351, 'n_phases_tried': 199, 'good_phases': [0.99, 0.995], 'worst': 535.494361478458}
+gap {'days': 190.77029452898987, 'fraction_of_period': 0.2622019419083881, 'from_periastron_d': [-120.8206497268225, 69.94964480216737], 'n_gaia_in_gap': 28, 'n_gaia': 108, 'days_from_periastron_of': {'2016-03-20': [-114.4, -88.2, 9.0, 9.2, 9.3, 9.5, 9.5, 9.7, 12.5, 12.7, 12.8, 13.0, 13.0, 13.2, 13.3, 57.2], '2018-03-18': [-116.8, -116.7, -84.0, -65.6, -65.5, 29.1, 29.3, 45.5], '2020-03-14': [-116.2, -116.1, -84.4, -84.3]}}
+without 2013                                 P 727.58+-0.34 e 0.6568+-0.0028 i 33.2+-0.9 node 27.2 omega 232.3 a 67.22+-0.40 plx 81.259 M 0.1426+-0.0026 chi2 7.3/30 gaia 111.7 qC 0.496+-0.006
+without 2008 June                            P 727.57+-0.30 e 0.6573+-0.0028 i 33.5+-0.9 node 27.1 omega 232.5 a 67.31+-0.41 plx 81.259 M 0.1432+-0.0025 chi2 23.7/40 gaia 111.7 qC 0.497+-0.006
+NACO S13 only                                P 727.16+-0.44 e 0.6558+-0.0030 i 32.7+-1.0 node 27.5 omega 231.7 a 67.02+-0.42 plx 81.260 M 0.1416+-0.0026 chi2 3.2/24 gaia 111.6 qC 0.497+-0.006
+0.5 mas floor                                P 727.63+-0.41 e 0.6579+-0.0037 i 34.0+-1.2 node 27.3 omega 232.4 a 67.39+-0.56 plx 81.259 M 0.1437+-0.0035 chi2 20.8/42 gaia 111.6 qC 0.497+-0.006
+1 mas floor                                  P 727.83+-0.53 e 0.6594+-0.0071 i 35.6+-2.1 node 27.8 omega 232.5 a 67.96+-1.02 plx 81.258 M 0.1473+-0.0065 chi2 17.4/42 gaia 111.5 qC 0.497+-0.006
+S13 scale 0.05 % larger                      P 727.57+-0.30 e 0.6573+-0.0028 i 33.6+-0.9 node 27.1 omega 232.6 a 67.36+-0.40 plx 81.259 M 0.1436+-0.0025 chi2 23.9/42 gaia 111.6 qC 0.497+-0.006
+S13 scale held                               P 727.57+-0.30 e 0.6573+-0.0028 i 33.5+-0.9 node 27.1 omega 232.5 a 67.32+-0.40 plx 81.259 M 0.1433+-0.0025 chi2 23.7/42 gaia 111.7 qC 0.497+-0.006
+S13 scale nearly free (error 1 %)            P 727.59+-0.30 e 0.6570+-0.0028 i 33.4+-1.0 node 27.2 omega 232.3 a 67.08+-0.53 plx 81.259 M 0.1418+-0.0034 chi2 23.2/42 gaia 111.8 qC 0.497+-0.006
+reduction 3                                  P 727.54+-0.30 e 0.6554+-0.0028 i 33.3+-0.9 node 27.4 omega 232.0 a 67.26+-0.40 plx 81.259 M 0.1430+-0.0025 chi2 23.6/42 gaia 111.6 qC 0.496+-0.006
+reduction 4 (10 nights)                      P 727.59+-0.35 e 0.6597+-0.0033 i 33.5+-1.0 node 26.5 omega 233.2 a 67.35+-0.46 plx 81.259 M 0.1435+-0.0029 chi2 7.9/20 gaia 111.7 qC 0.496+-0.006
+reduction 3, same 10 nights                  P 727.48+-0.35 e 0.6549+-0.0033 i 33.0+-1.0 node 27.5 omega 231.9 a 67.21+-0.44 plx 81.259 M 0.1427+-0.0028 chi2 3.0/20 gaia 111.6 qC 0.496+-0.006
+reduction 1                                  P 727.31+-0.80 e 0.6621+-0.0100 i 35.9+-2.7 node 28.0 omega 232.8 a 68.06+-1.31 plx 81.259 M 0.1482+-0.0085 chi2 5.5/28 gaia 111.1 qC 0.497+-0.006
+reduction 2                                  P 727.35+-0.88 e 0.6373+-0.0143 i 29.8+-3.0 node 36.2 omega 221.4 a 66.09+-1.08 plx 81.261 M 0.1356+-0.0067 chi2 6.2/24 gaia 111.6 qC 0.496+-0.006
+reduction 5                                  P 727.28+-0.42 e 0.6522+-0.0030 i 33.2+-0.9 node 28.6 omega 230.9 a 67.01+-0.41 plx 81.260 M 0.1414+-0.0025 chi2 8.6/26 gaia 111.5 qC 0.497+-0.006
+reduction 6                                  P 727.45+-0.40 e 0.6535+-0.0027 i 33.0+-0.8 node 27.9 omega 231.6 a 67.23+-0.37 plx 81.260 M 0.1428+-0.0023 chi2 6.4/26 gaia 111.5 qC 0.496+-0.006
+reductions 1 to 4: mean 0.1426 sd 0.0052
+reductions 1 to 5: mean 0.1423 sd 0.0045
+reductions 1 to 6: mean 0.1424 sd 0.0040
+reduction 1, common dates, 0.4 mas           P 727.27+-0.56 e 0.6586+-0.0040 i 34.8+-1.2 node 28.4 omega 231.9 a 67.60+-0.57 plx 81.259 M 0.1452+-0.0037 chi2 25.7/18 gaia 111.3 qC 0.497+-0.006
+reduction 2, common dates, 0.4 mas           P 728.49+-0.55 e 0.6330+-0.0036 i 31.2+-1.1 node 36.3 omega 221.5 a 66.77+-0.46 plx 81.258 M 0.1395+-0.0029 chi2 36.5/18 gaia 112.3 qC 0.496+-0.006
+reduction 3, common dates, 0.4 mas           P 727.72+-0.56 e 0.6548+-0.0038 i 33.3+-1.2 node 27.3 omega 232.1 a 67.31+-0.56 plx 81.259 M 0.1432+-0.0035 chi2 2.5/18 gaia 111.8 qC 0.496+-0.006
+reduction 4, common dates, 0.4 mas           P 727.59+-0.57 e 0.6614+-0.0039 i 33.7+-1.2 node 26.1 omega 233.7 a 67.38+-0.58 plx 81.259 M 0.1437+-0.0037 chi2 5.6/18 gaia 111.8 qC 0.497+-0.006
+reduction 5, common dates, 0.4 mas           P 727.09+-0.56 e 0.6533+-0.0038 i 32.8+-1.2 node 28.0 omega 231.2 a 66.85+-0.55 plx 81.260 M 0.1405+-0.0035 chi2 3.1/18 gaia 111.7 qC 0.497+-0.006
+reduction 6, common dates, 0.4 mas           P 727.50+-0.56 e 0.6559+-0.0038 i 33.5+-1.2 node 27.3 omega 232.4 a 67.41+-0.56 plx 81.259 M 0.1439+-0.0036 chi2 1.8/18 gaia 111.5 qC 0.496+-0.006
+9 common dates, reductions 1 to 4: mean 0.1429 sd 0.0024
+9 common dates, reductions 1 to 5: mean 0.1424 sd 0.0024
+9 common dates, reductions 1 to 6: mean 0.1427 sd 0.0022
+half turns allowed, to 2005 Nov (6 epochs), near 2 yr P 729.85+-3.83 e 0.6700+-0.0430 i 29.4+-8.2 node 18.4 omega 238.4 a 66.17+-2.59 plx 81.255 M 0.1353+-0.0161 chi2 1.1/12
+half turns allowed, to 2005 Nov (6 epochs), near 4 yr P 1448.97+-11.11 e 0.0127+-0.0098 i 57.8+-0.6 node 69.9 omega 259.2 a 102.57+-0.69 plx 81.255 M 0.1278+-0.0034 chi2 1.9/12
+half turns allowed, to 2006 Jun (8 epochs), near 2 yr P 730.47+-2.51 e 0.6575+-0.0099 i 32.3+-4.4 node 27.0 omega 231.6 a 66.83+-1.62 plx 81.255 M 0.1391+-0.0106 chi2 1.8/16
+half turns allowed, to 2006 Jun (8 epochs), near 4 yr P 1473.86+-7.74 e 0.0050+-0.0074 i 57.9+-0.4 node 69.7 omega 277.8 a 100.49+-0.64 plx 81.255 M 0.1162+-0.0022 chi2 100.6/16
+half turns allowed, to 2006 Jun without 2005 Dec (7 epochs), near 2 yr P 730.63+-2.75 e 0.6601+-0.0139 i 32.6+-5.0 node 26.1 omega 232.7 a 67.01+-1.99 plx 81.255 M 0.1402+-0.0132 chi2 1.6/14
+half turns allowed, to 2006 Jun without 2005 Dec (7 epochs), near 4 yr P 1473.40+-7.58 e 0.0037+-0.0131 i 58.1+-0.5 node 70.3 omega 197.1 a 101.08+-0.65 plx 81.255 M 0.1183+-0.0022 chi2 79.6/14
+half turns allowed, all, near 2 yr           P 728.01+-0.62 e 0.6601+-0.0073 i 35.4+-2.2 node 27.4 omega 232.8 a 67.85+-1.06 plx 81.255 M 0.1466+-0.0067 chi2 17.3/42
+half turns allowed, all, near 4 yr           P 1456.74+-1.29 e 0.0032+-0.0039 i 57.7+-0.3 node 70.5 omega 331.8 a 100.68+-0.38 plx 81.255 M 0.1196+-0.0014 chi2 172.2/42
+no half turns, to 2005 Nov (6 epochs), near 4 yr P 1419.11+-17.30 e 0.9700+-0.0039 i 108.7+-1.0 node 5.0 omega 95.5 a 154.83+-3.61 plx 81.255 M 0.4583+-0.0300 chi2 3590.2/12
+no half turns, to 2005 Nov (6 epochs), near 2 yr P 729.85+-3.83 e 0.6700+-0.0432 i 29.4+-8.2 node 18.4 omega 238.4 a 66.17+-2.59 plx 81.255 M 0.1353+-0.0159 chi2 1.1/12
+half turns allowed, HST ACS and NACO S13, adopted table, all 13, near 2 yr P 727.57+-1.28 e 0.6568+-0.0078 i 33.0+-2.7 node 27.1 omega 232.2 a 67.08+-1.11 plx 81.255 M 0.1418+-0.0071 chi2 0.7/26
+half turns allowed, HST ACS and NACO S13, adopted table, all 13, near 4 yr P 1459.40+-2.69 e 0.0033+-0.0043 i 57.7+-0.3 node 70.9 omega 142.4 a 100.66+-0.43 plx 81.255 M 0.1191+-0.0015 chi2 150.6/26
+half turns allowed, HST ACS and NACO S13, adopted table, without 2006 Jun and 2008 Jun, near 2 yr P 727.61+-1.32 e 0.6579+-0.0085 i 32.7+-3.4 node 26.6 omega 232.5 a 66.95+-1.30 plx 81.255 M 0.1410+-0.0082 chi2 0.5/22
+half turns allowed, HST ACS and NACO S13, adopted table, without 2006 Jun and 2008 Jun, near 4 yr P 1457.83+-2.69 e 0.0025+-0.0045 i 57.3+-0.3 node 70.2 omega 255.7 a 101.07+-0.43 plx 81.255 M 0.1208+-0.0016 chi2 52.5/22
+half turns allowed, HST ACS and NACO S13, adopted table, without 2006 Jun, 2006 Jul and 2008 Jun, near 2 yr P 727.75+-1.37 e 0.6609+-0.0131 i 31.7+-4.6 node 24.7 omega 53.8 a 66.65+-1.52 plx 81.255 M 0.1390+-0.0096 chi2 0.4/20
+half turns allowed, HST ACS and NACO S13, adopted table, without 2006 Jun, 2006 Jul and 2008 Jun, near 4 yr P 1457.30+-2.69 e 0.0057+-0.0035 i 57.3+-0.4 node 69.6 omega 44.4 a 101.57+-0.44 plx 81.255 M 0.1227+-0.0016 chi2 12.9/20
+half turns allowed, HST ACS and NACO S13, reduction 5, all 13, near 2 yr P 727.91+-1.15 e 0.6525+-0.0076 i 34.0+-2.2 node 28.9 omega 231.0 a 67.36+-0.98 plx 81.255 M 0.1435+-0.0063 chi2 2.3/26
+half turns allowed, HST ACS and NACO S13, reduction 5, all 13, near 4 yr P 1465.99+-2.58 e 0.0037+-0.0043 i 58.2+-0.3 node 71.6 omega 345.2 a 100.03+-0.43 plx 81.255 M 0.1158+-0.0015 chi2 297.4/26
+half turns allowed, HST ACS and NACO S13, reduction 5, without 2006 Jun and 2008 Jun, near 2 yr P 727.14+-1.31 e 0.6518+-0.0083 i 32.9+-3.3 node 28.8 omega 230.6 a 66.89+-1.28 plx 81.255 M 0.1408+-0.0080 chi2 0.7/22
+half turns allowed, HST ACS and NACO S13, reduction 5, without 2006 Jun and 2008 Jun, near 4 yr P 1457.22+-2.70 e 0.0018+-0.0070 i 57.2+-0.3 node 70.1 omega 226.5 a 100.74+-0.43 plx 81.255 M 0.1197+-0.0015 chi2 57.9/22
+half turns allowed, HST ACS and NACO S13, reduction 5, without 2006 Jun, 2006 Jul and 2008 Jun, near 2 yr P 727.17+-1.35 e 0.6526+-0.0113 i 32.9+-4.5 node 28.6 omega 50.8 a 66.89+-1.60 plx 81.255 M 0.1407+-0.0101 chi2 0.6/20
+half turns allowed, HST ACS and NACO S13, reduction 5, without 2006 Jun, 2006 Jul and 2008 Jun, near 4 yr P 1456.67+-2.70 e 0.0060+-0.0035 i 57.1+-0.4 node 69.6 omega 212.5 a 101.28+-0.44 plx 81.255 M 0.1218+-0.0016 chi2 12.7/20
+half turns allowed, HST ACS and NACO S13, reduction 6, all 13, near 2 yr P 727.46+-1.18 e 0.6523+-0.0076 i 33.0+-2.3 node 28.2 omega 231.2 a 67.20+-0.98 plx 81.255 M 0.1426+-0.0063 chi2 1.9/26
+half turns allowed, HST ACS and NACO S13, reduction 6, all 13, near 4 yr P 1464.81+-2.62 e 0.0034+-0.0040 i 58.0+-0.3 node 71.7 omega 136.8 a 100.32+-0.43 plx 81.255 M 0.1170+-0.0015 chi2 266.1/26
+half turns allowed, HST ACS and NACO S13, reduction 6, without 2006 Jun and 2008 Jun, near 2 yr P 727.66+-1.31 e 0.6527+-0.0083 i 33.2+-3.2 node 28.2 omega 231.4 a 67.27+-1.29 plx 81.255 M 0.1430+-0.0082 chi2 1.6/22
+half turns allowed, HST ACS and NACO S13, reduction 6, without 2006 Jun and 2008 Jun, near 4 yr P 1458.05+-2.69 e 0.0017+-0.0090 i 57.0+-0.3 node 70.2 omega 196.0 a 101.01+-0.43 plx 81.255 M 0.1206+-0.0016 chi2 57.0/22
+half turns allowed, HST ACS and NACO S13, reduction 6, without 2006 Jun, 2006 Jul and 2008 Jun, near 2 yr P 727.56+-1.35 e 0.6507+-0.0108 i 34.0+-4.3 node 29.3 omega 230.7 a 67.55+-1.64 plx 81.255 M 0.1448+-0.0105 chi2 1.5/20
+half turns allowed, HST ACS and NACO S13, reduction 6, without 2006 Jun, 2006 Jul and 2008 Jun, near 4 yr P 1457.49+-2.69 e 0.0055+-0.0036 i 57.0+-0.4 node 69.6 omega 200.7 a 101.52+-0.44 plx 81.255 M 0.1225+-0.0016 chi2 14.7/20
+{'periastron': '2028-03-03', 'e_periastron_d': 3.6799210852921207, 'closest_mas': 20.08469769779335, 'closest_date': '2028-03-09', 'dv_max': 12.708594471931798, 'dv_date': '2028-02-13', 'dv_err': 0.33905841985447915}
+{'date': '2027-01-01', 'sep_mas': 100.8, 'e_sep': 1.0, 'pa_deg': 65.7, 'e_pa': 2.0}
+{'date': '2027-04-01', 'sep_mas': 98.8, 'e_sep': 1.0, 'pa_deg': 78.3, 'e_pa': 2.0}
+{'date': '2027-07-01', 'sep_mas': 88.3, 'e_sep': 1.0, 'pa_deg': 92.8, 'e_pa': 2.0}
+{'date': '2027-10-01', 'sep_mas': 69.6, 'e_sep': 1.0, 'pa_deg': 113.5, 'e_pa': 2.0}
+{'date': '2028-01-01', 'sep_mas': 43.1, 'e_sep': 1.3, 'pa_deg': 155.8, 'e_pa': 2.7}
+{'date': '2028-02-01', 'sep_mas': 32.2, 'e_sep': 1.5, 'pa_deg': 187.0, 'e_pa': 5.1}
+{'date': '2028-03-01', 'sep_mas': 21.3, 'e_sep': 1.0, 'pa_deg': 247.5, 'e_pa': 11.4}
+{'date': '2028-04-01', 'sep_mas': 28.5, 'e_sep': 2.1, 'pa_deg': 337.1, 'e_pa': 6.0}
+{'date': '2028-05-01', 'sep_mas': 46.0, 'e_sep': 1.9, 'pa_deg': 9.2, 'e_pa': 2.2}
+{'date': '2028-07-01', 'sep_mas': 72.2, 'e_sep': 1.1, 'pa_deg': 34.2, 'e_pa': 2.0}
+{'date': '2028-10-01', 'sep_mas': 93.5, 'e_sep': 1.0, 'pa_deg': 52.7, 'e_pa': 2.0}
+{'date': '2029-01-01', 'sep_mas': 100.9, 'e_sep': 1.0, 'pa_deg': 66.2, 'e_pa': 2.0}

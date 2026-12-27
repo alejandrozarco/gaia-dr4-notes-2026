@@ -1,0 +1,30 @@
+# Reductions 5 and 6: position of C from B, made on 26 December 2026 as a check of file 01. Not used for the adopted orbit.
+# reduction 5: new code, one model of the star image (diffraction image of the telescope with 33 static aberration terms, blur and halo per frame) for J, H and Ks of all 12 NACO S13 nights together, and HST ACS/HRC. The mean error found with artificial pairs is taken off (bias_sep, bias_tan, mas). The light ratio was held fixed in June 2008.
+# reduction 6: new code, power spectra of the raw NACO S13 frames, H and Ks together. No HST image. No usable light ratio in June 2008.
+# pa_deg: east of north. Both with the mean S13 scale of 13.258 mas per pixel for all filters and the north and sky factor of file 12. light_ratio: C over B, in the filters named.
+reduction,mjd,sep_mas,e_sep,pa_deg,e_pa,bias_sep,bias_tan,light_ratio,filters,camera
+5,52871.4300,85.46,0.45,95.57,0.25,-0.22,0.05,0.870/0.912,F775W/F850LP,HST ACS/HRC
+5,53285.1847,88.08,0.33,47.46,0.25,-0.01,-0.06,0.890/0.922/0.910,J/H/Ks,VLT NACO S13
+5,53386.0380,100.31,0.49,63.48,0.29,0.27,0.23,0.902/0.926,H/Ks,VLT NACO S13
+5,53699.0647,63.11,0.38,120.84,0.42,-0.20,-0.01,0.885/0.911/0.923,J/H/Ks,VLT NACO S13
+5,53709.0748,60.46,0.48,124.97,0.63,-0.20,0.26,1.022/0.907,H/Ks,VLT NACO S13
+5,53915.3655,59.03,0.36,22.69,0.49,0.01,-0.05,0.855/0.925/0.897,J/H/Ks,VLT NACO S13
+5,53935.3604,66.90,0.32,29.55,0.28,-0.05,0.03,0.908/0.915/0.920,J/H/Ks,VLT NACO S13
+5,53992.1658,84.16,0.36,43.81,0.34,0.00,0.00,0.929/0.906/0.915,J/H/Ks,VLT NACO S13
+5,54050.0414,94.51,0.33,54.10,0.21,0.03,0.05,0.905/0.919/0.912,J/H/Ks,VLT NACO S13
+5,54270.4234,93.82,0.33,86.00,0.21,-0.06,0.10,0.951/0.909/0.915,J/H/Ks,VLT NACO S13
+5,54352.1477,80.69,0.34,100.75,0.26,-0.04,-0.12,0.854/0.933/0.927,J/H/Ks,VLT NACO S13
+5,54627.4171,50.22,0.87,14.18,1.56,-1.01,-0.71,,H/Ks,VLT NACO S13
+5,54703.2280,79.87,0.33,40.46,0.23,0.03,0.05,0.897/0.902/0.911,J/H/Ks,VLT NACO S13
+6,53285.1847,88.58,0.37,47.78,0.33,,,0.923/0.921,H/Ks,VLT NACO S13
+6,53386.0380,100.54,0.45,63.41,0.30,,,0.863/0.908,H/Ks,VLT NACO S13
+6,53699.0647,63.56,0.41,120.76,0.37,,,0.926/0.917,H/Ks,VLT NACO S13
+6,53709.0748,60.83,0.34,125.97,0.62,,,0.784/0.915,H/Ks,VLT NACO S13
+6,53915.3655,58.98,0.36,22.45,0.32,,,0.907/0.928,H/Ks,VLT NACO S13
+6,53935.3604,67.28,0.34,29.91,0.28,,,0.916/0.916,H/Ks,VLT NACO S13
+6,53992.1658,84.14,0.34,43.80,0.23,,,0.924/0.914,H/Ks,VLT NACO S13
+6,54050.0414,94.80,0.33,54.03,0.20,,,0.933/0.915,H/Ks,VLT NACO S13
+6,54270.4234,94.06,0.34,85.94,0.20,,,0.925/0.917,H/Ks,VLT NACO S13
+6,54352.1477,81.13,0.32,100.90,0.23,,,0.915/0.924,H/Ks,VLT NACO S13
+6,54627.4171,51.92,0.39,16.52,2.38,,,,H/Ks,VLT NACO S13
+6,54703.2280,79.87,0.42,40.45,0.27,,,0.912/0.917,H/Ks,VLT NACO S13
