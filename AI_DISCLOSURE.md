@@ -191,13 +191,25 @@ fit; a labelling step of the search for earlier records overwrote specific label
 the note first argued from DPAC's flux ratio that the companion is a pair, which does not hold for a luminous host, and the
 argument was removed.
 
+**Note 14 (TIC 407212972 = Gaia DR4 537103772247395456, added 2026-12-27).** The star came from runs of a Claude model
+on 2026-12-25 that looked in the TESS light of giants with heavy DR4 companions for short periods and then tested 11
+stars for a delay; this was the one that passed the full rule. None of the three known systems used as controls passed
+it there, so the test was built anew for this star, with made-up delays as controls (28 of 30 came back). The delay was
+measured by several runs with separate code on the same TESS data; the later ones knew the earlier numbers. The
+conditions for the controls and for the two sectors left out were written down before the released script was run, but
+after the result was known from an older script. The table of dates for 2027 was fixed on 2026-12-25. Corrections during
+the work: the test with ASAS-SN and Gaia light was given in several forms that did not agree, and was replaced by one
+test with made-up signals; the points flagged by ASAS-SN were left out only after a first result; one odd Gaia value was
+noticed after the fit, and the note gives the result with and without it. The order of the orbital elements in DPAC's
+correlation vector is assumed to be that of Gaia DR3.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
 by an AI model. Masses come from interpolation in the Baraffe et al. 2015 and ATMO 2020 model tables. The refit of the
 Gaia DR4 epoch astrometry reproduces the catalogue solution of three sources, but uses a simple model of where Alcor's
 diffraction spikes fall. The limits of the search for further co-moving sources are image noise limits; no injection
-tests were made. For notes 2-13 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
+tests were made. For notes 2-14 the orbits and DPAC's masses are taken from the DR4 tables as published; the masses derived
 here ignore the correlations between the orbital elements. The joint fits with ExoPlanetLab are not reproduced by a script
 in this repository; for note 3 the sampler reported poor mixing.
 
