@@ -203,6 +203,16 @@ test with made-up signals; the points flagged by ASAS-SN were left out only afte
 noticed after the fit, and the note gives the result with and without it. The order of the orbital elements in DPAC's
 correlation vector is assumed to be that of Gaia DR3.
 
+**Note 15 (GJ 1001BC = Gaia DR4 4996141155411984128, added 2026-12-27).** The pair came from runs of a Claude model on 2026-12-22 that
+compared older published orbits with Gaia DR4; the selection was made after seeing the data. Further runs from 2026-12-23 to 2026-12-26
+measured the archive images, the camera scale and the north, fitted the orbit and searched for earlier records. The work was not blind to the
+earlier orbit, to DPAC's period or to its own earlier results. Six reductions of largely the same frames were made by different runs; two of
+them, on 2026-12-26, were made as checks after the orbit was known. Corrections during the work: an early table mixed reductions with different
+pixel scales (13.24 to 13.27 mas per pixel) and was replaced by one with the scale measured on star clusters, which moved the total mass from
+0.142 to 0.143 Msun and its error from 0.005 to 0.006; the model of the star image in the fifth reduction was made richer after the filters
+disagreed, before any orbit fit; the artificial-pair tests of that reduction used fewer pairs than its rule had asked for; the note had said
+that the background galaxy was not tested, which was then done. The original team was not asked before the note was posted.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers
