@@ -1,0 +1,10 @@
+# HD 47451: drops of the light consistent with outer eclipses (one of the pair and the giant in front of each other), in the older survey data and in TESS. HI-2 pixels are 4 arcmin wide and a control star came out too deep there, so its depths are not given. Both ways round of the outer orbit give these times
+when,data,dates_UTC,remark
+2007-08,STEREO HI-2B,2007-08-26 and 2007-08-29,one reading; both dips at the expected time but 1.5 to 1.75 times too deep
+2015-03,MASCARA,2015-03-06 and 2015-03-09,"two readings; loss 13 and 35 per cent, V about .12-.16 and .36-.37 expected"
+2015-03,KELT west,2015-03-07 and 2015-03-09,two readings; few points
+2017-01,STEREO HI-2A,2017-01-22 to 2017-01-25,two readings; time only
+2018-12,STEREO HI-2A,2018-12-10 to 2018-12-14,one reading; time only
+2020-10,STEREO HI-2A,2020-10-27 to 2020-10-31,two readings; time only
+2021-10,TESS sector 44,2021-10-23 (and end of a second dip on 2021-10-25),three readings; 6.2 per cent
+2022-09,STEREO HI-2A,2022-09-15 to 2022-09-18,two readings; time only

@@ -1,0 +1,30 @@
+# HD 47451: earlier public records found up to 2026-12-27 (UTC) and what each holds. None says that the eclipses change
+about	record	what it has
+eclipses	Wraight et al. 2011, MNRAS 416, 2477, Table A1 (STEREO/HI-1A)	eclipsing, 4.55025 d, depth 0.130 mag, state of 2007 to 2010
+eclipses	VSX (VizieR copy; remarks not read)	type EA, 4.55025 d, amplitude 0.130 mag
+eclipses	Gavras et al. 2023, A&A 674, A22 (variable stars matched with Gaia DR3)	copy of the VSX type and period: EA, 4.55025 d
+triple	Czavalinga et al. 2023, A&A 670, A75 (arXiv:2212.02903), Table 1	candidate triple: pair 9.100553 d, outer orbit 706.7 d (Gaia DR3)
+triple	D. Czavalinga, PhD thesis, University of Szeged 2023, table 4	period of the pair corrected from 4.55025 to 9.100553 d
+triple	A. Tokovinin, Multiple Star Catalog, versions of December 2023 and 19 June 2026, 06393+1341	triple, 706.73 d and 9.10 d, after Czavalinga et al.; velocity 24.0 km/s; no word on a change
+eclipses	D. Chopard-Vilhem, Zenodo 24025988 (version 1.5.0, 2026-11-08); an older version is copied in Snowstar38/eclipses-by-appointment (GitHub)	five dips in TESS sector 6, found near a conjunction of the 706.7-d orbit; no remark on a change
+row	D. Chopard-Vilhem, Zenodo 24615588 (2026-11-28)	in a list of stars from DR3, no result
+eclipses	TESS Eclipsing Binary Catalogue (tessebs.villanova.edu)	staged for the release planned for 2027-01-10, no values shown on 2026-12-26
+close companion	bad-calibrator list of the Jean-Marie Mariotti Center, entry of December 2012	HIP 31828 as a binary; nothing on eclipses; not used here
+close companion	annotation 3266 at the CDS, 2014	page could not be opened; its entry in a web search does not speak of eclipses
+velocity	Fehrenbach et al. 1992, A&AS 95, 541	+24.0 +- 2.2 km/s, seen only in a copy of SIMBAD (alexmensch/stellata, GitHub)
+orbit	Gaia DR3, nss_two_body_orbit (ESA/Gaia/DPAC)	Orbital, 706.731 +- 6.412 d, e 0.415
+orbit	Gaia DR4, nss_two_body_orbit (ESA/Gaia/DPAC)	Orbital 688.07 d and OrbitalAlternative 688.06 d
+class	Gaia DR4, vari_classifier_result (ESA/Gaia/DPAC)	class OTHER; probability of an eclipsing binary 0.036; no row in vari_eclipsing_binary
+orbit	OpenOrbit (El-Badry et al. 2026, arXiv:2612.30798)	687.12 d
+orbit	GAMS (Shahaf et al. 2026, arXiv:2612.15890)	a close pair as companion is allowed (AMRF 0.292)
+row	Green et al. 2023, MNRAS 522, 29	row in the list of all stars searched
+row	JSDC (II/300, II/346), ASAS-SN (II/366), KELT (J/AJ/155/39), LAMOST DR5	rows
+row	R. Pinho, Zenodo 25127549 and rpinho/exotic-star-multiples-2026 (GitHub)	copy of the row of the Multiple Star Catalog
+row	Ekeichi/gaia-companion-hunt and dovvnloading/Open-Space (GitHub); Zenodo 25465171 (TIC 33445288 research object)	copies of the table of Czavalinga et al.
+row	Zenodo 25375754 (transit search in K and M dwarfs, catalogue comparison)	DR3 orbit row and a copy of the VSX row: EA, 4.55025 d; no remark
+row	Zenodo 25633718 (gaia-dr4-dark-companions v1.5.2) and Zenodo 25643413 (GaiaTessSLB v1.1.2)	bare rows, no text on the star
+row	Gaia DR4, all_source_astrometry 3355773092149489664 (ESA/Gaia/DPAC)	astrometric duplicate of the star
+row	grasshoff/vorlesung2019 (GitHub)	copy of the text of Wraight et al.
+row	GitHub: danielJAmoils/gaia-dark-companions, AlchemistChaos/gaia-dr4-dark-companions, HajimeKawahara/GaiaTessSLB, omaraabdul10-coder/GAIA-FP, mepotts/astronomy, JoeStrout/nearby-black-holes, Yiyang-Guo/the-Face-on-Deficit-of-Gaia-Astrometric-Binaries, dutta-arka/Post-AGB-Stars	rows or lists of numbers, no text on the star
+row	JMMC-OpenDev/aspro (GitHub)	HIP 31828 as a calibrator in test files of an observing plan
+star map	GitHub: Yun532/LACT-observation-plan, acilione/universe_visualizer, behrouzz/astronomy, logan-pearce/myastrotools, savir18/STARMAP, studioblaze/gaia-reise, sub-surface/astro-theory, tos-kamiya/zstarview, tos-kamiya/zstarview-vr, triple7/AstroYOLO, volynetstyle/stellune, Aha43/JUranometria, dmoliveira/keplerbound-3d-space-flight-simulator, akwjdioaejgioj24012039siojdaoijwdhawdje/galaxy-map, HacktheUniverse/constellation-deformation, astrobit/astro-101-materials, jrseti/SonATA-feb03-2011, pchev/skychart, electronicsbyjulie/alienorum, PianoPsycopath/Heliochronicon, pu-shd/celeste, arminforoughi/starnav, KSHNKMRJHA/Antariksha, Stellarium/stellarium, kendy-netizen/UniverseExplorer	in star catalogues for maps, teaching or pointing

@@ -1,0 +1,21 @@
+# HD 47451: depth of the eclipses of the pair, per cent of the light, as measured in the band of each survey. kind A = deeper in 2018, B = the other, empty = both together. to_TESS = factor to the TESS band from the model (mean of both solutions), used in Figure 1 only
+year,data,band,kind,depth_percent,error,to_TESS,remark
+1991.7,Hipparcos,Hp,,9.1,1.7,0.79,three points in eclipse
+2003.6,ASAS-3,V,,19.2,2.2,0.78,"three points; middle of two readings (18.1 and 20.3), error from both; one point off the curve"
+2005.9,ASAS-3,V,,14.6,1.0,0.79,
+2007.4,STEREO HI-1A,HI-1,,11.3,,0.90,"printed value of Wraight et al. 2011 (0.130 mag), mean over 2007 to 2010"
+2008.6,ASAS-3,V,,13.8,1.5,0.79,
+2013.0,KELT,R (wide),,7.7,1.1,0.89,
+2013.9,KELT,R (wide),,6.2,1.2,0.90,
+2014.9,KELT,R (wide),,4.3,0.8,0.90,five points in eclipse
+2015.7,MASCARA,400-700 nm,,5.7,0.5,0.83,eleven hours in eclipse
+2019.0,TESS s6,TESS,A,3.37,0.04,1,"middle of two readings (34.1 and 33.3 parts per thousand), error half their difference; third reading 32.9"
+2019.0,TESS s6,TESS,B,3.15,0.08,1,"middle of two readings (32.2 and 30.7 parts per thousand), error half their difference; third reading 30.9"
+2021.8,TESS s43-45,TESS,A,1.76,0.03,1,"middle of two readings (18.0 and 17.3 parts per thousand), error half their difference; third reading 17.4"
+2021.8,TESS s43-45,TESS,B,1.69,0.03,1,"middle of two readings (17.2 and 16.5 parts per thousand), error half their difference; third reading 16.6"
+2023.9,TESS s71-72,TESS,A,0.89,0.02,1,"middle of two readings (9.1 and 8.7 parts per thousand), error half their difference; third reading 8.8"
+2023.9,TESS s71-72,TESS,B,0.84,0.03,1,"middle of two readings (8.7 and 8.2 parts per thousand), error half their difference; third reading 8.3"
+2025.0,TESS s87,TESS,A,0.47,0.01,1,"middle of two readings (4.8 and 4.6 parts per thousand), error half their difference; third reading 4.7"
+2025.0,TESS s87,TESS,B,0.45,0.02,1,"middle of two readings (4.7 and 4.4 parts per thousand), error half their difference; third reading 4.6"
+2026.94,TESS s111,TESS,A,0.051,0.007,1,one eclipse; third reading 0.62 +- 0.20 parts per thousand
+2026.94,TESS s111,TESS,B,0.013,0.005,1,one eclipse; third reading 0.11 +- 0.12 parts per thousand

@@ -1,0 +1,10 @@
+# HD 47451: outer eclipses 2027 to 2029, model forecast from the best fits to all data (both ways round). Loss of light in V above 1 per cent; calendar from BJD (TDB). Twenty fits with other choices of data by the same code put the deepest moment within 0.2 d of these. Fits of a second code that did not use the outer eclipses of 2015 to 2022 gave 9 to 20 June 2027, 19 April to 14 May 2028 and 23 April to 8 May 2029, so allow several days. In June 2027 the star is too close to the Sun.
+event,tilt_deg,deepest,from,to,loss_percent_V,BJD_deepest
+pair in front of the giant,29,2027-06-18 06:14,2027-06-17 16:33,2027-06-19 00:00,11,2461574.8
+pair in front of the giant,150,2027-06-18 06:00,2027-06-17 16:33,2027-06-18 23:16,10,2461574.8
+giant in front of the pair,29,2028-05-10 12:43,2028-05-10 06:57,2028-05-11 14:52,16,2461902.0
+giant in front of the pair,29,2028-05-13 19:40,2028-05-13 18:28,2028-05-13 20:38,1,2461905.3
+giant in front of the pair,150,2028-05-10 12:28,2028-05-10 06:43,2028-05-11 15:07,16,2461902.0
+pair in front of the giant,29,2029-05-05 13:26,2029-05-05 00:43,2029-05-06 07:40,7,2462262.1
+pair in front of the giant,29,2029-05-08 07:12,2029-05-08 03:36,2029-05-08 10:33,2,2462264.8
+pair in front of the giant,150,2029-05-05 12:57,2029-05-05 00:14,2029-05-06 06:43,7,2462262.0
