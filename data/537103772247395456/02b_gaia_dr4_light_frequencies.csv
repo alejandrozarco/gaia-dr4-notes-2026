@@ -1,0 +1,6 @@
+table,column,value
+spurious_signal,phot_g_freq,2.4139106
+spurious_signal,phot_g_freq_fap,-25.851831
+vari_classifier_feature,ls_frequency,2.4139106
+vari_classifier_feature,ls_frequency_fap_log10_g_fov,-25.851831
+vari_classifier_feature,model_half_frequency,1.2069553

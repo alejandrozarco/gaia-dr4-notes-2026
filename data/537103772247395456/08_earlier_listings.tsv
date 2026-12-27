@@ -1,0 +1,19 @@
+kind	listing	where	what_it_says
+orbit	Gaia DR3 and DR4 (DPAC)	gaiadr3.nss_two_body_orbit, gaiadr4.nss_two_body_orbit	DR3 668.2 d (Orbital) and 672.7 d (SB1); DR4 671.0 and 671.7 d
+orbit	OpenOrbit	arXiv:2612.30798	refit of the DR4 orbit
+orbit	Srivastava; Kumar; Hawi	Zenodo 24886963; 25050256; 25208722	rows
+masses	Gaia DR4 nss_masses (DPAC)	gaiadr4.nss_masses	companion 2.63 (2.39-2.90), giant 1.85 (1.49-2.27) Msun, light ratio 0.20
+0.83 d signal	Green et al. 2023, MNRAS 522, 29, table 2 (all stars searched)	VizieR J/MNRAS/522/29	0.828975 d, score 0.947; not in table 3 (candidates)
+0.83 d signal	Gaia DR4 vari_classifier_feature and spurious_signal (DPAC)	data file 02b	0.41427 d, and 0.82853 d in a model with two waves
+0.83 d signal	TESS-SPOC data validation files	MAST	dips every 0.4143 d with unequal odd and even depth; flag for an eclipsing binary off
+0.83 d signal	Planodia, automatic TESS search, sectors 24 and 25	Zenodo 23680631, 23680658	multiples of 0.4143 d, below its own limit
+0.83 d signal	oddurs/starbuster (until 2026-12-26 oddurs/stjarna), pair-clock table of 2026-12-26	GitHub oddurs/starbuster	timing test against the Gaia orbit over 8 sectors with 0.4147 d: companion better than a background star by 14.9 and than the giant by 83; below its limit of 25, so no grade and no statement
+eclipse class	Gaia DR4 vari_classifier_result (DPAC)	gaiadr4.vari_classifier_result	0.77 for eclipsing, 0.93 for other; no best class
+eclipse search	Snowstar38, eclipses-by-appointment	GitHub Snowstar38/eclipses-by-appointment	rank 4036 of a TESS search, not shortlisted
+pair as companion	GAMS, Shahaf, Hallakoun et al.	arXiv:2612.15890	close pair not excluded (P_tr 0.873, not the chance of one), single main-sequence companion excluded (P_ms 0), flag on the mass of the giant
+pair as companion	Universe-search-harness	GitHub thisisformuchfun/Universe-search-harness	remark that a hidden pair could supply the mass
+pair as companion	Bashi & Tokovinin 2024, A&A 692, A247	Zenodo 14218818; copy of the table in 25456074	DR3 orbit tested for a compact triple: 0.16, limit 5
+row	Bustabad, DR3 SB1 orbits	Zenodo 25604419; GitHub luisbustabad-inv/gaia-open-vetting-catalogs	672.7 d orbit; too bright for ZTF
+row	Kawahara, GaiaTessSLB	Zenodo 25629275, 25643413; GitHub HajimeKawahara/GaiaTessSLB	ranked list for white-dwarf or neutron-star companions
+row	other repositories	GitHub Yiyang-Guo/the-Face-on-Deficit-of-Gaia-Astrometric-Binaries, danielJAmoils/gaia-dark-companions, Wilhelm-svg/Gaia-Long-Dimming-Discovery-Project, RajveerKapoor/space, omaraabdul10-coder/GAIA-FP, haniyehtajer/behLux, sudoghut/astrolab, rpinho	orbit, mass or star data
+row	other records	Zenodo 25375754, 25023698, 8116919, 8117205	id or orbit row

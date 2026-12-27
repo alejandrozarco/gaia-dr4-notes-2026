@@ -1,6 +1,6 @@
 # Gaia DR4 notes, 2026
 
-Status: comparisons of public catalogue and survey data, not peer reviewed. Date of this record: 2026-12-21 (UTC). Author: A. Zarco.
+Status: comparisons of public catalogue and survey data, not peer reviewed. Date of this record: 2026-12-27 (UTC). Author: A. Zarco.
 
 > [!IMPORTANT]
 > **Produced by AI models** under the direction of the repository owner; not peer reviewed, and not checked by a
@@ -45,12 +45,13 @@ were found.
 | 11 | Gaia DR4 5481734177988936576 (TOI-4505, TIC 150299840) | [a lengthening transit of the planet candidate TOI-4505.01 and the 636-d companion in DPAC's orbit tables](docs/11_Gaia_DR4_5481734177988936576.md) | the timing test is not decisive (it depends on how the star's pulsations are removed); the ground-based durations scatter; the planet is a candidate without a mass; the cause of the duration change is not shown | the orbits and the companion mass are DPAC's (DR4 tables); Dong et al. 2021 named the transit-timing variations; a Zenodo exomoon-search table (2026-12-06) lists a duration statistic for the planet without comment; the GitHub repository derek/transit-trials re-tested the planet and recorded the DR4 orbit for it (2026-12-02); no earlier record of a duration change or of a link to the companion was found in the sources searched (listed in the note) |
 | 12 | Gaia DR4 5700697039585140608 (TIC 11303269) | [a K dwarf in a 1412-d astrometric orbit with a possible dark companion of about 1.3-1.7 Msun](docs/12_Gaia_DR4_5700697039585140608.md) | no radial velocity: the orbit is tested only with Gaia astrometry, and a refit that passes the same tests also reproduced an orbit that radial velocities contradict; a massive white dwarf is as possible as a neutron star; an inner white dwarf + M dwarf pair is not excluded; one GitHub repository could not be searched | the orbit and DPAC's companion mass of 1.49 Msun are DPAC's; the GAMS triage catalogue (Shahaf et al., arXiv:2612.15890, 2026-12-09) places the orbit in its class III (companion of at least 1.48 Msun) without naming the star in the paper; the star is a row, without a claim, of tables in Zenodo 10.5281/zenodo.24883529 (S. Stahl, 2026-12-06), of the GitHub repository Wilhelm-svg/Gaia-Long-Dimming-Discovery-Project (2026-12-09) and of a sample table in Zenodo records of G. Kumar |
 | 13 | Gaia DR4 1625373404725030528 (TOI-1131.01, TIC 198213332) | [TESS transit times that follow the Gaia DR4 1375-d orbit of the host with the sign and size expected for the companion](docs/13_Gaia_DR4_1625373404725030528.md) | the two timing measurements use the same TESS light curves; s is 1.9-2.3 sigma from DPAC's central mass ratio; the 0.12" companion B and unrelated stars are not excluded as the source; ETD O-C points behind a login and 17 large Zenodo records were not read | the pairing of the TOI with the DR4 SB1 orbit is J. Eastman's (jdeast/EXOZIPPy issue #644, 2026-12-03); the orbit and masses are DPAC's; the per-transit times used for the second measurement are K. Pearson's (Exoplanet Science Lab); census rows of munimtechnologies/gaia-orbit-transits and derek/transit-trials; the possible-EB and false-positive notes of Guerrero et al. 2021, Triple-9 and TFOP |
+| 14 | Gaia DR4 537103772247395456 (TIC 407212972) | [a possible close eclipsing pair as the companion of a giant on the Gaia DR4 671.7-d orbit](docs/14_Gaia_DR4_537103772247395456.md) | the timing rests on TESS alone; ASAS-SN and Gaia light give only weak support; TESS saw about half of the outer orbit | the orbit is DPAC's; the 0.83-d signal is in Green et al. 2023 and in DPAC's tables; GAMS does not exclude a close pair; the GitHub project oddurs/starbuster made the same kind of timing test on the star (2026-12-26), below its own limit and without a grade |
 
 ## Layout
 
 - `docs/` : one page per note (the text of the record).
 - `data/<Gaia DR4 source id>/` : the catalogue rows used and the derived tables, with a `README.md` describing each file.
-- `scripts/<Gaia DR4 source id>/` : the scripts that produced the tables, with a `README.md` (notes 1-8 and 11; notes 9 and 10 have
+- `scripts/<Gaia DR4 source id>/` : the scripts that produced the tables, with a `README.md` (notes 1-8 and 11-14; notes 9 and 10 have
   no script folder: the `README.md` of their data folders says how each derived file was made).
 - `scripts/common/` : `mass_from_catalogue_row.py`, the companion mass from a DR4 orbit row (notes 2-7, 9 and 10).
 - `figures/` : figures referred to by the notes.

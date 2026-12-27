@@ -1,0 +1,2 @@
+source_id,m1,m1_lower,m1_upper,m2,m2_lower,m2_upper,fluxratio,fluxratio_lower,fluxratio_upper,combination_method,m1_ref
+537103772247395456,1.8488252,1.4856732,2.2743561,2.6321359,2.3943164,2.8988657,0.1983504,0.18612365,0.21192047,ORBITAL_SB1_M1,IsocLum_A0map_MHphot

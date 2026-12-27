@@ -1,0 +1,2 @@
+designation,source_id,ref_epoch,ra,ra_error,dec,dec_error,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,tentative_parallax_bias,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,bp_rp,radial_velocity,radial_velocity_error,teff,logg
+Gaia DR4 537103772247395456,537103772247395456,2017.5,6.514085105918933,0.02159992,71.62313067635925,0.030055653,2.109558463136354,0.007983635,-10.502681583606453,0.004470519,-6.292788574410095,0.0047822874,-0.0566164503001442,9.402819,10.02101,8.622969,1.3980417,-19.891947,0.06789888,5171.744,2.9890327
