@@ -213,6 +213,26 @@ pixel scales (13.24 to 13.27 mas per pixel) and was replaced by one with the sca
 disagreed, before any orbit fit; the artificial-pair tests of that reduction used fewer pairs than its rule had asked for; the note had said
 that the background galaxy was not tested, which was then done. The original team was not asked before the note was posted.
 
+**Note 16 (HD 47451 = Gaia DR4 3355773092148236288, added 2026-12-27).** The star came from runs of a Claude
+model that looked in TESS for close pairs inside DR4 orbits of evolved stars; the fading was seen on 2026-12-26 when the
+depths of several sectors were compared, so the selection was made after seeing the data. Further runs on 2026-12-26 and
+2026-12-27 read older surveys and the DR4 spectra, fitted three-body models with two programs written separately,
+checked each other's results and searched for earlier records. None of them was blind to the earlier numbers, and most
+of them used the same files. Corrections during the work: older texts of ours said that DR4 gives no velocities for the
+star, but it has 29 epoch spectra; one run had stated that the other way round of the outer orbit (tilt about 150 deg)
+is excluded, which was wrong, because its fits for that way had started only at outer periods that miss the right one,
+and a separate check found a much better fit there, so both ways are given; the errors of two TESS sectors were far too
+large in the first data file of that check and were repaired after a look at the first result, which moved the
+difference between the two ways from 85 to 129 in chi2; the first best models of the second program did not match the
+end of the second dip of October 2021, which they had not seen, and those images were then added to the data; in one of
+four made-up systems the search of the second program ended in a wrong solution; the test of a pair without a third star
+was at first reported as failed by at least 126, while two of its runs were worse by only 27 and 32, under the limit of
+50, and the note says so. One fit that ended in February 2027 was set aside after its result was seen (see the data
+README). The control star for the TESS images and the depth of a control in STEREO/HI-2 failed. A
+third, short reading of the TESS images and of the spectra, with its rule written first, was made on 2026-12-27; its
+scripts are included, those of the fits are not. The authors of the earlier work on this triple were not asked before
+the note was posted.
+
 **What the software checks and what is trusted.** The catalogue values (Gaia DR4 and DR3, UKIRT Hemisphere Survey,
 Pan-STARRS1, 2MASS) are taken as published. Spectral type, temperature and luminosity come from published relations
 (Dupuy & Liu 2012; Filippazzo et al. 2015; Kirkpatrick et al. 2021), whose coefficients were transcribed from the papers

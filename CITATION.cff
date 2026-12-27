@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.15"
+version: "v0.3.16"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
@@ -62,6 +62,11 @@ abstract: >-
   an eccentricity of 0.66 and a total mass of 0.143 +- 0.006 solar masses; the pair, almost all of its images and a
   preliminary 4.1-yr orbit (2006-2007) are the work of D. Golimowski, D. Minniti, T. Henry and H. Ford, and the Gaia
   signal and its explanation are DPAC's (v0.3.15).
+
+  Note 16: HD 47451 (TIC 308384711, Gaia DR4 3355773092148236288), a known 9.1-d eclipsing pair and candidate triple
+  (Wraight et al. 2011; Czavalinga et al. 2023); its eclipses faded from about 14 per cent in 2005-2009 to about 0.03
+  per cent in December 2026, consistent with a slow turning of the pair's orbit by the star on DPAC's 688-d orbit, and
+  possibly end in 2027; the tilt between the orbits is about 29 or about 150 deg (v0.3.16).
   Not peer reviewed; nothing here is confirmed and no priority is claimed.
 keywords:
   - Gaia DR4
@@ -107,4 +112,9 @@ keywords:
   - GJ 1001BC
   - LHS 102BC
   - visual binaries
+  - Gaia DR4 3355773092148236288
+  - HD 47451
+  - HIP 31828
+  - TIC 308384711
+  - triple stars
 license: CC-BY-4.0
