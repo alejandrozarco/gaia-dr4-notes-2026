@@ -5,7 +5,7 @@ and astropy. `orbit_refit.py` is the same script as in `scripts/2377953104931858
 
 | file | content |
 |---|---|
-| `orbit_refit.py` | refit of the epoch astrometry with one orbit; tests for an acceleration, a second period, scan-angle harmonics and a difference between the two halves of the time span (data file 09) |
+| `orbit_refit.py` | refit of the epoch astrometry with one orbit; tests for an acceleration, a second period, scan-angle harmonics and a difference between the earlier and later halves of the observations, split at the median date (data file 09) |
 | `../common/mass_from_catalogue_row.py` | companion mass from the catalogue row (data files 08 and 10) |
 
 Commands, from this folder (`D=../../data/4189125046835748352`):

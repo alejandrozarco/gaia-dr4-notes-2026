@@ -1,0 +1,68 @@
+A later separate measurement of the transit duration of TOI-4505.01 against time (note 11). Added 2026-12-28.
+Compiled by hand from the output files of two programs; this file is not a script output. The two programs were written
+separately from the scripts of this repository and from each other. Both read the same TESS light curves as the note (SPOC 120-s
+light curves of sectors 28-36, 38, 39, 61-69, 87-90 and 93-98, TESS-SPOC 1800-s light curves of sectors 1-13, quality flag 0),
+so they are two more codes on the same raw data and not a second data set. Every number is from one program.
+T14 = total duration, T12 = ingress, W50 = T14 - T12 = width at half depth; minutes and minutes per year.
+"control spread" = rms of the same measure for made-up transits of constant shape (k 0.0835, a/R 15.93, b 0.67) put into the
+real light curves at other phases of the 19.47-d clock, with the real transits cut out. It is the error to use for a slope.
+Pulsations: sinusoids fitted to the light outside the transits were taken off per sector in both programs.
+Limb darkening was fixed in every transit-model fit: (0.169, 0.329) unless another pair is named.
+
+A. Program A: 40 transits in 31 sectors; 120-s data binned to 6 min; controls at 21 other phases.
+   Numbers from its output files report.txt and report2.txt.
+   year group (mean year, transits) | trapezoid T14 | a/R fixed at 15.93: T14, b | a/R free: T14, b, a/R, density in solar units
+   2018-19 (2018.98,  7)            | 417.1         | 438.2, 0.755              | 422.2, 0.669, 18.07, 0.209
+   2020-21 (2021.05, 11)            | 441.8         | 465.4, 0.696              | 447.9, 0.542, 18.65, 0.230
+   2023    (2023.41,  9)            | 472.3         | 491.4, 0.638              | 477.4, 0.471, 18.22, 0.214
+   2025    (2025.51, 13)            | 486.8         | 502.7, 0.610              | 493.8, 0.515, 17.24, 0.182
+   slope of T14 over sectors (weighted) and its control spread:
+      trapezoid, all 31 sectors                  +10.46   control spread 2.11
+      trapezoid, 24 sectors at 120 s             +10.39   control spread 2.38
+      a/R fixed at 15.93, all 31 sectors          +9.47   control spread 0.70
+      a/R fixed at 15.93, 24 sectors at 120 s     +8.58   control spread 0.82   (note 11: +8.5 +- 0.8 for 25 sectors)
+   slope of b, a/R fixed at 15.93, all 31 sectors: -0.0217 per year (note 11: -0.0194 +- 0.0014)
+   a made-up growth of 8.5 min/yr comes back as 8.42 (a/R fixed) and 8.59 (trapezoid)
+   a/R free, the same fit on made-up transits with a true a/R of 15.93: median 15.44, 15.21, 15.18, 14.58 by year group
+   a/R free with limb darkening (0.35, 0.25), the three 120-s year groups: a/R 18.19 to 19.51, density 0.213 to 0.263 solar
+   one fit with a single a/R for all year groups: a/R 17.94 (density 0.204), b 0.663, 0.593, 0.497, 0.449 by year group,
+      which is about -0.033 per year between 2018.98 and 2025.51
+
+B. Program B: 41 transits in 32 sectors; 120-s data binned to 10 min; controls at 17 other phases.
+   Numbers from its output files report_t1.txt and ar_model_report.txt.
+   year group | trapezoid T14, W50 | the same for made-up transits of constant shape (mean +- rms): T14, W50
+   2018-19    | 430.8, 354.0       | 475.5 +- 6.2, 399.3 +- 2.4
+   2020-21    | 446.7, 387.5       | 472.5 +- 4.2, 400.0 +- 3.3
+   2023       | 470.6, 412.8       | 472.9 +- 4.7, 399.5 +- 3.5
+   2025       | 482.8, 429.1       | 477.2 +- 6.1, 401.4 +- 3.6
+   slope over sectors (weighted) and its control spread:
+      T14, all 32 sectors                         +6.99   control spread 2.20
+      T14, 23 sectors at 120 s                    +7.94   control spread 2.44 (the constant runs have a mean of +1.53 here; not understood)
+      W50, all 32 sectors                        +10.79   control spread 0.84
+      W50, 23 sectors at 120 s                    +9.27   control spread 1.30
+   a made-up growth of 8.5 min/yr in T14 comes back as +8.90 (5.84 to 10.93) in T14 and as +9.80 in W50
+   a/R free (a transit model of its own, fitted to the stack of each year group): a/R 16.71, 18.57, 17.54, 18.26;
+      b 0.72, 0.55, 0.53, 0.42. Made-up transits with a true a/R of 15.93: mean 16.03, 15.86, 15.71, 15.91; the largest of 68
+      fits is 16.73. Made-up transits with a true a/R of 18.3: mean 17.41, 17.73, 17.54, 16.66 (a low reading could not tell:
+      some of these come back below 16.75)
+      density for a circular orbit, the three 120-s year groups: 0.191 to 0.227 solar; with limb darkening (0.35, 0.25):
+      a/R 18.75 to 19.70, 0.233 to 0.271 solar. An a/R of 15.93 is 0.143 solar
+
+C. Beside them: the year groups of this note's files (a/R fixed at 15.927)
+   file 02 (original light curves):  445.4, 466.8, 494.1, 503.5
+   file 03 (pulsations removed):     471.9, 466.8, 493.0, 503.9
+   The 2018-19 value of file 03 (471.9 min) was not reproduced by program A (438.2 min with a/R fixed and the pulsations
+   taken off); file 02 has 445.4 min.
+
+D. Limits
+   One code each, on the same raw data. Limb darkening fixed. No light curves other than those of TESS. The 2018-19 group is
+   30-min data. The a/R-free fit of the year groups was in the rule of program A; its single-a/R fit, the other limb
+   darkening and the made-up transits with a/R 18.3, and all a/R fits of program B, were added after the main results had
+   been seen.
+
+E. Rule files of the two programs (kept by the author; not part of this repository; times in UTC from the work logs)
+   program A, rule:        sha256 dff51eca56577d09524513adb5eddf49fcb514600864d6a4ae82325491e436d6, logged 2026-12-28 03:06:39,
+                           before that program opened any TESS light curve of the star; it knew this note's values
+   program A, addendum 1:  sha256 3f086bab5d41810ca7d41520adb0d69511d11830fce47aa27e7a3af1f89965a4, logged 2026-12-28 03:17:26
+   program B, rule:        sha256 3bf5425964977d516d134ea2e4a3d0bb88064e12b87462f7b18e0ed27246abed, logged 2026-12-28 04:02:22;
+                           not blind: it knew the results of program A

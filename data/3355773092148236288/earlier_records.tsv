@@ -14,6 +14,8 @@ close companion	annotation 3266 at the CDS, 2014	page could not be opened; its e
 velocity	Fehrenbach et al. 1992, A&AS 95, 541	+24.0 +- 2.2 km/s, seen only in a copy of SIMBAD (alexmensch/stellata, GitHub)
 orbit	Gaia DR3, nss_two_body_orbit (ESA/Gaia/DPAC)	Orbital, 706.731 +- 6.412 d, e 0.415
 orbit	Gaia DR4, nss_two_body_orbit (ESA/Gaia/DPAC)	Orbital 688.07 d and OrbitalAlternative 688.06 d
+velocity	Gaia DR4, all_source_rvs (ESA/Gaia/DPAC)	double-lined in all 29 transits (rv_assumed_sb2 true, fraction_double_lined 1.0); no valid single velocity (row added 2026-12-28)
+mass	Gaia DR4, nss_masses (ESA/Gaia/DPAC)	ORBITAL_M1: star 2.03 (1.85-2.09) Msun, companion 0.71 to 1.71 Msun, flux ratio below 0.29, flag M (row added 2026-12-28)
 class	Gaia DR4, vari_classifier_result (ESA/Gaia/DPAC)	class OTHER; probability of an eclipsing binary 0.036; no row in vari_eclipsing_binary
 orbit	OpenOrbit (El-Badry et al. 2026, arXiv:2612.30798)	687.12 d
 orbit	GAMS (Shahaf et al. 2026, arXiv:2612.15890)	a close pair as companion is allowed (AMRF 0.292)

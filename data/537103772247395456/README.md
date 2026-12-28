@@ -6,7 +6,7 @@ Rows as retrieved on 2026-12-25 (UTC). "Derived" marks tables computed here. BTJ
 |---|---|
 | `01_gaia_dr4_nss_two_body_orbit.csv` | `gaiadr4.nss_two_body_orbit` rows: SB1 and Orbital (columns without a value left out) |
 | `01b_gaia_dr4_gaia_source.csv` | selected columns of the `gaiadr4.gaia_source` row |
-| `02_gaia_dr4_nss_masses.csv` | `gaiadr4.nss_masses` row |
+| `02_gaia_dr4_nss_masses.csv` | `gaiadr4.nss_masses` row; five columns left out, among them `flag`, which is M (DPAC's mass warning) |
 | `02b_gaia_dr4_light_frequencies.csv` | the light signal in DPAC's tables: frequencies per day from `spurious_signal` and `vari_classifier_feature` |
 | `03_time_shifts.tsv` | time shift of the 0.83-d dips per half sector of TESS, with error and what is left over after the fit (derived) |
 | `04_folded_light.tsv` | folded TESS light with the delay taken out, 80 phase bins (derived) |

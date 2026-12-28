@@ -7,7 +7,7 @@ DR3 and DR2", its independent check and a check added after the results; see the
 
 | file | content |
 |---|---|
-| `orbit_refit.py` | refit of the epoch astrometry with one orbit; tests for an acceleration, a second period, scan-angle harmonics and a difference between the two halves of the time span (data file 09) |
+| `orbit_refit.py` | refit of the epoch astrometry with one orbit; tests for an acceleration, a second period, scan-angle harmonics and a difference between the earlier and later halves of the observations, split at the median date (data file 09) |
 | `../common/mass_from_catalogue_row.py` | companion mass from the catalogue row (data file 08) |
 | `fold_test.py` | the same refit with parts of the time span left out (each calendar year, each of 5 and of 9 equal parts, each transit) and the companion mass for each (data files 10 and 11; added 2026-12-05) |
 | `random_drop.py` | the same refit with six transits chosen at random left out, 200 times, as a comparison for leaving out 2016 (data file 10; added 2026-12-05) |

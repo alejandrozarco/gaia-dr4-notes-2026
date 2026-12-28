@@ -1,0 +1,24 @@
+TYC 6539-352-1           P 719.9650 +- 0.0185 d  mid-eclipse 2457410.221 +- 0.076  length 47.23  ingress 2.36  {'DASCH_blue': 0.624, 'ASAS3_V': 0.135, 'ASASSN_V': 0.134, 'ASASSN_g': 0.266}  eclipses with data 39   [table 719.9650 2457410.221]
+    hold-out: 1 eclipses, seen +0.59 d from the forecast, errors 0.95 (seen) and 2.36 (forecast): +0.23 sigma
+TYC 8331-1279-1          P 96.4836 +- 0.0002 d  mid-eclipse 2457895.058 +- 0.004  length 3.11  ingress 0.98  {'DASCH_blue': 0.215, 'ASAS3_V': 0.177, 'ASASSN_V': 0.179, 'ASASSN_g': 0.199}  eclipses with data 148   [table 96.4836 2457895.058]
+    hold-out: 4 eclipses, seen +0.04 d from the forecast, errors 0.06 (seen) and 0.16 (forecast): +0.23 sigma
+TYC 8698-1176-1          P 1740.6862 +- 0.1505 d  mid-eclipse 2459630.809 +- 1.131  length 102.05  ingress 19.56  {'DASCH_blue': 0.432, 'ASAS3_V': 0.367, 'ASASSN_V': 0.421, 'ASASSN_g': 0.416}  eclipses with data 21   [table 1740.6864 2459630.808]
+    hold-out: not covered
+TYC 1315-689-1           P 1550.5235 +- 0.1766 d  mid-eclipse 2457842.472 +- 0.536  length 55.90  ingress 2.80  {'DASCH_blue': 0.309, 'ASAS3_V': 0.142, 'ASASSN_V': 0.139, 'ASASSN_g': 0.232}  eclipses with data 20   [table 1550.5236 2457842.472]
+    hold-out: 1 eclipses, seen -1.56 d from the forecast, errors 1.95 (seen) and 3.15 (forecast): -0.42 sigma
+TYC 8319-1664-1          P 824.4733 +- 0.0422 d  mid-eclipse 2457375.005 +- 0.343  length 25.98  ingress 1.30  {'DASCH_blue': 0.256, 'ASAS3_V': 0.07, 'ASASSN_V': 0.084, 'ASASSN_g': 0.146}  eclipses with data 24   [table 824.4732 2457374.997]
+    hold-out: not covered
+TYC 7870-63-1            P 168.3364 +- 0.0012 d  mid-eclipse 2457993.810 +- 0.108  length 7.74  ingress 0.80  {'DASCH_blue': 0.339, 'ASAS3_V': 0.179, 'ASASSN_V': 0.172, 'ASASSN_g': 0.266}  eclipses with data 93   [table 168.3364 2457993.810]
+    hold-out: 1 eclipses, seen -0.10 d from the forecast, errors 0.29 (seen) and 0.39 (forecast): -0.20 sigma
+TYC 4313-1117-1          P 112.7279 +- 0.0005 d  mid-eclipse 2457890.413 +- 0.022  length 3.50  ingress 0.36  {'DASCH_blue': 0.247, 'ASASSN_V': 0.126, 'ASASSN_g': 0.157}  eclipses with data 90   [table 112.7279 2457890.413]
+    hold-out: 4 eclipses, seen -0.13 d from the forecast, errors 0.07 (seen) and 0.18 (forecast): -0.70 sigma
+TYC 2917-1206-1          P 79.3730 +- 0.0004 d  mid-eclipse 2457901.771 +- 0.013  length 5.50  ingress 0.59  {'DASCH_blue': 0.366, 'ASASSN_V': 0.182, 'ASASSN_g': 0.269}  eclipses with data 130   [table 79.3730 2457901.771]
+    hold-out: 6 eclipses, seen -0.07 d from the forecast, errors 0.14 (seen) and 0.27 (forecast): -0.22 sigma
+TYC 3664-1733-1          P 72.3005 +- 0.0001 d  mid-eclipse 2457918.063 +- 0.002  length 0.80  ingress 0.60  {'DASCH_blue': 0.533, 'ASASSN_V': 0.379, 'ASASSN_g': 0.44}  eclipses with data 92   [table 72.3005 2457918.063]
+    hold-out: 3 eclipses, seen +0.01 d from the forecast, errors 0.06 (seen) and 0.04 (forecast): +0.15 sigma
+TYC 3732-223-1           P 61.8988 +- 0.0002 d  mid-eclipse 2457965.204 +- 0.046  length 3.24  ingress 0.35  {'DASCH_blue': 0.158, 'ASASSN_V': 0.081, 'ASASSN_g': 0.098}  eclipses with data 135   [table 61.8988 2457965.204]
+    hold-out: 5 eclipses, seen -0.08 d from the forecast, errors 0.14 (seen) and 0.16 (forecast): -0.38 sigma
+Cl Melotte 20 243        P 38.5363 +- 0.0001 d  mid-eclipse 2457927.875 +- 0.017  length 1.68  ingress 0.23  {'DASCH_blue': 0.201, 'ASASSN_V': 0.143, 'ASASSN_g': 0.172}  eclipses with data 174   [table 38.5363 2457927.875]
+    hold-out: 6 eclipses, seen -0.08 d from the forecast, errors 0.12 (seen) and 0.08 (forecast): -0.59 sigma
+TYC 8331-1279-1 shallow  P 96.4845 +- 0.0005 d  mid-eclipse 2457950.258 +- 0.036  length 2.39  ingress 0.98  {'DASCH_blue': 0.068, 'ASAS3_V': 0.055, 'ASASSN_V': 0.054, 'ASASSN_g': 0.056}  eclipses with data 99   [table 96.4847 2457950.227]
+hold-out, 9 stars: rms 0.39, largest 0.70 sigma

@@ -6,7 +6,7 @@ is in data files 14, 15 and 16. They need numpy, scipy, pandas and astropy.
 | file | content |
 |---|---|
 | `rv_check.py` | fits of the epoch radial velocities against the DR4 orbit, and a period search of the velocities alone (data files 12, 13 and 15) |
-| `orbit_refit.py` | refit of the epoch astrometry with one orbit; tests for an acceleration, a second period, scan-angle harmonics and a difference between the two halves of the time span (data file 16) |
+| `orbit_refit.py` | refit of the epoch astrometry with one orbit; tests for an acceleration, a second period, scan-angle harmonics and a difference between the earlier and later halves of the observations, split at the median date (data file 16) |
 | `../common/mass_from_catalogue_row.py` | companion mass from the catalogue rows (data file 14) |
 
 Commands, from this folder (`D=../../data/2377953104931858944`):

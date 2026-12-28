@@ -1,0 +1,8 @@
+How predictions_2027.csv is to be tested (written 25 December 2026, before any data of 2027)
+1. Data: public ASAS-SN Sky Patrol g photometry of 2027, with the same cuts and running median as in this work.
+2. For each predicted eclipse the length, ingress and g depth of the table are held, and only one shift in time is fitted.
+3. Covered: at least 3 nights inside half the length and 5 outside within 2 lengths. Otherwise "not covered".
+4. Holds: a drop of at least half the expected depth, and a shift below 3 times the error given. Fails: covered, and one of the two is missing.
+5. TYC 6539-352-1 and TYC 8331-1279-1 are judged alone, the others as a group (the share that holds).
+6. Errors are one sigma. They were not made smaller, although the test on 2025-2026 gave shifts of only 0.39 sigma rms.
+SHA-256 of predictions_2027.csv: b8505f31098f5342f8ae8676402f917af643452ab1f20bf0dbd7ee384c7500e1

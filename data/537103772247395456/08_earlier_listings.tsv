@@ -14,6 +14,6 @@ pair as companion	GAMS, Shahaf, Hallakoun et al.	arXiv:2612.15890	close pair not
 pair as companion	Universe-search-harness	GitHub thisisformuchfun/Universe-search-harness	remark that a hidden pair could supply the mass
 pair as companion	Bashi & Tokovinin 2024, A&A 692, A247	Zenodo 14218818; copy of the table in 25456074	DR3 orbit tested for a compact triple: 0.16, limit 5
 row	Bustabad, DR3 SB1 orbits	Zenodo 25604419; GitHub luisbustabad-inv/gaia-open-vetting-catalogs	672.7 d orbit; too bright for ZTF
-row	Kawahara, GaiaTessSLB	Zenodo 25629275, 25643413; GitHub HajimeKawahara/GaiaTessSLB	ranked list for white-dwarf or neutron-star companions
+row	Kawahara, GaiaTessSLB	Zenodo 25629275, 25643413; GitHub HajimeKawahara/GaiaTessSLB	ranked list for neutron-star or black-hole companions
 row	other repositories	GitHub Yiyang-Guo/the-Face-on-Deficit-of-Gaia-Astrometric-Binaries, danielJAmoils/gaia-dark-companions, Wilhelm-svg/Gaia-Long-Dimming-Discovery-Project, RajveerKapoor/space, omaraabdul10-coder/GAIA-FP, haniyehtajer/behLux, sudoghut/astrolab, rpinho	orbit, mass or star data
 row	other records	Zenodo 25375754, 25023698, 8116919, 8117205	id or orbit row

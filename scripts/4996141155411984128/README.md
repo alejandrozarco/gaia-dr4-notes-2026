@@ -5,7 +5,7 @@ and need no download.
 
 | file | content |
 |---|---|
-| `fit_orbit.py` | orbit from the positions, alone or with the Gaia transits; all tests of the note; predictions (data file 08) |
+| `fit_orbit.py` | orbit from the positions, alone or with the Gaia transits; all tests of the note but the one with the G magnitudes (data file 16; its code is not included); predictions (data file 08) |
 | `rescale_positions.py` | makes the position tables 01 and 03 from the positions as measured (files 11 and 03), the NACO north (file 12) and the S13 pixel scale |
 | `published_orbit.py` | the elements printed by the original team in 2007 next to the positions of file 01 |
 | `frames_to_bands.py` | averages the per-frame positions (file 14) and compares them with file 11 |

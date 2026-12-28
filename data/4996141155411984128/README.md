@@ -20,10 +20,12 @@ table are comments.
 | `13_visibility_paranal.csv` | highest altitude of the pair in a dark sky at Paranal and predicted separation, October 2027 to October 2028 (derived; `visibility.py`) |
 | `14_positions_by_frame.csv` | reductions 3 and 4 per NACO S13 frame, with the ESO file name, light ratio and chi2 (derived). The weak night of June 2008 is not in it |
 | `15_naco_s13_scale_nights.csv` | pixel scale and orientation of the S13 camera per night from star clusters against Gaia DR4 (derived) |
+| `16_gaia_g_vs_orbit.csv` | G magnitude of the blend per Gaia transit (public DR4 epoch photometry, minus the median) with the separation, position angle and along-scan separation that the orbit of file 08 predicts for that transit (derived; added 2026-12-28; the code is not included; the three lines that start with # are comments and stand before the header line) |
 
-**Total errors.** File 08 holds formal errors only. The total errors in the note add, in quadrature, the standard deviation of reductions 1 to
-4 (all with the same scale and north) and, for the mass, 0.0003 Msun for the common S13 scale error. For the mass this is 0.0025, 0.0052 and
-0.0003, together 0.0058, given as 0.006 Msun. With values that share most frames this remains partly a judgement.
+**Total errors.** File 08 holds formal errors only. The total errors in the note add, in quadrature, the standard deviation of
+reductions 1 to 4 (all with the same scale and north) and, for the mass, 0.0003 Msun for the common S13 scale error. For the
+mass this is 0.0025, 0.0052 and 0.0003, together 0.0058, given as 0.006 Msun; for the period 0.30 and 0.14 d, together 0.33 d,
+given as 0.4 d. With values that share most frames this remains partly a judgement.
 
 **The reductions.** 1 and 2: older working reductions. 3: fit of the fringes in the Fourier plane with a free smooth transfer function (HST
 NICMOS and 2013: image plane). 4: image plane, star image as a free sum of B-splines. 5: image plane, diffraction image of the telescope with
