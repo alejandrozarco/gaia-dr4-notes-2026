@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.16"
+version: "v0.3.17"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
   - family-names: Zarco
     given-names: A.
-date-released: "2026-12-27"
+date-released: "2026-12-28"
 repository-code: "https://github.com/alejandrozarco/gaia-dr4-notes-2026"
 abstract: >-
   Notes on objects in the public Gaia DR4 tables that may be worth following up, with the catalogue rows used, derived
@@ -36,14 +36,14 @@ abstract: >-
   motion are consistent with the DR4 orbit seen through DR3's observations, which DR4 shares (the DR2 comparison is not a
   pass under the note's rule), and later listings by others are credited (v0.3.13). Note 8: Gaia DR4 4656539225192186112 (TOI-124), a 1.84-d
   eclipsing pair that is possibly the companion on the Gaia DR4 864-d orbit; the 2020-2021 TESS sectors follow the same
-  trends, and an APOGEE velocity and eight CORALIE velocities agree with DPAC's spectroscopic orbit (v0.3.7). Note 9: Gaia DR4 4283666073144236032
+  trends, and an APOGEE velocity and six of eight CORALIE velocities (the last two were left out) agree with DPAC's 864-d orbit (v0.3.7). Note 9: Gaia DR4 4283666073144236032
   (HD 173195), a K dwarf at 19.9 pc in a 557-d orbit seen edge-on with a possible dark companion of about 0.63 solar
   masses, consistent with a white dwarf; the orbit, the mass and the white-dwarf-candidate flag are DPAC's. Note 10: Gaia
   DR4 5870509841674585472 (TIC 208094101), a G dwarf in a 136.6-d astrometric orbit with a possible dark companion of about
   1.2-1.4 solar masses; the orbits and DPAC's mass of 1.40 solar masses are DPAC's, and a public GitHub repository
   (danielJAmoils/gaia-dark-companions) had listed the star as a candidate before the note. Note 11: Gaia DR4
   5481734177988936576 (TOI-4505, TIC 150299840), whose transiting planet candidate TOI-4505.01 shows a transit duration that
-  lengthens by about 8 minutes per year in TESS data from 2018 to 2025; DPAC's tables give a 636-d orbit with a companion of
+  is about 37 minutes longer in 2025 than in 2020-2021 in TESS data (about 8 minutes per year if the change is steady); DPAC's tables give a 636-d orbit with a companion of
   about 0.23 solar masses, and the note tests whether that companion can cause both the duration change and the
   transit-timing variations (compatible, not decisive). Note 12: Gaia DR4 5700697039585140608 (TIC 11303269), a K dwarf in
   a 1412-d astrometric orbit with a possible dark companion of about 1.3-1.7 solar masses; the orbit and DPAC's mass of
@@ -54,12 +54,12 @@ abstract: >-
   of the TOI with the orbit was described before by J. Eastman, and the orbit and masses are DPAC's.
   Note 14: TIC 407212972 (Gaia DR4 537103772247395456), whose 0.83-d dips in TESS come early and late in step
   with the DR4 671.7-d orbit, so they possibly come from a close pair that is the companion of the giant (mass ratio
-  giant / pair 0.76 +- 0.025, from TESS alone); the orbit is DPAC's, the 0.83-d signal was public (Green et al. 2023;
+  giant / pair 0.76 +- 0.025, from the TESS times and DPAC's orbit); the orbit is DPAC's, the 0.83-d signal was public (Green et al. 2023;
   DPAC), and the GitHub project oddurs/starbuster had made the same kind of timing test on the star without a grade.
 
   Note 15: GJ 1001BC (LHS 102BC, Gaia DR4 4996141155411984128), a known pair of L dwarfs; archive HST and VLT/NACO
   images of 2002-2013 fitted together with the Gaia DR4 epoch astrometry give a possible relative orbit of 727.6 d with
-  an eccentricity of 0.66 and a total mass of 0.143 +- 0.006 solar masses; the pair, almost all of its images and a
+  an eccentricity of 0.66 and a total mass of 0.143 +- 0.006 solar masses; the pair, most of its images and a
   preliminary 4.1-yr orbit (2006-2007) are the work of D. Golimowski, D. Minniti, T. Henry and H. Ford, and the Gaia
   signal and its explanation are DPAC's (v0.3.15).
 
@@ -67,6 +67,12 @@ abstract: >-
   (Wraight et al. 2011; Czavalinga et al. 2023); its eclipses faded from about 14 per cent in 2005-2009 to about 0.03
   per cent in December 2026, consistent with a slow turning of the pair's orbit by the star on DPAC's 688-d orbit, and
   possibly end in 2027; the tilt between the orbits is about 29 or about 150 deg (v0.3.16).
+
+  Note 17: eleven giants with DR4 orbits of 39 to 1735 days that get fainter, again and again, when the partner should
+  pass behind them, in ASAS-SN, on Harvard plates (DASCH) and in other public photometry; ten are consistent with a
+  giant that hides a hotter star, one (TYC 8698-1176-1) is open; a table of 39 eclipse dates of 2027 was fixed before
+  the year; for Cl Melotte 20 243 the returning dip (F. Juenemann, Zenodo) and for TYC 8331-1279-1 the eclipses on the
+  orbit (rve08/tess-drift, GitHub) were public before, and the orbits are DPAC's (v0.3.17).
   Not peer reviewed; nothing here is confirmed and no priority is claimed.
 keywords:
   - Gaia DR4
@@ -117,4 +123,16 @@ keywords:
   - HIP 31828
   - TIC 308384711
   - triple stars
+  - TYC 6539-352-1
+  - TYC 8331-1279-1
+  - TYC 8698-1176-1
+  - TYC 1315-689-1
+  - TYC 8319-1664-1
+  - TYC 7870-63-1
+  - TYC 4313-1117-1
+  - TYC 2917-1206-1
+  - TYC 3664-1733-1
+  - TYC 3732-223-1
+  - Cl Melotte 20 243
+  - giant stars
 license: CC-BY-4.0

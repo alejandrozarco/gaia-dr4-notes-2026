@@ -18,6 +18,8 @@ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRA
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Third-party material not covered: the rows and files copied from public archives remain subject to the terms of their
-providers and should be credited to them. These are the Gaia DR4 and DR3 rows and the Gaia DR4 epoch astrometry files
+providers and should be credited to them. These include the Gaia DR4 and DR3 rows and the Gaia DR4 epoch astrometry files
 (ESA/Gaia/DPAC, ESA Gaia Archive), the UKIRT Hemisphere Survey rows (WFCAM Science Archive), the Pan-STARRS1 DR2 rows (MAST),
-the 2MASS rows (IRSA) and the VizieR query summary (CDS). The images shown in figures/ are from the UKIRT Hemisphere Survey.
+the 2MASS rows (IRSA) and the VizieR query summary (CDS). The sky images shown in figures/ are from the UKIRT Hemisphere Survey
+and, in 1565090038328509696_images_1991_2023.png, also from DSS, 2MASS, SDSS, Pan-STARRS1 and unWISE (sentence brought up to date
+on 2026-12-28).
