@@ -1,0 +1,32 @@
+check,light_curves,method,odd_ppm,even_ppm,odd_minus_even_ppm,error_ppm,rule_or_after,script
+1,"SPOC 2-min, 31 sectors","mean depth per transit, straight line",491,416,76,16,rule: passed,odd_even_first.py
+2A,"SPOC 2-min, 31 sectors",spline (knots 0.75 d) and transit together,511,471,39,34,rule: failed,odd_even_second.py
+2B,"TESS-SPOC full-frame, 9 sectors",spline (knots 0.75 d) and transit together,534,451,83,25,rule: failed with 2A,odd_even_second.py
+2A,"SPOC 2-min, 31 sectors","the same, knots 0.5 d",553,466,87,14,tried after the result,odd_even_second.py
+2B,"TESS-SPOC full-frame, 9 sectors","the same, knots 0.5 d",532,473,59,26,tried after the result,odd_even_second.py
+3,"SPOC 2-min, 31 sectors","straight line, +-5 h",546,467,79.9,15.6,part of the rule,odd_even_third.py
+3,"TESS-SPOC full-frame, 9 sectors","straight line, +-5 h",544,470,73.9,26.2,part of the rule,odd_even_third.py
+3,"both, one fit","straight line, +-5 h",546,468,78.8,12.9,part of the rule,odd_even_third.py
+3,before BTJD 2673,"straight line, +-5 h",534,477,56.4,19.0,part of the rule,odd_even_third.py
+3,after BTJD 2673,"straight line, +-5 h",554,461,94.1,17.9,part of the rule,odd_even_third.py
+3,combined 2min and 30min,"straight line, +-5 h",,,78.3,13.4,rule: passed,odd_even_third.py
+3,"SPOC 2-min, 31 sectors","straight line, +-2 h",540,457,83.5,13.4,other baseline named in the rule,odd_even_third.py
+3,"TESS-SPOC full-frame, 9 sectors","straight line, +-2 h",538,466,71.8,32.9,other baseline named in the rule,odd_even_third.py
+3,"both, one fit","straight line, +-2 h",539,458,81.6,11.5,other baseline named in the rule,odd_even_third.py
+3,before BTJD 2673,"straight line, +-2 h",524,467,56.8,19.2,other baseline named in the rule,odd_even_third.py
+3,after BTJD 2673,"straight line, +-2 h",549,453,96.9,14.7,other baseline named in the rule,odd_even_third.py
+3,combined 2min and 30min,"straight line, +-2 h",,,81.9,12.4,other baseline named in the rule,odd_even_third.py
+3,"SPOC 2-min, 31 sectors","parabola, +-3 h",539,453,86.3,13.6,other baseline named in the rule,odd_even_third.py
+3,"TESS-SPOC full-frame, 9 sectors","parabola, +-3 h",539,465,74.1,38.7,other baseline named in the rule,odd_even_third.py
+3,"both, one fit","parabola, +-3 h",539,455,84.4,12.3,other baseline named in the rule,odd_even_third.py
+3,before BTJD 2673,"parabola, +-3 h",523,460,63.2,21.5,other baseline named in the rule,odd_even_third.py
+3,after BTJD 2673,"parabola, +-3 h",548,452,97.1,15.5,other baseline named in the rule,odd_even_third.py
+3,combined 2min and 30min,"parabola, +-3 h",,,85.0,12.8,other baseline named in the rule,odd_even_third.py
+3,"SPOC 2-min, 31 sectors","cubic, +-6 h",546,455,91.7,14.2,other baseline named in the rule,odd_even_third.py
+3,"TESS-SPOC full-frame, 9 sectors","cubic, +-6 h",533,471,62.5,27.3,other baseline named in the rule,odd_even_third.py
+3,"both, one fit","cubic, +-6 h",544,458,86.7,11.6,other baseline named in the rule,odd_even_third.py
+3,before BTJD 2673,"cubic, +-6 h",523,470,53.7,18.0,other baseline named in the rule,odd_even_third.py
+3,after BTJD 2673,"cubic, +-6 h",557,449,108.3,15.2,other baseline named in the rule,odd_even_third.py
+3,combined 2min and 30min,"cubic, +-6 h",,,85.4,12.6,other baseline named in the rule,odd_even_third.py
+4,"SPOC detrended light curve, sectors 14-86","straight line, +-5 h; ephemeris: linear (SPOC)",499,412,87.5,12.6,rule: passed,odd_even_spoc.py
+4,"SPOC detrended light curve, sectors 14-86","straight line, +-5 h; ephemeris: light-travel delay",542,448,93.3,12.5,rule: passed,odd_even_spoc.py
