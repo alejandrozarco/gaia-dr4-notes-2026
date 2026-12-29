@@ -191,7 +191,11 @@ condition (corrected 2026-12-28). Further runs on 2026-12-14 and 2026-12-15 quer
 velocities, fitted the public ESL per-transit times and searched for earlier records. Corrections during the work: a first build of
 the timing table missed 136 run files and was rebuilt before any fit; a labelling step of the search for earlier records overwrote
 specific labels and was re-run in the right order; a draft of the note first argued from DPAC's flux ratio that the companion is a
-pair, which does not hold for a luminous host, and the argument was removed.
+pair, which does not hold for a luminous host, and the argument was removed. The odd and even depths (added 2026-12-29) were
+measured by runs of a Claude model on 2026-12-28 and 2026-12-29 after a run had read the lost-transits file. The second of the
+planned checks failed its rule; a further run then wrote its own code and rule without being told the earlier results, and passed.
+SPOC's validation reports, which print equal depths, were read only after these checks, and the fourth check was made because of
+them. The runs share the model and the TESS data, so their agreement is no independent confirmation.
 
 **Note 14 (TIC 407212972 = Gaia DR4 537103772247395456, added 2026-12-27).** The star came from runs of a Claude model
 on 2026-12-25 that looked in the TESS light of giants with heavy DR4 companions for short periods and then tested 11

@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.17"
+version: "v0.3.18"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
   - family-names: Zarco
     given-names: A.
-date-released: "2026-12-28"
+date-released: "2026-12-29"
 repository-code: "https://github.com/alejandrozarco/gaia-dr4-notes-2026"
 abstract: >-
   Notes on objects in the public Gaia DR4 tables that may be worth following up, with the catalogue rows used, derived
@@ -50,8 +50,9 @@ abstract: >-
   1.49 solar masses are DPAC's, the GAMS triage catalogue (Shahaf et al. 2026) places the orbit in its class III, and
   public tables on Zenodo and GitHub had listed the star before the note; no radial velocity is known. Note 13: TOI-1131.01
   (TIC 198213332, Gaia DR4 1625373404725030528), whose TESS transit times follow the light-travel delay of the host's Gaia DR4
-  1375-d orbit with the sign and size expected for the companion, so the 0.586-d signal is possibly on the companion; the pairing
-  of the TOI with the orbit was described before by J. Eastman, and the orbit and masses are DPAC's.
+  1375-d orbit with the sign and size expected for the companion, so the 0.586-d signal is possibly on the companion; alternate
+  transits possibly differ in depth by about 15 %, which would mean a pair with a period of 1.172 d (one of four checks failed;
+  v0.3.18); the pairing of the TOI with the orbit was described before by J. Eastman, and the orbit and masses are DPAC's.
   Note 14: TIC 407212972 (Gaia DR4 537103772247395456), whose 0.83-d dips in TESS come early and late in step
   with the DR4 671.7-d orbit, so they possibly come from a close pair that is the companion of the giant (mass ratio
   giant / pair 0.76 +- 0.025, from the TESS times and DPAC's orbit); the orbit is DPAC's, the 0.83-d signal was public (Green et al. 2023;
