@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below. Not peer reviewed. Produced by AI models under the direction of the repository owner (see AI_DISCLOSURE.md)."
 title: "Gaia DR4 notes, 2026"
-version: "v0.3.18"
+version: "v0.3.19"
 type: dataset
 doi: 10.5281/zenodo.24787987
 authors:
   - family-names: Zarco
     given-names: A.
-date-released: "2026-12-29"
+date-released: "2027-01-01"
 repository-code: "https://github.com/alejandrozarco/gaia-dr4-notes-2026"
 abstract: >-
   Notes on objects in the public Gaia DR4 tables that may be worth following up, with the catalogue rows used, derived
@@ -34,9 +34,10 @@ abstract: >-
   Myung's Zenodo data files had listed the source as a candidate before the note; without the 2016 observations the
   companion mass is about 1.2 solar masses (v0.3.5, after a test reported by W. Myung); the Gaia DR3 parallax and proper
   motion are consistent with the DR4 orbit seen through DR3's observations, which DR4 shares (the DR2 comparison is not a
-  pass under the note's rule), and later listings by others are credited (v0.3.13). Note 8: Gaia DR4 4656539225192186112 (TOI-124), a 1.84-d
-  eclipsing pair that is possibly the companion on the Gaia DR4 864-d orbit; the 2020-2021 TESS sectors follow the same
-  trends, and an APOGEE velocity and six of eight CORALIE velocities (the last two were left out) agree with DPAC's 864-d orbit (v0.3.7). Note 9: Gaia DR4 4283666073144236032
+  pass under the note's rule), and later listings by others are credited (v0.3.13). Note 8: Gaia DR4 4656539225192186112 (TOI-124), a
+  pair with an eclipse every 1.84 d that is possibly the companion on the Gaia DR4 864-d orbit; two faint sets of lines in public
+  spectra suggest a true period of possibly 3.69 d, not settled (v0.3.19); the 2020-2021 TESS sectors follow the same
+  trends, and an APOGEE velocity and eight CORALIE velocities (two of them measured again, v0.3.19) agree with DPAC's 864-d orbit (v0.3.7). Note 9: Gaia DR4 4283666073144236032
   (HD 173195), a K dwarf at 19.9 pc in a 557-d orbit seen edge-on with a possible dark companion of about 0.63 solar
   masses, consistent with a white dwarf; the orbit, the mass and the white-dwarf-candidate flag are DPAC's. Note 10: Gaia
   DR4 5870509841674585472 (TIC 208094101), a G dwarf in a 136.6-d astrometric orbit with a possible dark companion of about

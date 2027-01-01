@@ -80,6 +80,9 @@ arXiv reference were checked against the archive and arXiv. Corrections during t
 type as "pre-main-sequence" was corrected to "chemically peculiar" (not used in the note); a caveat from an earlier run, that a
 1.46-Msun pair giving 8 % of the light is hard to match, was replaced by a rough estimate that two dwarfs of about 0.7 Msun
 would give about that ratio.
+Update of 2026-12-31: runs of a Claude model looked for the lines of the pair in public CORALIE and APOGEE spectra with two
+programs, fitted the TESS eclipses for both periods, and weighed the results. The later runs knew the earlier results. The
+reason why two CORALIE velocities did not fit was found in these runs, and the note was corrected.
 
 **Notes 9 and 10 (Gaia DR4 4283666073144236032 = HD 173195 and Gaia DR4 5870509841674585472, added 2026-12-07).** HD 173195
 was picked out on 2026-12-03 by runs of a Claude model that looked through the DR4 tables for nearby stars; the source of
