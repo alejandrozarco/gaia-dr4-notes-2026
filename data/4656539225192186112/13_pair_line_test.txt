@@ -1,0 +1,291 @@
+Search for the lines of the pair in public spectra of TOI-124 (2026-12-31; derived). Two programs (A, B) on the same spectra: 8 CORALIE
+(DACE, 2018), 1 APOGEE visit (2019-01-23), and for A also 29 Gaia DR4 RVS epoch spectra. "D" is the drop of chi2 when the pair is added; H2 = 3.6856 d,
+H1 = 1.8428 d, both with the phase of the TESS eclipses. "u" = velocity relative to the bright star, km/s. "share" = part of the total light.
+The rules were written and hashed before a companion template was used; B was not blind. Failed as written: 2 of 96 comparison giants in
+APOGEE reach the target (limit 2 %); the random-phase test of A with phases next to the true one included.
+The block "A: single epochs" is from the first run, before the RVS set was scaled by 0.30 (addendum 1); the blocks for the joint run and CORALIE are final.
+A uses model spectra (BOSZ) as templates, B spectra of real stars; the values 174, 12 and 92 of the note are from B, 76, 5 and 57 from A.
+
+===== A: rule =====
+RULE, lane toi124b/spec, written 31 Dec 2026 before any companion template was put on any spectrum of the star.
+Seen so far: file headers (S/N, exposure, DRS cross-correlation numbers), the predicted velocities of out/predict.txt, minimum/median flux of the RVS epochs. Nothing else.
+
+DATA: 29 Gaia DR4 RVS epoch spectra (DataLink), 1 APOGEE visit (SDSS DR17, 2019-01-23), 8 CORALIE spectra (DACE, DRS 3.3.12). No HARPS/FEROS/GALAH spectrum known.
+CLOCK: eclipse number from the TESS times with the light delay of the companion orbit (code/orbit.py). Phase error below 0.01 of 1.8428 d at every exposure. Circular inner orbit.
+PREDICTION, pair centre v_c = 144.2 - q (v_giant - 144.2), q = m1/m2 = 0.636 (tried 0.55, 0.636, 0.73).
+  H2 (3.6856 d, two similar stars): v = v_c +- K sin(2 pi c2). Expected K_a = K_b = 78 km/s (sin i about 1), each 0.038 of the total light (0.029-0.046) in every band; v sin i about 10.
+     Names a and b may be exchanged. APOGEE date: lines at +41 and -93 km/s from the giant with the same strength.
+  H1 (1.8428 d, unequal stars): bright star behind at phase 0: v = v_c - K_A sin(2 pi c1), other v_c + K_B sin(2 pi c1), K_A + K_B about 197, K_A 60-99, bright star up to 0.076 of the light, v sin i about 20, the other fainter.
+     APOGEE date: one line at +27 to +62, twice as strong as in H2, and a weak or no line near -120.
+GRIDS. H2: K_a, K_b 50 to 100 step 2. H1: K_A 30 to 120, K_B 60 to 160 step 2. Shares l_a, l_b >= 0, free, the same in all three data sets (joint) and also free per data set (check).
+TEMPLATES: BOSZ 2024 dwarfs log g 4.5, [M/H] -1.0, [a/M] +0.25, Teff 4500, 5000, 5500, v sin i 10 and 20 km/s. MAIN: 5000 K, v sin i 10 for H2 and 20 for H1; the others are variants. All of them count in the null.
+GIANT: RVS and CORALIE: free mean spectrum in the giant's own frame (common to all epochs) plus per-epoch continuum, depth and small shift. APOGEE (one epoch): linear mix of real field giants of the same type (SDSS DR17, Teff 4750-5350, log g 2.6-3.5, [M/H] -1.5 to -0.75), leave-one-out scatter per pixel as model error.
+STATISTIC: D = drop of chi2 when the pair is added, noise scaled to the residual scatter without a pair. D2 = best D on the H2 grid, D1 = best D on the H1 grid.
+NULLS, whole grid each time:
+  (a) 2000 random clocks: period kept, eclipse phase random (all data sets together);
+  (b) 2000 wrong periods, 1.2-8 d, random phase;
+  (c) template displaced by +-(300 to 1500) km/s where the band allows (RVS, CORALIE, APOGEE), 40 values;
+  (d) other stars: APOGEE field giants of the library left out one at a time (at least 60) searched as if they were the target; RVS epoch spectra of at least 10 similar giants with the target's phases (if DataLink answers).
+PAIR SEEN: the joint D2 (or D1) is above the 99 % point of (a), (b) and of (c), both shares or (H1) the bright share above 4 sigma and inside 0.015-0.10, and the same solution has D > 4 in at least two of the three data sets.
+PERIOD DECIDED: the pair is seen and dD = D2 - D1 lies outside the central 99 % of dD from injections made under the other period (noise from each set, giant model refitted), and inside the central 95 % of its own. Else UNDECIDED.
+SENSITIVITY: 200 injections for each of H2 (l = 0.029, 0.038, 0.046 each, K 78) and H1 (bright share 0.055, 0.076; other 0 and 0.01; K_A 60-99) into (i) simulated noise with the measured covariance, (ii) the real data at random wrong clocks. The search is called able if at least 90 % of the injected pairs at the middle light pass "seen" (detection part).
+   If not able: give the light at which 90 % pass, as the limit.
+CORALIE 7 and 8 Dec 2018: own cross-correlation from the extracted spectrum with a window wide enough for the predicted 156.4 km/s; moonlight would stand at the star-frame velocity of the barycentric correction (about -4.7 km/s heliocentric, i.e. sunlit Moon near 0 +- 1 barycentric), a wrong star at another velocity. If the full profile is normal at 156.4, the spectra are good and are used.
+CONTROL that must come back: velocity of the giant in all three sets against the DR4 orbit (within 1.5 km/s); APOGEE injections of a real dwarf spectrum into field giants.
+All numbers: one code, unchecked.
+
+
+===== A: rule, addendum after the first run =====
+ADDENDUM 1, 31 Dec 2026, after the first joint run was seen (post hoc). Joint result then: D2 203.5 (H2 5000 K v sin i 10), D1 67.6 (H1 5000 K v sin i 20).
+(1) The RVS data were interpolated from 8.7 to 4.4 km/s cells and then scaled to unit scatter per cell. That counts the same information about three times:
+    the match values z of the RVS set scatter by 1.8 (robust) where 1 is expected. G and b of the RVS set are multiplied by 0.30 from now on. CORALIE (1.1) and APOGEE are left as they are.
+(2) Null (a) as written contains clocks that lie next to the real one. Reported both ways: all clocks, and clocks more than 0.05 away.
+(3) RVS control giants: searched with factor 0.30 as well.
+(4) Precision of K_a, K_b: from the D surface (drop by 1) and from injections; not in the rule.
+
+
+===== A: single epochs =====
+cor  2458375.868 c2 0.882 | predicted u  -50   54 : z   2.0   0.3 share 0.020 0.003 | free best pair u -134  -32 D  14.9 (at prediction   4.5)
+cor  2458376.814 c2 0.139 | predicted u   62  -56 : z   2.6   1.9 share 0.024 0.018 | free best pair u  -54   66 D  15.3 (at prediction  13.0)
+cor  2458378.876 c2 0.698 | predicted u  -72   74 : z  -0.5   2.3 share -0.003 0.015 | free best pair u   80  112 D  10.5 (at prediction   5.1)
+cor  2458397.796 c2 0.832 | predicted u  -72   62 : z  -0.0   2.2 share -0.000 0.015 | free best pair u -162  114 D  15.8 (at prediction   5.1)
+cor  2458408.879 c2 0.839 | predicted u  -74   57 : z   0.9   1.1 share 0.007 0.008 | free best pair u  -88  150 D   8.5 (at prediction   2.6)
+cor  2458424.672 c2 0.124 | predicted u   43  -66 : z   0.5   1.8 share 0.003 0.011 | free best pair u  -62  166 D   8.6 (at prediction   4.0)
+cor  2458459.616 c2 0.605 | predicted u  -68   27 : z   3.3   3.2 share 0.024 0.024 | free best pair u  -68   24 D  26.6 (at prediction  25.4)
+cor  2458460.551 c2 0.859 | predicted u  -81   39 : z   0.5   1.9 share 0.004 0.015 | free best pair u  -22   38 D  12.4 (at prediction   4.5)
+apo  2458506.537 c2 0.336 | predicted u   41  -91 : z   4.7   9.2 share 0.018 0.036 | free best pair u  -90   42 D 118.7 (at prediction 115.2)
+rvs  2457032.233 c2 0.323 | predicted u   59  -80 : z   1.8  -0.5 share 0.092 -0.024 | free best pair u -190   60 D   4.0 (at prediction   3.3)
+rvs  2457470.058 c2 0.113 | predicted u   67  -33 : z   0.6   0.6 share 0.015 0.021 | free best pair u  -96  178 D  24.9 (at prediction   0.8)
+rvs  2457661.146 c2 0.961 | predicted u  -46   -9 : z   2.0   3.7 share 0.089 0.391 | free best pair u  -16   16 D  21.9 (at prediction  14.1)
+rvs  2457691.957 c2 0.321 | predicted u   43  -96 : z   1.4   3.7 share 0.053 0.100 | free best pair u  -88   22 D  20.5 (at prediction  16.5)
+rvs  2457725.434 c2 0.404 | predicted u   17  -70 : z  -0.2  -0.1 share -0.008 -0.003 | free best pair u -122   24 D   2.0 (at prediction   0.0)
+rvs  2457751.850 c2 0.572 | predicted u  -60    7 : z  -0.2   1.4 share -0.004 0.094 | free best pair u  -16   22 D   8.1 (at prediction   2.0)
+rvs  2457787.068 c2 0.128 | predicted u   33  -78 : z   0.4   3.8 share 0.022 0.118 | free best pair u  -70  196 D  22.5 (at prediction  15.3)
+rvs  2457810.869 c2 0.586 | predicted u  -61   18 : z   1.5   0.4 share 0.038 0.019 | free best pair u -100  112 D   7.3 (at prediction   2.5)
+rvs  2457847.409 c2 0.500 | predicted u  -18  -18 : z  -1.1  -1.1 share -0.068 -0.068 | free best pair u -188  196 D  10.8 (at prediction   0.0)
+rvs  2457939.293 c2 0.431 | predicted u   27  -38 : z   0.6   1.6 share 0.022 0.047 | free best pair u -122  -74 D  10.0 (at prediction   3.0)
+rvs  2457939.367 c2 0.451 | predicted u   18  -29 : z  -0.8   1.4 share -0.050 0.064 | free best pair u -200  -36 D   5.1 (at prediction   2.0)
+rvs  2458039.498 c2 0.619 | predicted u  -43   61 : z   2.1  -2.6 share 0.099 -0.101 | free best pair u  -30  122 D   6.9 (at prediction   4.6)
+rvs  2458069.485 c2 0.755 | predicted u  -63   91 : z  -4.8  -0.8 share -0.145 -0.022 | free best pair u -200   16 D   2.0 (at prediction   0.0)
+rvs  2458188.162 c2 0.954 | predicted u    9   53 : z   0.3   5.5 share 0.019 0.130 | free best pair u   68   88 D  39.0 (at prediction  30.1)
+rvs  2458188.236 c2 0.974 | predicted u   19   44 : z   2.8   0.8 share 0.139 0.026 | free best pair u -200   16 D  30.6 (at prediction   7.6)
+rvs  2458224.878 c2 0.916 | predicted u   -6   72 : z  -0.3   0.2 share -0.029 0.005 | free best pair u  -94   54 D   3.9 (at prediction   0.0)
+rvs  2458251.195 c2 0.056 | predicted u   60    7 : z   4.1   0.6 share 0.142 0.058 | free best pair u -200   56 D  18.2 (at prediction  17.0)
+rvs  2458318.087 c2 0.205 | predicted u   97  -51 : z  -0.1  -0.4 share -0.003 -0.010 | free best pair u   16  200 D  13.6 (at prediction   0.0)
+rvs  2458318.161 c2 0.225 | predicted u   99  -53 : z   4.3   2.9 share 0.118 0.097 | free best pair u  -66   86 D  29.8 (at prediction  27.8)
+rvs  2458384.633 c2 0.260 | predicted u   78  -76 : z   1.1  -2.1 share 0.029 -0.058 | free best pair u  158  200 D   3.7 (at prediction   1.2)
+rvs  2458446.780 c2 0.122 | predicted u   37  -70 : z  -3.4   0.4 share -0.127 0.010 | free best pair u -194  124 D   6.8 (at prediction   0.1)
+rvs  2458505.819 c2 0.141 | predicted u   35  -85 : z  -3.7   0.4 share -0.120 0.008 | free best pair u -128  180 D  19.3 (at prediction   0.2)
+rvs  2458541.710 c2 0.880 | predicted u  -81   24 : z  -2.0  -0.2 share -0.066 -0.013 | free best pair u   16  200 D   6.0 (at prediction   0.0)
+rvs  2458565.704 c2 0.390 | predicted u   22  -76 : z   0.0   2.1 share 0.001 0.048 | free best pair u  -68  200 D  12.8 (at prediction   4.4)
+rvs  2458665.217 c2 0.392 | predicted u   27  -70 : z  -1.6   1.6 share -0.063 0.037 | free best pair u  -60  -16 D   3.6 (at prediction   2.5)
+rvs  2458728.301 c2 0.508 | predicted u  -20  -12 : z  -1.0  -1.2 share -0.063 -0.104 | free best pair u  -86   74 D  15.0 (at prediction   0.0)
+rvs  2458728.375 c2 0.528 | predicted u  -30   -2 : z   1.8   1.4 share 0.161 0.234 | free best pair u  -24   24 D  10.5 (at prediction   3.8)
+rvs  2458753.089 c2 0.234 | predicted u   65  -88 : z  -1.0  -2.8 share -0.024 -0.060 | free best pair u -200   18 D  11.1 (at prediction   0.0)
+rvs  2458789.243 c2 0.043 | predicted u   13  -28 : z  -4.7  -0.7 share -0.261 -0.024 | free best pair u -196  198 D   5.0 (at prediction   0.0)
+zero point and outer mass ratio
+0.4 [114.2, 151.2, 181.4, 197.1, 194.6, 174.9, 143.6, 108.2, 75.7]
+0.5 [108.3, 147.4, 181.1, 200.9, 201.9, 184.3, 153.3, 116.5, 81.8]
+0.55 [95.2, 135.0, 172.2, 197.6, 205.0, 193.0, 165.5, 129.6, 93.7]
+0.6 [85.5, 123.8, 162.1, 191.1, 203.6, 196.6, 172.7, 138.4, 101.9]
+0.636 [70.1, 107.7, 148.4, 183.2, 203.2, 203.9, 185.8, 154.4, 117.7]
+0.68 [69.2, 106.2, 146.7, 181.6, 202.4, 204.1, 186.8, 155.9, 119.2]
+0.73 [69.0, 105.9, 146.4, 181.5, 202.4, 204.3, 187.3, 156.6, 120.0]
+0.8 [52.6, 86.0, 126.0, 164.7, 193.0, 203.9, 195.2, 170.2, 136.1]
+phase offset [(np.float64(-0.06), 28.0), (np.float64(-0.05), 35.7), (np.float64(-0.04), 54.8), (np.float64(-0.03), 89.7), (np.float64(-0.02), 142.8), (np.float64(-0.01), 184.5), (np.float64(0.0), 203.6), (np.float64(0.01), 184.1), (np.float64(0.02), 127.8), (np.float64(0.03), 69.8), (np.float64(0.04), 34.1), (np.float64(0.05), 20.0), (np.float64(0.06), 9.2)]
+best free zero point (204.96173610179162, 78, 76, 0.55, 0)
+
+
+===== A: joint run (final, RVS set scaled as in the addendum; the values drawn in figure 3) =====
+=== real clock
+H2 5000_10 joint                   D   191.1  K_a  78 K_b  76  shares 0.0230 0.0296  q 0.550
+H1 5000_10 joint                   D    48.0  K_a  74 K_b  66  shares 0.0107 0.0149  q 0.730
+H2 5000_20 joint                   D   144.7  K_a  78 K_b  76  shares 0.0248 0.0331  q 0.550
+H1 5000_20 joint                   D    59.6  K_a  64 K_b  66  shares 0.0158 0.0217  q 0.730
+H2 4500_10 joint                   D   179.0  K_a  78 K_b  74  shares 0.0192 0.0238  q 0.636
+H1 4500_10 joint                   D    47.6  K_a  72 K_b  62  shares 0.0091 0.0124  q 0.730
+H2 4500_20 joint                   D   136.6  K_a  78 K_b  76  shares 0.0203 0.0260  q 0.550
+H1 4500_20 joint                   D    58.1  K_a  64 K_b  64  shares 0.0130 0.0173  q 0.730
+H2 5500_10 joint                   D   186.5  K_a  78 K_b  76  shares 0.0284 0.0371  q 0.550
+H1 5500_10 joint                   D    47.0  K_a  74 K_b  66  shares 0.0128 0.0189  q 0.730
+H2 5500_20 joint                   D   139.2  K_a  82 K_b  74  shares 0.0308 0.0413  q 0.636
+H1 5500_20 joint                   D    58.8  K_a  64 K_b  66  shares 0.0196 0.0280  q 0.730
+=== per set, main templates
+H2 5000_10 cor own best            D    75.9  K_a  80 K_b  76  shares 0.0230 0.0241  q 0.636
+      at the joint solution: D 74.1 shares 0.0226+-0.0034 0.0238+-0.0031
+H1 5000_20 cor own best            D     5.4  K_a  58 K_b 160  shares 0.0032 0.0068  q 0.636
+      at the joint solution: D 0.4 shares 0.0020+-0.0042 0.0000+-0.0044
+H2 5000_10 apo own best            D   118.7  K_a  80 K_b  74  shares 0.0214 0.0378  q 0.636
+      at the joint solution: D 118.7 shares 0.0214+-0.0038 0.0378+-0.0039
+H1 5000_20 apo own best            D   110.2  K_a  76 K_b  72  shares 0.0225 0.0432  q 0.636
+      at the joint solution: D 96.2 shares 0.0188+-0.0045 0.0408+-0.0044
+H2 5000_10 rvs own best            D    11.2  K_a  50 K_b  76  shares 0.0418 0.0428  q 0.636
+      at the joint solution: D 6.9 shares 0.0150+-0.0157 0.0394+-0.0150
+H1 5000_20 rvs own best            D     8.0  K_a  40 K_b  60  shares 0.0505 0.0300  q 0.636
+      at the joint solution: D 5.9 shares 0.0361+-0.0159 0.0290+-0.0159
+joint D2 (main) 189.6, D1 (main) 57.2, difference 132.4
+=== null (a) random clock, (b) wrong periods; n 2000 Thu Dec 31 19:37:19 2026
+H2 null a: median 56.2 99% 190.4 max 192.2, at least the real D: 32 of 2000 | away from the real clock (>0.05): 99% 90.8 max 92.2 n 1626
+H2 null b: median 38.2 99% 102.6 max 148.0 at P 2.2222, at least the real D: 0
+H1 null a: median 45.1 99% 88.5 max 89.3, at least the real D: 754 of 2000 | away from the real clock (>0.05): 99% 88.5 max 89.3 n 1811
+H1 null b: median 43.2 99% 96.7 max 131.1 at P 3.1612, at least the real D: 575
+=== null (c) displaced templates, sets ['cor', 'apo', 'rvs']
+H2 undisplaced 191.6; displaced: median 3.8 max 26.5 of 40 [11.  14.3 15.  21.6 26.5]
+H1 undisplaced 57.4; displaced: median 6.3 max 31.9 of 40 [14.  21.3 22.6 23.  31.9]
+
+
+===== A: CORALIE alone =====
+=== real clock
+H2 5000_10 joint                   D    75.9  K_a  80 K_b  76  shares 0.0230 0.0241  q 0.636
+H1 5000_10 joint                   D     7.4  K_a  54 K_b 160  shares 0.0052 0.0049  q 0.550
+H2 5000_20 joint                   D    41.5  K_a  84 K_b  78  shares 0.0239 0.0252  q 0.550
+H1 5000_20 joint                   D     5.5  K_a  58 K_b 160  shares 0.0033 0.0068  q 0.550
+H2 4500_10 joint                   D    70.5  K_a  78 K_b  76  shares 0.0199 0.0203  q 0.636
+H1 4500_10 joint                   D     6.9  K_a  54 K_b 160  shares 0.0033 0.0048  q 0.550
+H2 4500_20 joint                   D    38.2  K_a  82 K_b  78  shares 0.0199 0.0206  q 0.550
+H1 4500_20 joint                   D     5.7  K_a 120 K_b 160  shares 0.0018 0.0069  q 0.730
+H2 5500_10 joint                   D    74.8  K_a  80 K_b  76  shares 0.0281 0.0300  q 0.550
+H1 5500_10 joint                   D     7.2  K_a  54 K_b  60  shares 0.0110 0.0070  q 0.550
+H2 5500_20 joint                   D    41.7  K_a  88 K_b  78  shares 0.0308 0.0307  q 0.636
+H1 5500_20 joint                   D     5.0  K_a  58 K_b 160  shares 0.0045 0.0084  q 0.550
+=== per set, main templates
+H2 5000_10 cor own best            D    75.9  K_a  80 K_b  76  shares 0.0230 0.0241  q 0.636
+      at the joint solution: D 75.9 shares 0.0230+-0.0035 0.0241+-0.0031
+H1 5000_20 cor own best            D     5.4  K_a  58 K_b 160  shares 0.0032 0.0068  q 0.636
+      at the joint solution: D 5.4 shares 0.0032+-0.0033 0.0068+-0.0035
+joint D2 (main) 75.9, D1 (main) 5.4, difference 70.5
+=== null (a) random clock, (b) wrong periods; n 2000 Thu Dec 31 19:30:58 2026
+H2 null a: median 6.5 99% 75.2 max 76.9, at least the real D: 7 of 2000 | away from the real clock (>0.05): 99% 17.5 max 18.6 n 1626
+H2 null b: median 6.1 99% 27.7 max 57.2 at P 2.2222, at least the real D: 0
+H1 null a: median 5.0 99% 19.4 max 20.4, at least the real D: 934 of 2000 | away from the real clock (>0.05): 99% 19.5 max 20.4 n 1811
+H1 null b: median 4.7 99% 21.2 max 42.2 at P 2.2222, at least the real D: 871
+=== null (c) displaced templates, sets ['cor']
+H2 undisplaced 76.2; displaced: median 4.1 max 10.1 of 40 [ 7.7  8.   8.1  8.6 10.1]
+H1 undisplaced 5.0; displaced: median 4.4 max 23.5 of 40 [11.4 11.4 14.  21.1 23.5]
+
+
+===== A: APOGEE, 96 comparison giants =====
+target: D2 118.7 D1 110.2, free pair D 118.7 at -90 42 shares 0.038 0.021
+field giants 96 D2: median 5.8 95% 26.0 max 403.0, at least the target 1 | D1 median 9.1 max 527.6
+free pair: median 15.9 95% 37.5 max 705.9, at least the target 2 highest [[705.877, 50.0, 130.0, 0.093, 0.078], [136.058, -28.0, 34.0, 0.046, 0.037], [70.632, -154.0, 60.0, 0.008, 0.027], [48.532, 94.0, 180.0, 0.021, 0.013], [38.113, -16.0, 24.0, 0.034, 0.024], [37.273, 24.0, 158.0, 0.031, 0.012]]
+
+
+===== B: rule =====
+RULE, skeptic for the spectra (toi124b/skept_spec), 31 Dec 2026, written before I put any template on a target spectrum.
+Seen so far: everything the first agent wrote (its results, so this is a repeat, not a blind test), file headers, template lists. No spectrum of the target plotted or correlated by me.
+
+DATA: 8 CORALIE S2D_A (orders between 4400 and 6860 A), APOGEE asVisit of 2019-01-23 (native pixels, not the apStar used before). RVS not used (first agent: no weight).
+OWN CODE throughout; nothing imported from ../spec/code. Giant's velocity: own measurement per spectrum. Clock: linear ephemeris plus light delay, refitted from note files 05 and 09.
+TEMPLATES: CORALIE: real stars, HARPS spectra of HD 145417 (main) and HD 134440 (second). APOGEE: real dwarfs of DR17 (Teff 4850-5250, [M/H] -0.75 to -1.1), each singly; main = their mean. No model spectra.
+GIANT: CORALIE: free mean spectrum in its own frame plus per-epoch depth, width and shift terms. APOGEE: ridge regression on real field giants (all of the library, not PCA of 60 neighbours).
+PREDICTION: K 78/78, q 0.636, P 3.6856 d, circular, phase from the eclipses. Grid K 50-100 (H2), K_A 30-120, K_B 60-160 (H1, 1.8428 d), both signs of who is behind.
+TESTS
+ A. CORALIE alone: D(H2) against (i) 2000 random phases more than 0.05 from the real one, (ii) 2000 wrong periods 1.2-8 d, (iii) template displaced by 300-1500 km/s; D(H1).
+ B. APOGEE alone: free two-velocity map. Positions against the prediction (-91, +41 km/s from the giant). Same map per detector (three separate ones). Same map for every field giant left out in turn; count those with D as high.
+ C. Frame and sign: pair centre = gamma - s*(v_giant - gamma) with s free from -1 to 1.5 (s = -1: moves with the giant; 0: fixed; about +0.64: companion). Report the 95 % range of s.
+ D. Jackknife: CORALIE D without each epoch, without both December spectra, blue half and red half, with a template of the giant itself.
+ E. Injection of the OTHER real star (HD 134440; other dwarf in APOGEE), 0.025 per star, sharp and turned at 9.5 km/s, into the real spectra at wrong phases; recovered with the main template.
+ F. Free period and phase over 1.2-8 d; list the peaks.
+HOLDS if: A passes 99 % of (i), (ii), (iii) and D(H2)-D(H1) > 20; B best pair within 6 km/s of both predicted velocities, at least two detectors each give it with D > 9 at that place, and at most 2 % of the giants do as well; no single CORALIE epoch carries the result (D without any one epoch still above the 99 % random-phase level).
+WEAKENED if one of these fails. REFUTED if A and B both fail, or if C excludes s = 0.4 to 0.9.
+All numbers from this lane are a second code on the same data.
+
+
+===== B: CORALIE, main test =====
+HD145417 H2 D  173.7 K  78  76 shares 0.0261 0.0270
+HD145417 H1 D   12.3 K  52 122 shares 0.0062 0.0059
+no grid, K 78/78: D  155.0 K  78  78 shares 0.0264 0.0252
+null (i) n 2000 median 14.1 99% 31.4 max 33.5 | K fixed: 99% 12.9 max 15.2
+null (ii) median 13.4 99% 52.4 max 92.2, >= real 0 top periods [(np.float64(3.487), np.float64(92.2)), (np.float64(1.7713), np.float64(86.5)), (np.float64(1.305), np.float64(84.3)), (np.float64(2.0937), np.float64(76.8)), (np.float64(2.0917), np.float64(74.8)), (np.float64(2.018), np.float64(69.6))]
+H1 random phase 99% 69.6
+phase profile [(np.float64(-0.06), 13.9), (np.float64(-0.05), 23.3), (np.float64(-0.04), 30.4), (np.float64(-0.03), 33.3), (np.float64(-0.02), 57.1), (np.float64(-0.01), 115.5), (np.float64(0.0), 173.7), (np.float64(0.01), 102.5), (np.float64(0.02), 25.7), (np.float64(0.03), 18.4), (np.float64(0.04), 15.5), (np.float64(0.05), 16.6), (np.float64(0.06), 21.3)]
+per epoch, at the joint solution and at K 78/78
+2458375.868 u -50 55 alone D   15.3 K  78  76 shares 0.0310 0.0185 | without it D  155.6 K  78  76 shares 0.0253 0.0267
+2458376.814 u 62 -57 alone D   26.7 K  78  76 shares 0.0370 0.0263 | without it D  142.4 K  78  76 shares 0.0236 0.0258
+2458378.876 u -72 76 alone D    9.8 K  78  76 shares 0.0038 0.0183 | without it D  160.7 K  78  74 shares 0.0251 0.0279
+2458397.796 u -72 64 alone D    6.9 K  78  76 shares 0.0100 0.0131 | without it D  150.8 K  78  76 shares 0.0234 0.0268
+2458408.879 u -74 58 alone D    8.0 K  78  76 shares 0.0089 0.0167 | without it D  151.7 K  78  76 shares 0.0243 0.0263
+2458424.672 u 43 -67 alone D   24.2 K  78  76 shares 0.0169 0.0215 | without it D  128.9 K  78  76 shares 0.0242 0.0245
+2458459.616 u -68 28 alone D   36.1 K  78  76 shares 0.0217 0.0340 | without it D  125.9 K  78  76 shares 0.0225 0.0247
+2458460.551 u -81 40 alone D   24.9 K  78  76 shares 0.0183 0.0305 | without it D  139.9 K  78  76 shares 0.0246 0.0255
+without both December D   95.5 K  78  76 shares 0.0207 0.0229
+December only D   62.4 K  78  74 shares 0.0205 0.0333
+HD134440 H2 D  158.0 K  78  76 shares 0.0256 0.0274 | H1 D   13.8 K  52 120 shares 0.0069 0.0064
+HD145417 v sin i 9.5 H2 D  128.4 K  78  74 shares 0.0297 0.0315 | H1 D   10.4 K  54  60 shares 0.0103 0.0064
+HD145417 v sin i 5 H2 D  164.9 K  78  76 shares 0.0284 0.0292 | H1 D   10.7 K  52  60 shares 0.0088 0.0049
+HD145417 v sin i 20 H2 D   54.8 K  78  74 shares 0.0281 0.0322 | H1 D    6.0 K  52  60 shares 0.0090 0.0106
+4400-5150 A H2 D   36.2 K  78  76 shares 0.0262 0.0284 | H1 D    6.9 K  52  78 shares 0.0123 0.0093
+5150-5900 A H2 D   96.1 K  78  76 shares 0.0266 0.0275 | H1 D   12.6 K  56  60 shares 0.0092 0.0105
+5900-6860 A H2 D   45.8 K  78  74 shares 0.0249 0.0268 | H1 D   14.3 K  76 122 shares 0.0126 0.0135
+odd orders H2 D   88.4 K  78  76 shares 0.0276 0.0289 | H1 D   20.2 K  72 130 shares 0.0090 0.0127
+even orders H2 D   86.0 K  78  76 shares 0.0249 0.0255 | H1 D   10.1 K  52 120 shares 0.0091 0.0053
+null (iii) displaced n 40 median 5.1 max 20.9 [10.1 10.5 13.1 20.9]
+
+
+===== B: CORALIE, centre of the pair, free period, injections =====
+CORALIE alone: s 0.6 gamma offset 0 D 173.7
+D(s), gamma free [(np.float64(0.3), np.float64(144.3)), (np.float64(0.4), np.float64(151.8)), (np.float64(0.4), np.float64(159.7)), (np.float64(0.4), np.float64(166.8)), (np.float64(0.5), np.float64(172.2)), (np.float64(0.5), np.float64(172.4)), (np.float64(0.6), np.float64(171.8)), (np.float64(0.6), np.float64(173.7)), (np.float64(0.7), np.float64(169.9)), (np.float64(0.7), np.float64(170.0)), (np.float64(0.8), np.float64(172.0)), (np.float64(0.8), np.float64(168.3)), (np.float64(0.9), np.float64(163.7)), (np.float64(0.9), np.float64(161.6)), (np.float64(1.0), np.float64(152.3)), (np.float64(1.0), np.float64(148.9)), (np.float64(1.1), np.float64(141.9))]
+D(s), gamma = systemic [(np.float64(0.3), np.float64(135.7)), (np.float64(0.4), np.float64(151.8)), (np.float64(0.4), np.float64(151.8)), (np.float64(0.4), np.float64(166.8)), (np.float64(0.5), np.float64(172.2)), (np.float64(0.5), np.float64(172.4)), (np.float64(0.6), np.float64(171.8)), (np.float64(0.6), np.float64(173.7)), (np.float64(0.7), np.float64(169.9)), (np.float64(0.7), np.float64(167.1)), (np.float64(0.8), np.float64(156.7)), (np.float64(0.8), np.float64(145.3)), (np.float64(0.9), np.float64(144.8)), (np.float64(0.9), np.float64(120.2)), (np.float64(1.0), np.float64(112.4)), (np.float64(1.0), np.float64(105.9)), (np.float64(1.1), np.float64(96.5))]
+CORALIE + APOGEE map: s 0.6 gamma offset 1 D 297.8
+D(s), gamma free [(np.float64(0.3), np.float64(265.9)), (np.float64(0.4), np.float64(267.8)), (np.float64(0.4), np.float64(277.3)), (np.float64(0.4), np.float64(288.4)), (np.float64(0.5), np.float64(293.8)), (np.float64(0.5), np.float64(297.2)), (np.float64(0.6), np.float64(297.4)), (np.float64(0.6), np.float64(297.8)), (np.float64(0.7), np.float64(295.6)), (np.float64(0.7), np.float64(294.7)), (np.float64(0.8), np.float64(295.5)), (np.float64(0.8), np.float64(288.0)), (np.float64(0.9), np.float64(282.1)), (np.float64(0.9), np.float64(285.2)), (np.float64(1.0), np.float64(275.1)), (np.float64(1.0), np.float64(271.4)), (np.float64(1.1), np.float64(265.5))]
+F free period and phase, CORALIE alone
+trials 238056 [(np.float64(3.6866), np.float64(143.6), np.float64(0.35)), (np.float64(3.4874), np.float64(106.3), np.float64(0.04)), (np.float64(1.2274), np.float64(93.1), np.float64(0.32)), (np.float64(3.7879), np.float64(91.7), np.float64(0.15)), (np.float64(2.2235), np.float64(80.1), np.float64(0.28)), (np.float64(1.7715), np.float64(74.5), np.float64(0.24)), (np.float64(1.2731), np.float64(74.4), np.float64(0.28)), (np.float64(1.7279), np.float64(73.2), np.float64(0.18))] predicted phase at 2458420: 0.856
+injected HD134440 .025+.025 v sin i 0: D 174 (127-250) D2-D1 120 (min 67) K 78+-1.3 78+-1.3 shares 0.0219 0.0258; above 33.5: 100 %
+injected HD134440 .025+.025 v sin i 9.5: D 109 (82-167) D2-D1 60 (min 23) K 78+-2.5 76+-7.7 shares 0.0169 0.0203; above 33.5: 100 %
+K surface
+a [(70, 93.1), (71, 110.6), (72, 119.8), (73, 132.3), (74, 151.6), (75, 160.1), (76, 166.0), (77, 173.7), (78, 173.7), (79, 164.5), (80, 157.6), (81, 156.0), (82, 136.3), (83, 132.8), (84, 118.0), (85, 109.9), (86, 103.5)]
+b [(70, 111.4), (71, 125.2), (72, 141.6), (73, 147.4), (74, 165.6), (75, 172.4), (76, 173.7), (77, 167.1), (78, 155.0), (79, 141.7), (80, 127.6), (81, 111.3), (82, 93.0), (83, 93.0), (84, 72.8), (85, 66.2), (86, 63.9)]
+width: real D(sharp)-D(9.5) 45.3
+ injected at 0: median 17.2 range -19.6 to 45.3
+ injected at 9.5: median -10.8 range -48.4 to 6.5
+
+
+===== B: eccentric orbits, CORALIE alone (4 km/s grid; "M sin3 i" in Msun) =====
+P 1.8428 any: D 146.5 e 0.4 w 270 K 72 72 M sin3i 0.44 shares 0.024 0.024
+P 1.8428 M sin3 i 1.1-1.7: D 64.9 e 0.5 w 270 K 132 84 M sin3i 1.25 shares 0.005 0.018
+P 3.6856 any: D 166.0 e 0.0 w 0 K 76 76 M sin3i 1.34 shares 0.027 0.025
+P 3.6856 M sin3 i 1.1-1.7: D 166.0 e 0.0 w 0 K 76 76 M sin3i 1.34 shares 0.027 0.025
+
+
+===== B: APOGEE and comparison giants =====
+field giants 96 target in it False
+header BC, VHELIO [('BC', np.float32(0.0)), ('VREL', np.float32(999999.0)), ('VHELIO', np.float32(999999.0))]
+giant in the observer frame 163.46 km/s; orbit 160.04; so barycentric correction would be -3.43
+astropy barycentric correction -3.03
+dwarfs ['2M08221755+4104367', '2M12135364+4427255', '2M13492727-0625086', '2M14264570-0449328', '2M15332910+5714509', '2M16003230+2932140', '2M21330913-1549509']
+TARGET mean dwarf best  126.3 at  -90   40 shares 0.0353 0.0213 scale 1.00 | at the prediction -92/+42 D 123.6
+z at strongest single velocities [(-90.0, 9.6), (-88.0, 9.6), (-92.0, 9.5), (-86.0, 9.3), (-94.0, 9.3), (-96.0, 8.9), (-84.0, 8.9), (-98.0, 8.4)]
+ detector 0 best   69.1 at  -86   40 shares 0.0323 0.0330 scale 1.00 | D within 6 km/s of the prediction 69.1 z -92 5.5 +42 5.7
+ detector 1 best   47.2 at -122  -90 shares 0.0182 0.0322 scale 1.00 | D within 6 km/s of the prediction 42.9 z -92 6.2 +42 1.5
+ detector 2 best   55.3 at -160  -94 shares 0.0378 0.0662 scale 1.00 | D within 6 km/s of the prediction 41.3 z -92 6.4 +42 0.4
+ dwarf 2M08221755+4104367 best  124.0 at  -90   40 shares 0.0380 0.0215 scale 1.00
+ dwarf 2M12135364+4427255 best   92.2 at  -90   40 shares 0.0284 0.0162 scale 1.00
+ dwarf 2M13492727-0625086 best  126.4 at  -90   38 shares 0.0358 0.0209 scale 1.00
+ dwarf 2M14264570-0449328 best  127.0 at  -90   38 shares 0.0329 0.0216 scale 1.00
+ dwarf 2M15332910+5714509 best  107.7 at  -88   44 shares 0.0357 0.0215 scale 1.00
+ dwarf 2M16003230+2932140 best  116.9 at  -88   38 shares 0.0344 0.0215 scale 1.00
+ dwarf 2M21330913-1549509 best  134.6 at  -90   38 shares 0.0276 0.0173 scale 1.00
+ turned 3 best  126.7 at  -90   40 shares 0.0358 0.0216 scale 1.00
+ turned 5 best  127.0 at  -90   38 shares 0.0362 0.0218 scale 1.00
+ turned 7 best  127.2 at  -90   38 shares 0.0367 0.0221 scale 1.00
+ turned 9.5 best  127.0 at  -90   38 shares 0.0375 0.0225 scale 1.00
+ turned 12 best  126.6 at  -90   38 shares 0.0383 0.0229 scale 1.00
+ turned 20 best  123.5 at  -92   36 shares 0.0412 0.0245 scale 1.00
+blue-moving mask: telluric/sky regions out best   71.4 at  -90   38 shares 0.0305 0.0210 scale 1.00
+CONTROL giants n 96: median 23.1 95% 68.2; at least the target: 2; near the predicted place median 2.8 95% 27.2 max 512.1
+[(828.2660464532177, 44.0, 134.0, 0.07716143586672453, 0.06082181301549065, '2M04403927+3306187', 512.1018659649995), (176.22520352327575, -26.0, 36.0, 0.04515296718867036, 0.03789748442525295, '2M08324091+2332258', 126.54505056125619), (112.05041348954924, -70.0, 44.0, 0.03438358041835807, 0.034241128683830266, '2M20440538-0713572', 85.1152738185956), (79.92971811993013, 80.0, 122.0, 0.027353418402088454, 0.01783970861363489, '2M17223781+6425105', 2.952676712431197), (73.67406568188753, -62.0, -36.0, 0.02418194052296872, 0.025945761087615038, '2M08102744+3107494', 18.50192813269649), (66.40760761992834, -14.0, 76.0, 0.04028228898348376, 0.00724085839632941, '2M12450732+1206410', 2.9100659899739276)]
+injected .025+.025 v sin i 0: D median 114 (5-95 %: 36-272), velocities right 70 %, shares 0.0271 0.0249; D(sharp)-D(9.5) median 1.3, range -5.4 to 8.2
+injected .025+.025 v sin i 9.5: D median 78 (5-95 %: 28-225), velocities right 55 %, shares 0.0221 0.0226; D(sharp)-D(9.5) median 0.8, range -10.9 to 3.0
+
+
+===== B: other periods, line width =====
+local maximum near 3.6866: D 166.7 P 3.6852 phase 0.36 K 76 76 shares 0.027 0.026
+local maximum near 3.4874: D 157.4 P 3.4874 phase 0.03 K 74 72 shares 0.023 0.029
+local maximum near 3.7879: D 102.6 P 3.7750 phase 0.12 K 72 70 shares 0.019 0.023
+local maximum near 1.2274: D 105.5 P 1.2274 phase 0.32 K 76 76 shares 0.017 0.022
+local maximum near 1.7283: D 117.5 P 1.7268 phase 0.17 K 72 74 shares 0.023 0.018
+local maximum near 1.8411: D 78.4 P 1.8421 phase 0.32 K 66 70 shares 0.019 0.015
+v sin i profile 145417 [(0, 173.7), (2, 173.1), (3, 171.8), (4, 169.1), (6, 159.0), (8, 143.1), (9.5, 128.4), (11, 116.0)]
+v sin i profile 134440 [(0, 158.0), (2, 157.7), (3, 156.7), (4, 154.7), (6, 146.5), (8, 134.4), (9.5, 121.9), (11, 110.7)]
+nebular and sky lines masked: H2 D  171.1 K  78  76 shares 0.0262 0.0268 H1 D   12.0 K  52 122 shares 0.0058 0.0062
+

@@ -1,6 +1,6 @@
 # Possible eclipses of a hidden hotter star in ten giants with Gaia DR4 orbits of 39 to 1522 days, and one open case
 
-Note compiled by A. Zarco with AI assistance (Anthropic's Claude), 2026-12-25 to 2026-12-28 (UTC). The orbits and the
+Note compiled by A. Zarco with AI assistance (Anthropic's Claude), 2026-12-25 to 2026-12-28 (UTC); corrected 2026-12-31 (see the remarks marked with that date). The orbits and the
 epoch velocities are read from the public Gaia DR4 tables and files (released 2026-12-02; ESA/Gaia/DPAC), the light
 comes from public surveys. The other numbers are derived here and have not been peer reviewed. This note is meant for
 follow-up; no priority is claimed. For two of the stars, Cl Melotte 20 243 (F. Juenemann) and TYC 8331-1279-1
@@ -39,7 +39,7 @@ one dip of the star in the DR4 photometry. The second is rve08/tess-drift (GitHu
 fbd022c5), made by several AI systems with one person and by its own words not reviewed. It lists TYC 8331-1279-1 among
 100 stars that eclipse on their DR4 orbit: a dip in 17 of 17 covered laps of ASAS-SN and twice in TESS, a second eclipse
 at phase 0.574, and 96.499(2) d. It also calls the 9.315 d of DR4 wrong. It was public before this note, so the credit
-goes there. For the other nine we found nobody who states an eclipse at the orbital period. The search is not complete
+goes there. For the other nine we found nobody who stated an eclipse at the orbital period before this note (two of them have later entries, see "Also added on 31 December"). The search is not complete
 ("Searched"), so somebody may have seen them.
 
 The idea is not ours either. Eclipses at the conjunctions of Gaia orbits were searched by Wallner (Zenodo 24677051,
@@ -63,6 +63,20 @@ On 27 December 2026 T. Dosani published notes on other bright eclipsing stars wi
 (25696123). On 28 December T. J. Schultz (25311293) published a search in TESS for eclipses of 386 evolved stars at
 the conjunctions of their double-lined DR4 orbits, with eclipses in 29 systems, 5 of them uncertain. None of our
 eleven stars is in these records.
+
+Added on 31 December: a list of 523,038 DR4 sources sorted by machine ("Gaia Hunter", Zenodo 25707739, 28 December) has
+TYC 3732-223-1 under "binary with a hidden cold white dwarf". It is a class label from catalogue values, without a
+period or an eclipse. S. Liang (Zenodo 25710440, 28 December), a study of eclipse depths that change, has TYC
+8331-1279-1 with the 9.315 d of DR4 and TYC 7870-63-1 and Cl Melotte 20 243 in its table of orbits by inclination,
+without eclipses for the last two.
+
+Also added on 31 December: Matt (@millarm; SkyDex, GitHub dexes-org/skydex, 30 and 31 December) lists TYC 4313-1117-1
+and TYC 3732-223-1 among 23 candidate eclipsing red giants from TESS and Harvard plates, and A. Agola (a follow-up in the same repository, 31 December) finds the
+eclipses of both in ASAS-SN: 112.7271(47) d and 61.8994(20) d. Periods and next dates agree with ours within 0.1 d; the
+eclipses are somewhat longer there (3.9 and 4.0 d). P. Novak (Zenodo 25701939, 28 December) has 169 eclipsing giants on
+Gaia orbits, none of ours. The table of L. Bustabad Alonso (Zenodo 25745976; GitHub luisbustabad-inv), a
+search for dark companions, puts six of our eleven stars in its group for luminous companions, eclipsers and triples, and four
+in its group of refuted or doubtful cases by an automatic rule, because DPAC lists these four as long-period variables.
 
 **Table 2.** Public before this note. "Green" is the list of short TESS periods of Green et al. (2023), which seems to
 hold every star searched; all of these have score 0 and may mean nothing. GAMS and OpenOrbit list seven and eight of the
@@ -140,6 +154,15 @@ mag, 0.07 mag in TYC 8331-1279-1) speak for two stars. Some cases in more detail
 - *TYC 3664-1733-1.* The LAMOST type A7IV does not look like a giant. The shape of the eclipse in TESS is consistent
   with a small giant of 7-10 solar radii that hides a little more than half of the hot star. The hot star then gives
   about 0.5 to 0.6 of the light in the green, as the spectrum asks (two codes; the mass ratio is assumed).
+- *TYC 3732-223-1, possible third star (added 2026-12-31).* T. Marquart's catalogue of close pairs in the DR4 epoch
+  images (arXiv:2612.32202, 19 December; doi:10.5281/zenodo.25717994, version 2 of 31 December; the star is also in version 1,
+  which was public before this note and was missed by us) has a second star 77.8 +- 2.6 mas away, 1.3 mag fainter in G. That
+  is far too wide for the 61.9-d orbit, so it is possibly a third star. It would give about 23 % of the G light. If the
+  eclipsed pair is the brighter one, the true eclipses are about 1.3 times deeper than in Table 1 (about 4.4 times if it is
+  the fainter one). The factor is for the G band; in the bands of the table it depends on the unknown colour of the second
+  star. A size or temperature worked out from those depths would be off (this note gives none for this star). It may also be a
+  reason for the poor fit of the DR4 orbit. The period and the dates do not
+  depend on it.
 - *TYC 3732-223-1.* The dip is shallow and the star varies by about 0.03 mag. The raw TESS light of sector 19 shows the
   end of an eclipse, a rise of 0.046 mag within 0.5 d at BJD 2458833.37, against 2458833.41 +- 0.16 expected. Sectors 59
   and 86 have edges of a possible dip of 0.010 mag half an orbit later (one code).
@@ -158,7 +181,8 @@ own table marks this star as double-lined (`all_source_rvs`: rv_assumed_sb2 true
 gives no single velocity for it. DPAC's scan-angle statistic (`spurious_signal`, astro_scanangle_sig35) is above its
 limit of about 3.7 for TYC 6539-352-1 (4.3), TYC 1315-689-1 (6.9) and TYC 3732-223-1 (4.4); the periods in Table 1
 come from the light, not from the astrometry. DPAC's mass rows (`nss_masses`) carry its mass warning for ten of the
-eleven stars; no mass is used here. A third star in the light would change depths and sizes; the neighbour of TYC
+eleven stars; no mass is used here. A third star in the light would change depths and sizes, and
+TYC 3732-223-1 possibly has one (see above); the neighbour of TYC
 4313-1117-1 at 1.4 arcsec has only 1.5 per cent of the light and cannot make the dip. TYC 8319-1664-1 rests on two
 well covered modern eclipses and a third with only three nights, TYC 1315-689-1 on two (the end of one was not seen),
 each with one more in ASAS-3 and a few on plates. Giants pulsate, which can move the edges of the eclipses; the errors
@@ -206,6 +230,9 @@ Not read, and other limits of this search:
   in seven closed records and four files that are gone could not be read again, and about 375 members of archives,
   damaged tables and PDFs without text did not open. Of the last look, 93 files over 100 MB, 63 locked files of one
   record and three files that are gone were not read.
+- Two new catalogues of eclipsing binaries, from Gaia DR4 (arXiv:2612.47379) and from TESS (arXiv:2612.47172), do not name
+  any of the eleven stars in their texts. Their tables are not public yet, so the stars could not be looked up there (read
+  2027-01-01).
 - What appeared after the last look is not covered.
 
 **What would test it.** The 39 eclipses of 2027 in

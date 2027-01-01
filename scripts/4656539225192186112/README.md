@@ -13,6 +13,8 @@ They need numpy, scipy, pandas and matplotlib (`measure_ffi.py` also astropy).
 | `trends_and_timing.py` | update of 2026-12-08: trends, cadence check and timing with all 43 sectors, from data files 01, 02, 05, 06, 09 and 10 (data file 11, parts (i) and (ii)); writes `work/trends_and_timing.txt` |
 | `velocity_check.py` | update of 2026-12-08: the APOGEE and CORALIE velocities against `rvs_two_body_orbit`, from data files 04a and 12 (data file 11, part (iii), and the derived columns of data file 12); writes `work/velocity_check.txt` |
 | `make_figure_2018_2025.py` | update of 2026-12-08: figure 2 (duration and depth per sector, 2018-2025), from data files 05, 06 and 09 |
+| `pair_lines/a/`, `pair_lines/b/` | update of 2026-12-31: two programs that look for the lines of the pair in the CORALIE (DACE) and APOGEE spectra (data file 13; figure 3 is `a/fig.py`); need the spectra and the template spectra, not included; copied as they were run, with local folder names replaced by `work/`. `a/` is program A of the note and `b/` program B; `b/testA.py` is the main CORALIE test of B; the eccentric orbits of data file 13 are from an earlier run of `b/testC.py` with `for P in (P1,2*P1)` in place of `for P in ()` |
+| `pair_lines/dates/` | update of 2026-12-31: predicted velocities for the dates of data file 14 (`table.py`; reads data file 05, the orbits of data files 01 and 04a are typed in); the last part of `predict.py` needs fit samples that are not included |
 
 Commands, from the repository root:
 
